@@ -3,10 +3,10 @@
 /// semantics), or, when created with `new_ordered`, by insertion (serde_json's
 /// `preserve_order` map, an `IndexMap`). Backed by an array; intended for
 /// schema-sized data.
-pub struct StrMap[V] {
-  priv entries : Array[(String, V)]
+struct StrMap[V] {
+  entries : Array[(String, V)]
   /// Insertion order instead of key order.
-  priv ordered : Bool
+  ordered : Bool
 }
 
 ///|

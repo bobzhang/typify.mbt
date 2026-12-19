@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/typify/collections"
 
 import {
@@ -11,9 +11,7 @@ pub fn compare_str(StringView, StringView) -> Int32
 // Errors
 
 // Types and methods
-pub struct StrMap[V] {
-  // private fields
-}
+type StrMap[V]
 pub fn[V] StrMap::contains(Self[V], StringView) -> Bool
 pub fn[V] StrMap::copy(Self[V]) -> Self[V]
 pub fn[V, W] StrMap::empty_like(Self[V]) -> Self[W]
@@ -37,9 +35,7 @@ pub fn[V] StrMap::values(Self[V]) -> Array[V]
 pub impl[V : Eq] Eq for StrMap[V]
 pub impl[V : @debug.Debug] @debug.Debug for StrMap[V]
 
-pub struct StrSet {
-  // private fields
-}
+type StrSet
 pub fn StrSet::add(Self, String) -> Unit
 pub fn StrSet::contains(Self, StringView) -> Bool
 pub fn StrSet::copy(Self) -> Self

@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/typify/internal/semver"
 
 import {
@@ -23,9 +23,7 @@ pub struct Version {
 }
 pub fn Version::parse(String) -> Self raise SemverError
 
-pub struct VersionReq {
-  // private fields
-}
+type VersionReq
 pub fn VersionReq::matches(Self, Version) -> Bool
 pub fn VersionReq::parse(String) -> Self raise SemverError
 

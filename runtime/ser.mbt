@@ -170,8 +170,8 @@ pub fn map_key(c : Content) -> String raise SerError {
 
 ///|
 /// An object being serialized (a struct or a map with flattened entries).
-pub struct ObjectBuilder {
-  priv entries : Array[@serde_json.Entry]
+struct ObjectBuilder {
+  entries : Array[@serde_json.Entry]
 }
 
 ///|

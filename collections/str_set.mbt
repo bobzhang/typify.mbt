@@ -1,7 +1,7 @@
 ///|
 /// A set of strings ordered by code point (Rust `BTreeSet<String>`).
-pub struct StrSet {
-  priv map : StrMap[Unit]
+struct StrSet {
+  map : StrMap[Unit]
 }
 
 ///|

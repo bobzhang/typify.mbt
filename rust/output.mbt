@@ -21,8 +21,8 @@ fn OutputSpaceMod::index(self : OutputSpaceMod) -> Int32 {
 
 ///|
 /// Items keyed by module, then by an order hint (the type name).
-pub struct OutputSpace {
-  priv items : Array[@collections.StrMap[Tokens]]
+struct OutputSpace {
+  items : Array[@collections.StrMap[Tokens]]
 }
 
 ///|
