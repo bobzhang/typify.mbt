@@ -7,9 +7,9 @@
 /// The JSON names of a struct's named (non-flattened) fields, in
 /// declaration order, with an index for lookups. Generated code builds one
 /// per struct, once.
-pub struct Fields {
-  priv names : Array[String]
-  priv index : Map[String, Int32]
+struct Fields {
+  names : Array[String]
+  index : Map[String, Int32]
 }
 
 ///|
@@ -34,9 +34,9 @@ priv enum FieldsForm {
 ///|
 /// The result of `de_fields`: resolves absent fields after the input has
 /// been read.
-pub struct FieldsInput {
-  priv fields : Fields
-  priv form : FieldsForm
+struct FieldsInput {
+  fields : Fields
+  form : FieldsForm
 }
 
 ///|

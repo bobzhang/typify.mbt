@@ -39,8 +39,8 @@ priv struct Comparator {
 }
 
 ///|
-pub struct VersionReq {
-  priv comparators : Array[Comparator]
+struct VersionReq {
+  comparators : Array[Comparator]
 }
 
 ///|

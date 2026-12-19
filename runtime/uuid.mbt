@@ -4,8 +4,8 @@
 ///|
 /// A UUID, serialized as lowercase hyphenated text.
 #derive(Eq, Compare, Hash)
-pub struct Uuid {
-  priv bytes : FixedArray[Byte]
+struct Uuid {
+  bytes : FixedArray[Byte]
 }
 
 ///|

@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/typify/runtime"
 
 import {
@@ -257,29 +257,21 @@ pub(all) enum De {
 pub fn De::from_json(@json.Json) -> Self
 pub fn De::from_str(StringView) -> Self raise DeError
 
-pub struct Fields {
-  // private fields
-}
+type Fields
 pub fn Fields::new(Array[String]) -> Self
 
-pub struct FieldsInput {
-  // private fields
-}
+type FieldsInput
 pub fn FieldsInput::absent(Self, Int32) -> De raise DeError
 pub fn FieldsInput::absent_error(Self, Int32) -> DeError
 pub fn FieldsInput::deny_leftovers(Self) -> Unit raise DeError
 pub fn FieldsInput::flat(Self) -> De
 
-pub struct FlatBuf {
-  // private fields
-}
+type FlatBuf
 pub fn FlatBuf::deny_leftovers(Self) -> Unit raise DeError
 pub fn FlatBuf::new() -> Self
 pub fn FlatBuf::push(Self, String, De) -> Unit raise DeError
 
-pub struct FlatEntry {
-  // private fields
-}
+type FlatEntry
 
 #derive(Eq, Hash, @debug.Debug)
 pub(all) enum IpAddr {
@@ -332,17 +324,13 @@ pub fn NaiveDate::to_string(Self) -> String
 pub fn NaiveDate::year(Self) -> Int32
 pub impl Show for NaiveDate
 
-pub struct ObjectBuilder {
-  // private fields
-}
+type ObjectBuilder
 pub fn ObjectBuilder::build(Self) -> @serde_json.Content
 pub fn ObjectBuilder::field(Self, String, @serde_json.Content) -> Unit
 pub fn ObjectBuilder::flatten(Self, @serde_json.Content) -> Unit raise SerError
 pub fn ObjectBuilder::new() -> Self
 
-pub struct SeqReader {
-  // private fields
-}
+type SeqReader
 pub fn SeqReader::finish(Self) -> Unit raise DeError
 pub fn SeqReader::invalid_length(Self) -> DeError
 pub fn SeqReader::next(Self) -> De raise DeError
@@ -355,9 +343,7 @@ pub(all) enum StructInput {
 }
 
 #derive(Compare, Eq, Hash)
-pub struct Uuid {
-  // private fields
-}
+type Uuid
 pub fn Uuid::deserialize(De) -> Self raise DeError
 pub fn Uuid::from_bytes(FixedArray[Byte]) -> Self
 pub fn Uuid::parse(String) -> Self raise ConversionError

@@ -21,15 +21,15 @@ pub(all) enum Mode {
 
 ///|
 /// Leftover entries of a struct with flattened fields.
-pub struct FlatBuf {
-  priv entries : Array[FlatEntry]
+struct FlatBuf {
+  entries : Array[FlatEntry]
 }
 
 ///|
-pub struct FlatEntry {
-  priv key : String
-  priv value : @serde_json.Content
-  priv mut taken : Bool
+struct FlatEntry {
+  key : String
+  value : @serde_json.Content
+  mut taken : Bool
 }
 
 ///|
@@ -445,11 +445,11 @@ pub fn error_at(error : DeError, segment : String) -> DeError {
 ///|
 /// The element deserializers of a fixed-length sequence (tuple or array):
 /// elements are decoded by the caller in order; `finish` checks surplus.
-pub struct SeqReader {
-  priv items : Array[@serde_json.Content]
-  priv mode : Mode
-  priv mut pos : Int32
-  priv expected : String
+struct SeqReader {
+  items : Array[@serde_json.Content]
+  mode : Mode
+  mut pos : Int32
+  expected : String
 }
 
 ///|

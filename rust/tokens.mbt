@@ -25,8 +25,8 @@ pub(all) enum Token {
 ///|
 /// A token stream.
 #derive(Eq, Debug)
-pub struct Tokens {
-  priv toks : Array[Token]
+struct Tokens {
+  toks : Array[Token]
 }
 
 ///|

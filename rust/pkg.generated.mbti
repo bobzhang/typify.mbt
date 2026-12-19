@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/typify/rust"
 
 import {
@@ -55,9 +55,7 @@ pub(all) enum Delim {
   NoDelim
 }
 
-pub struct OutputSpace {
-  // private fields
-}
+type OutputSpace
 pub fn OutputSpace::add_item(Self, OutputSpaceMod, String, Tokens) -> Unit
 pub fn OutputSpace::contains(Self, String) -> Bool
 pub fn OutputSpace::into_stream(Self) -> Tokens
@@ -80,9 +78,7 @@ pub(all) enum Token {
 }
 
 #derive(Eq, @debug.Debug)
-pub struct Tokens {
-  // private fields
-}
+type Tokens
 pub fn Tokens::append(Self, Self) -> Unit
 pub fn Tokens::from_array(Array[Token]) -> Self
 pub fn Tokens::is_empty(Self) -> Bool

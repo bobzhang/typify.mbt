@@ -15,10 +15,10 @@ pub impl Show for RegexError with fn output(self, logger) {
 /// A compiled ECMAScript regular expression with the semantics of the Rust
 /// `regress` crate (0.12) under default flags, which is what typify and its
 /// generated code use for JSON Schema `pattern`.
-pub struct Regex {
-  priv pattern : String
-  priv node : Node
-  priv group_count : Int32
+struct Regex {
+  pattern : String
+  node : Node
+  group_count : Int32
 }
 
 ///|

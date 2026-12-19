@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/typify/regex"
 
 import {
@@ -21,9 +21,7 @@ pub(all) struct Match {
   end : Int32
 }
 
-pub struct Regex {
-  // private fields
-}
+type Regex
 pub fn Regex::as_str(Self) -> String
 pub fn Regex::find(Self, StringView) -> Match?
 pub fn Regex::is_match(Self, StringView) -> Bool
