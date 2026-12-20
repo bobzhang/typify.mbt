@@ -21,7 +21,7 @@ fn schemas_settings(
   .with_replacement("HandGeneratedType", "String", [Display])
   .with_patch(
     "TypeThatNeedsMoreDerives",
-    @typify.TypeSpacePatch::new()
+    @typify.TypeSpacePatch()
     .with_rename("TypeThatHasMoreDerives")
     .with_derive("Eq")
     .with_derive("PartialEq"),
@@ -117,7 +117,7 @@ fn generate_suite(
   let imports = []
   for f in suite {
     let (name, root, settings, compile_only) = f
-    let space = @typify.TypeSpace::new(settings)
+    let space = @typify.TypeSpace(settings)
     ignore(space.add_root_schema(root) catch { e => abort("\{name}: \{e}") })
     // `strict` (CONFORMANCE_STRICT=1): strict-warning, FromJson output, to
     // check that those options only change how the code is written.
@@ -232,7 +232,7 @@ fn random_suite(
     let root = @schema.RootSchema::from_json_str(schema.to_string()) catch {
       e => abort("\{name}: \{e}")
     }
-    let space = @typify.TypeSpace::new(@typify.TypeSpaceSettings::default())
+    let space = @typify.TypeSpace(@typify.TypeSpaceSettings::default())
     ignore(space.add_root_schema(root) catch { _ => continue })
     if recursive_flatten(space) {
       continue

@@ -12,6 +12,7 @@ pub fn compare_str(StringView, StringView) -> Int32
 
 // Types and methods
 type StrMap[V]
+pub fn[V] StrMap::StrMap() -> Self[V]
 pub fn[V] StrMap::contains(Self[V], StringView) -> Bool
 pub fn[V] StrMap::copy(Self[V]) -> Self[V]
 pub fn[V, W] StrMap::empty_like(Self[V]) -> Self[W]
@@ -26,7 +27,6 @@ pub fn[V] StrMap::iter2(Self[V]) -> Iter2[String, V]
 pub fn[V] StrMap::keys(Self[V]) -> Array[String]
 pub fn[V] StrMap::length(Self[V]) -> Int32
 pub fn[V, W] StrMap::map(Self[V], (V) -> W) -> Self[W]
-pub fn[V] StrMap::new() -> Self[V]
 pub fn[V] StrMap::new_ordered() -> Self[V]
 pub fn[V] StrMap::remove(Self[V], StringView) -> V?
 pub fn[V] StrMap::set(Self[V], String, V) -> Unit
@@ -36,6 +36,7 @@ pub impl[V : Eq] Eq for StrMap[V]
 pub impl[V : @debug.Debug] @debug.Debug for StrMap[V]
 
 type StrSet
+pub fn StrSet::StrSet() -> Self
 pub fn StrSet::add(Self, String) -> Unit
 pub fn StrSet::contains(Self, StringView) -> Bool
 pub fn StrSet::copy(Self) -> Self
@@ -45,7 +46,6 @@ pub fn StrSet::is_empty(Self) -> Bool
 pub fn StrSet::is_subset(Self, Self) -> Bool
 pub fn StrSet::iter(Self) -> Iter[String]
 pub fn StrSet::length(Self) -> Int32
-pub fn StrSet::new() -> Self
 pub fn StrSet::remove(Self, StringView) -> Bool
 pub fn StrSet::to_array(Self) -> Array[String]
 pub fn StrSet::union(Self, Self) -> Self

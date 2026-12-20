@@ -411,7 +411,7 @@ fn add_class_atom(set : CharSet, atom : ClassAtom) -> Unit {
 fn Parser::consume_bracket(self : Parser) -> Node raise RegexError {
   self.pos += 1 // '['
   let invert = self.try_consume('^')
-  let set = CharSet::new()
+  let set = CharSet()
   for ;; {
     match self.peek() {
       None => raise syntax_error("Unbalanced bracket")

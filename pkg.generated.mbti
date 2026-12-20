@@ -217,13 +217,13 @@ pub struct TypeSpace {
   defaults : Array[DefaultImpl]
   // private fields
 }
+pub fn TypeSpace::TypeSpace(TypeSpaceSettings) -> Self
 pub fn TypeSpace::add_ref_types(Self, Array[(String, @schema.Schema)]) -> Unit raise TypifyError
 pub fn TypeSpace::add_root_schema(Self, @schema.RootSchema) -> TypeId? raise TypifyError
 pub fn TypeSpace::add_type(Self, @schema.Schema) -> TypeId raise TypifyError
 pub fn TypeSpace::add_type_with_name(Self, @schema.Schema, String?) -> TypeId raise TypifyError
 pub fn TypeSpace::entries(Self) -> Array[(TypeId, TypeEntry)]
 pub fn TypeSpace::entry(Self, TypeId) -> TypeEntry raise TypifyError
-pub fn TypeSpace::new(TypeSpaceSettings) -> Self
 pub fn TypeSpace::type_count(Self) -> Int32
 
 #derive(Compare, Eq, Hash, @debug.Debug)
@@ -241,7 +241,7 @@ pub struct TypeSpacePatch {
   derives : Array[String]
   attrs : Array[String]
 }
-pub fn TypeSpacePatch::new() -> Self
+pub fn TypeSpacePatch::TypeSpacePatch() -> Self
 pub fn TypeSpacePatch::with_attr(Self, String) -> Self
 pub fn TypeSpacePatch::with_derive(Self, String) -> Self
 pub fn TypeSpacePatch::with_rename(Self, String) -> Self
@@ -291,7 +291,7 @@ pub(all) struct Variant {
   description : String?
   details : VariantDetails
 }
-pub fn Variant::new(String, String?, VariantDetails) -> Self
+pub fn Variant::Variant(String, String?, VariantDetails) -> Self
 
 #derive(Eq, @debug.Debug)
 pub(all) enum VariantDetails {

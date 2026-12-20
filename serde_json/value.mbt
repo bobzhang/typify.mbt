@@ -234,7 +234,7 @@ pub fn Value::from_json(json : Json) -> Value {
     String(s) => String(s)
     Array(xs) => Array(xs.map(Value::from_json))
     Object(m) => {
-      let o = @collections.StrMap::new()
+      let o = @collections.StrMap()
       for k, v in m {
         o.set(k, Value::from_json(v))
       }

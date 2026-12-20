@@ -96,14 +96,14 @@ fn TypeSpace::maybe_externally_tagged_enum(
   for proto in protos {
     match proto {
       Simple(name, description) =>
-        variants.push(Variant::new(name, description, Simple))
+        variants.push(Variant(name, description, Simple))
       Typed(name, schema, description) => {
         guard ok(() => self.external_variant(type_name.append(name), schema))
           is Some((details, deny)) else {
           return None
         }
         deny_unknown_fields = deny_unknown_fields || deny
-        variants.push(Variant::new(name, description, details))
+        variants.push(Variant(name, description, details))
       }
     }
   }
@@ -148,7 +148,7 @@ fn TypeSpace::maybe_internally_tagged_enum(
 ) -> TypeEntry? raise TypifyError {
   // Required, constant-string properties of each subschema.
   let sets : Array[@collections.StrMap[@collections.StrSet]] = subschemas.map(schema => {
-    let m = @collections.StrMap::new()
+    let m = @collections.StrMap()
     if get_object(schema) is Some((_, v)) {
       for prop_name, prop_type in v.properties {
         if v.required.contains(prop_name) &&
@@ -162,7 +162,7 @@ fn TypeSpace::maybe_internally_tagged_enum(
   guard sets is [first, .. rest] else { return None }
   let mut acc = first
   for b in rest {
-    let next = @collections.StrMap::new()
+    let next = @collections.StrMap()
     for prop, a_values in acc {
       match b.get(prop) {
         Some(b_values) if !a_values.iter().any(x => b_values.contains(x)) =>
@@ -226,7 +226,7 @@ fn TypeSpace::internal_variant(
     if tag_name != tag || validation.required.length() != 1 {
       raise panic_with("assertion failed: internal tag shape")
     }
-    Variant::new(variant_name, None, Simple)
+    Variant(variant_name, None, Simple)
   } else {
     guard validation.properties.get(tag).bind(constant_string_value)
       is Some(variant_name) else {
@@ -238,7 +238,7 @@ fn TypeSpace::internal_variant(
     ignore(required.remove(tag))
     let new_validation = { ..validation, properties, required, }
     let (props, _) = self.struct_members(enum_type_name, new_validation)
-    Variant::new(
+    Variant(
       variant_name,
       metadata_title_and_description(metadata),
       Struct(props),
@@ -258,7 +258,7 @@ fn TypeSpace::maybe_adjacently_tagged_enum(
   for schema in subschemas {
     match get_object(schema) {
       Some((_, v)) if v.properties.length() == v.required.length() => {
-        let constants = @collections.StrSet::new()
+        let constants = @collections.StrSet()
         for name, t in v.properties {
           if constant_string_value(t) is Some(_) {
             constants.add(name)
@@ -334,7 +334,7 @@ fn TypeSpace::adjacent_variant(
     if tag_name != tag || validation.required.length() != 1 {
       raise panic_with("assertion failed: adjacent tag shape")
     }
-    (Variant::new(variant_name, None, Simple), false)
+    (Variant(variant_name, None, Simple), false)
   } else {
     guard validation.properties.get(tag).bind(constant_string_value)
       is Some(variant_name) else {
@@ -349,11 +349,7 @@ fn TypeSpace::adjacent_variant(
     }
     let (details, deny) = self.external_variant(sub_type_name, content_schema)
     (
-      Variant::new(
-        variant_name,
-        metadata_title_and_description(metadata),
-        details,
-      ),
+      Variant(variant_name, metadata_title_and_description(metadata), details),
       deny,
     )
   }
@@ -419,7 +415,7 @@ fn TypeSpace::untagged_enum(
       schema,
     )
     deny_unknown_fields = deny_unknown_fields || deny
-    variants.push(Variant::new(variant_name, None, details))
+    variants.push(Variant(variant_name, None, details))
   }
   TypeEntryEnum::from_metadata(
     self,

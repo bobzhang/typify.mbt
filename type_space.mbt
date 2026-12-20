@@ -21,7 +21,7 @@ pub struct TypeSpace {
 
 ///|
 /// Create a type space with the given settings.
-pub fn TypeSpace::new(settings : TypeSpaceSettings) -> TypeSpace {
+pub fn TypeSpace::TypeSpace(settings : TypeSpaceSettings) -> TypeSpace {
   let cache = []
   for c in settings.convert {
     cache.push(

@@ -75,7 +75,7 @@ fn generate_serde_attr(
     (Required, _) => NoDefault
   }
   let serde = if options.is_empty() {
-    Tokens::new()
+    Tokens()
   } else {
     quote("#[serde( #opts )]", args={ "opts": join(options, ',') })
   }

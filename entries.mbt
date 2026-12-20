@@ -54,7 +54,7 @@ fn TypeEntryEnum::from_metadata(
   guard get_type_name(type_name, metadata) is Some(name) else {
     raise panic_with("called `Option::unwrap()` on a `None` value (enum name)")
   }
-  let patch = TypePatch::new(space.settings, name)
+  let patch = TypePatch(space.settings, name)
   {
     details: Enum({
       name: patch.name,
@@ -172,7 +172,7 @@ fn TypeEntryStruct::from_metadata(
       "called `Option::unwrap()` on a `None` value (struct name)",
     )
   }
-  let patch = TypePatch::new(space.settings, name)
+  let patch = TypePatch(space.settings, name)
   {
     details: Struct({
       name: patch.name,
@@ -202,7 +202,7 @@ fn TypeEntryNewtype::make(
       "called `Option::unwrap()` on a `None` value (newtype name)",
     )
   }
-  let patch = TypePatch::new(space.settings, name)
+  let patch = TypePatch(space.settings, name)
   {
     details: Newtype({
       name: patch.name,

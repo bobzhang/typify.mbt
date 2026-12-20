@@ -351,7 +351,7 @@ pub fn convert(
   ) catch {
     e => raise CliError("Failed to parse input file as JSON Schema: \{e}")
   }
-  let space = @typify.TypeSpace::new(args.settings())
+  let space = @typify.TypeSpace(args.settings())
   ignore(
     space.add_root_schema(root) catch {
       e => raise CliError("Schema conversion failed: \{e}")

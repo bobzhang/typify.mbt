@@ -100,7 +100,7 @@ pub fn type_parameter_ident(
 ) -> Tokens {
   let lt = match lifetime {
     Some(s) => Tokens::from_array([Punct('\'', joint=true), Ident(s)])
-    None => Tokens::new()
+    None => Tokens()
   }
   let type_mod = space.settings.type_mod
   match e.details {

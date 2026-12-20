@@ -49,7 +49,7 @@ pub(all) struct TypeOptions {
 }
 
 ///|
-pub fn TypeOptions::new() -> TypeOptions {
+pub fn TypeOptions::TypeOptions() -> TypeOptions {
   {
     name: None,
     visibility: None,
@@ -104,7 +104,7 @@ pub fn Options::for_type(self : Options, type_name : String) -> TypeOptions {
   match self.types.get(type_name) {
     Some(t) => t
     None => {
-      let t = TypeOptions::new()
+      let t = TypeOptions()
       self.types[type_name] = t
       t
     }

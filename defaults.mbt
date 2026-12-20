@@ -335,7 +335,7 @@ fn validate_default_struct_props(
   value : @serde_json.Value,
 ) -> DefaultKind? raise TypifyError {
   guard value.as_object() is Some(map) else { return None }
-  let named : @collections.StrMap[(TypeId, Bool)] = @collections.StrMap::new()
+  let named : @collections.StrMap[(TypeId, Bool)] = @collections.StrMap()
   let unnamed : Array[TypeId] = []
   for prop in properties {
     for p in all_props(prop, space) {

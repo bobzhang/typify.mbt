@@ -30,7 +30,7 @@ struct Tokens {
 }
 
 ///|
-pub fn Tokens::new() -> Tokens {
+pub fn Tokens::Tokens() -> Tokens {
   { toks: [], }
 }
 
@@ -63,7 +63,7 @@ pub fn Tokens::tokens(self : Tokens) -> Array[Token] {
 ///|
 /// Concatenate streams.
 pub fn concat(streams : Array[Tokens]) -> Tokens {
-  let out = Tokens::new()
+  let out = Tokens()
   for s in streams {
     out.append(s)
   }
@@ -73,7 +73,7 @@ pub fn concat(streams : Array[Tokens]) -> Tokens {
 ///|
 /// Join streams with a separator punctuation (quote's `#(#xs),*`).
 pub fn join(streams : Array[Tokens], sep : Char) -> Tokens {
-  let out = Tokens::new()
+  let out = Tokens()
   for i, s in streams {
     if i > 0 {
       out.push(Punct(sep, joint=false))
@@ -86,7 +86,7 @@ pub fn join(streams : Array[Tokens], sep : Char) -> Tokens {
 ///|
 /// Streams each followed by a separator (quote's `#(#xs,)*`).
 pub fn terminated(streams : Array[Tokens], sep : Char) -> Tokens {
-  let out = Tokens::new()
+  let out = Tokens()
   for s in streams {
     out.append(s)
     out.push(Punct(sep, joint=false))

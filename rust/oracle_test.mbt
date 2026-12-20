@@ -19,7 +19,7 @@ fn schemas_settings(
   .with_replacement("HandGeneratedType", "String", [Display])
   .with_patch(
     "TypeThatNeedsMoreDerives",
-    @typify.TypeSpacePatch::new()
+    @typify.TypeSpacePatch()
     .with_rename("TypeThatHasMoreDerives")
     .with_derive("Eq")
     .with_derive("PartialEq"),
@@ -73,7 +73,7 @@ fn check(
   } else {
     root
   }
-  let space = @typify.TypeSpace::new(settings)
+  let space = @typify.TypeSpace(settings)
   ignore(space.add_root_schema(root))
   let got = @rust.to_stream(space).to_string()
   let want = read_file("tests/oracle/typify/\{name}.tokens")

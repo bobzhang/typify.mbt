@@ -59,7 +59,7 @@ pub fn Schema::to_value(self : Schema) -> @serde_json.Value {
 ///|
 /// Serialize to a JSON value.
 pub fn SchemaObject::to_value(self : SchemaObject) -> @serde_json.Value {
-  let o = @collections.StrMap::new()
+  let o = @collections.StrMap()
   if self.metadata is Some(m) {
     put(o, "$id", m.id.map(str_value))
     put(o, "title", m.title.map(str_value))

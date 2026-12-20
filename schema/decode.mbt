@@ -415,10 +415,10 @@ fn Entries::array(self : Entries) -> ArrayValidation? raise SchemaError {
 ///|
 fn Entries::object(self : Entries) -> ObjectValidation? raise SchemaError {
   let required = match self.take("required") {
-    None => @collections.StrSet::new()
+    None => @collections.StrSet()
     Some(v) => {
       let p = self.path_of("required")
-      let set = @collections.StrSet::new()
+      let set = @collections.StrSet()
       for i, x in decode_array(v, p) {
         set.add(decode_string(x, child(p, i.to_string())))
       }
@@ -438,11 +438,11 @@ fn Entries::object(self : Entries) -> ObjectValidation? raise SchemaError {
     ),
     required,
     properties: match self.take("properties") {
-      None => @collections.StrMap::new()
+      None => @collections.StrMap()
       Some(v) => decode_schema_map(v, self.path_of("properties"))
     },
     pattern_properties: match self.take("patternProperties") {
-      None => @collections.StrMap::new()
+      None => @collections.StrMap()
       Some(v) => decode_schema_map(v, self.path_of("patternProperties"))
     },
     additional_properties: opt(
@@ -515,7 +515,7 @@ pub fn RootSchema::from_value(
       raise SchemaError(message="duplicate field `definitions`", path="")
     (Some(v), None) => decode_schema_map(v, "/definitions")
     (None, Some(v)) => decode_schema_map(v, "/$defs")
-    (None, None) => @collections.StrMap::new()
+    (None, None) => @collections.StrMap()
   }
   let schema = decode_schema_object_entries(e)
   { meta_schema, schema, definitions, }

@@ -24,7 +24,7 @@ let session_schema : String =
 
 ///|
 fn gen_with(config : String) -> String raise {
-  let space = @typify.TypeSpace::new(@typify.TypeSpaceSettings::default())
+  let space = @typify.TypeSpace(@typify.TypeSpaceSettings::default())
   ignore(
     space.add_root_schema(@schema.RootSchema::from_json_str(session_schema)),
   )

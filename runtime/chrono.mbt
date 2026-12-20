@@ -43,7 +43,7 @@ priv struct Scan {
 }
 
 ///|
-fn Scan::new(s : String) -> Scan {
+fn Scan::Scan(s : String) -> Scan {
   { b: @utf8.encode(s), pos: 0, }
 }
 
@@ -294,7 +294,7 @@ fn write_date(buf : StringBuilder, d : NaiveDate) -> Unit {
 
 ///|
 fn parse_naive_date(s : String) -> NaiveDate raise ChronoError {
-  let sc = Scan::new(s)
+  let sc = Scan(s)
   let (year, month, day) = sc.date_items()
   sc.trim_start()
   if sc.len() > 0 {
@@ -380,7 +380,7 @@ pub fn DateTimeUtc::nanosecond(self : DateTimeUtc) -> Int32 {
 /// `DateTime<FixedOffset>::from_str` (chrono's relaxed RFC 3339), converted
 /// to UTC.
 fn parse_datetime(s : String) -> DateTimeUtc raise ChronoError {
-  let sc = Scan::new(s)
+  let sc = Scan(s)
   let (year, month, day) = sc.date_items()
   if sc.len() == 0 {
     raise ChronoError(TooShort)

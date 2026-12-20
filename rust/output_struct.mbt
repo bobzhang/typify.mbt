@@ -24,7 +24,7 @@ fn output_struct(
     options.push(quote("deny_unknown_fields"))
   }
   let serde = if options.is_empty() {
-    Tokens::new()
+    Tokens()
   } else {
     quote("#[serde( #opts )]", args={ "opts": join(options, ',') })
   }
@@ -40,7 +40,7 @@ fn output_struct(
     prop_doc.push(
       match prop.description {
         Some(s) => quote("#[doc = #s]", args={ "s": lit_str(s) })
-        None => Tokens::new()
+        None => Tokens()
       },
     )
     prop_name.push(ident(prop.name))
@@ -108,7 +108,7 @@ fn output_struct(
   let default_impl_template = "impl ::std::default::Default for #type_name { fn default() -> Self { #body } }"
   match d.default {
     Some(value) => {
-      guard output_value(space, e, value, Tokens::new()) is Some(v) else {
+      guard output_value(space, e, value, Tokens()) is Some(v) else {
         raise @typify.TypifyError::Panic(
           "called `Option::unwrap()` on a `None` value (struct default)",
         )

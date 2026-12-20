@@ -4,7 +4,7 @@ test "IR matches upstream typify (type descriptions)" {
   for case in oracle_cases() {
     let (name, path, settings, everything) = case
     let root = load_root(path, everything)
-    let space = @typify.TypeSpace::new(settings)
+    let space = @typify.TypeSpace(settings)
     let expected_error = "tests/oracle/typify/\{name}.error"
     let error = try space.add_root_schema(root) catch {
       e => Some(Show::to_string(e))

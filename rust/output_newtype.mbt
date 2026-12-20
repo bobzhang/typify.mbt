@@ -34,7 +34,7 @@ fn output_newtype(
           args~,
         )
       } else {
-        Tokens::new()
+        Tokens()
       }
       let from_str_impl = if has_impl(space, inner_type, FromStr) && !is_str {
         quote(
@@ -42,7 +42,7 @@ fn output_newtype(
           args~,
         )
       } else {
-        Tokens::new()
+        Tokens()
       }
       let display_impl = if has_impl(space, inner_type, Display) {
         quote(
@@ -50,7 +50,7 @@ fn output_newtype(
           args~,
         )
       } else {
-        Tokens::new()
+        Tokens()
       }
       concat([
         quote(
@@ -71,9 +71,7 @@ fn output_newtype(
       }
       derive_set.remove("::serde::Deserialize") |> ignore
       let value_output = enum_values.map(v => {
-        output_value(space, inner_type, v, Tokens::new()).unwrap_or(
-          Tokens::new(),
-        )
+        output_value(space, inner_type, v, Tokens()).unwrap_or(Tokens())
       })
       let value_string = enum_values.map(v => v.to_string())
       let removed_a = derive_set.remove("schemars::JsonSchema")
@@ -85,7 +83,7 @@ fn output_newtype(
         }),
       )
       let json_schema = if !has_json_schema {
-        Tokens::new()
+        Tokens()
       } else if is_enum {
         quote(
           (
@@ -132,7 +130,7 @@ fn output_newtype(
       let not = if is_enum {
         Tokens::from_array([Punct('!', joint=false)])
       } else {
-        Tokens::new()
+        Tokens()
       }
       quote(
         (
@@ -173,7 +171,7 @@ fn output_newtype(
             "v": lit_usize(v.reinterpret_as_int()),
             "err": lit_str("longer than \{v} characters"),
           })
-        None => Tokens::new()
+        None => Tokens()
       }
       let min = match min_length {
         Some(v) =>
@@ -181,7 +179,7 @@ fn output_newtype(
             "v": lit_usize(v.reinterpret_as_int()),
             "err": lit_str("shorter than \{v} characters"),
           })
-        None => Tokens::new()
+        None => Tokens()
       }
       let pat = match pattern {
         Some(p) =>
@@ -199,7 +197,7 @@ fn output_newtype(
               "err": lit_str("doesn't match pattern \"\{p}\""),
             },
           )
-        None => Tokens::new()
+        None => Tokens()
       }
       derive_set.remove("::serde::Deserialize") |> ignore
       quote(
@@ -239,14 +237,10 @@ fn output_newtype(
       )
     }
   }
-  let vis = if d.constraints is NoConstraints {
-    ident("pub")
-  } else {
-    Tokens::new()
-  }
+  let vis = if d.constraints is NoConstraints { ident("pub") } else { Tokens() }
   let default_impl = match d.default {
     Some(value) => {
-      guard output_value(space, e, value, Tokens::new()) is Some(v) else {
+      guard output_value(space, e, value, Tokens()) is Some(v) else {
         raise @typify.TypifyError::Panic(
           "called `Option::unwrap()` on a `None` value (newtype default)",
         )
@@ -256,7 +250,7 @@ fn output_newtype(
         args={ "type_name": type_name, "v": v },
       )
     }
-    None => Tokens::new()
+    None => Tokens()
   }
   let derives = strings_to_derives(derive_set.to_array(), e.extra_derives, [])
   let attrs = strings_to_attrs(e.extra_attrs, space.settings.extra_attrs)

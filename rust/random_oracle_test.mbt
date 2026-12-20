@@ -19,7 +19,7 @@ test "random schemas agree with upstream typify" {
     compared += 1
     let result = try {
       let root = @schema.RootSchema::from_json_str(schema.to_string())
-      let space = @typify.TypeSpace::new(@typify.TypeSpaceSettings::default())
+      let space = @typify.TypeSpace(@typify.TypeSpaceSettings::default())
       ignore(space.add_root_schema(root))
       let types = space
         .entries()

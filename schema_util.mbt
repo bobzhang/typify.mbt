@@ -393,7 +393,7 @@ priv struct StringValidator {
 }
 
 ///|
-fn StringValidator::new(
+fn StringValidator::StringValidator(
   type_name : Name,
   validation : @schema.StringValidation?,
 ) -> StringValidator raise TypifyError {
@@ -404,7 +404,7 @@ fn StringValidator::new(
         None => None
         Some(p) =>
           Some(
-            @regex.Regex::new(p) catch {
+            @regex.Regex(p) catch {
               e =>
                 raise InvalidSchema(
                   type_name=type_name.into_option(),

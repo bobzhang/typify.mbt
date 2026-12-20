@@ -37,7 +37,7 @@ pub fn output_value(
     Newtype({ name, type_id, .. }) => {
       // Upstream interpolates an `Option` here: `None` renders as nothing.
       let inner = output_value(space, entry(space, type_id), value, scope).unwrap_or(
-        Tokens::new(),
+        Tokens(),
       )
       Some(
         quote("#scope #ident ( #inner )", args={
@@ -213,7 +213,7 @@ fn value_for_external_enum(
     Item(type_id) => {
       // Upstream interpolates an `Option` here: `None` renders as nothing.
       let item = output_value(space, entry(space, type_id), var_value, scope).unwrap_or(
-        Tokens::new(),
+        Tokens(),
       )
       Some(quote("#path ( #item )", args={ "path": path, "item": item }))
     }
@@ -390,13 +390,13 @@ fn value_for_struct_props(
         out.push(quote("#n: Default::default()", args={ "n": name_ident }))
     }
   }
-  let direct = @collections.StrSet::new()
+  let direct = @collections.StrSet()
   for prop in properties {
     if serialized_name(prop) is Some(name) {
       direct.add(name)
     }
   }
-  let extra = @collections.StrMap::new()
+  let extra = @collections.StrMap()
   for k, v in map {
     if !direct.contains(k) {
       extra.set(k, v)

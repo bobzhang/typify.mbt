@@ -31,7 +31,7 @@ pub(all) struct Match {
 
 ///|
 /// Compile `pattern` (`regress::Regex::new`).
-pub fn Regex::new(pattern : StringView) -> Regex raise RegexError {
+pub fn Regex::Regex(pattern : StringView) -> Regex raise RegexError {
   let input = []
   for c in pattern {
     input.push(c.to_int())
@@ -67,7 +67,7 @@ pub fn Regex::find(self : Regex, text : StringView) -> Match? {
     off += c.utf16_len()
   }
   offsets.push(off)
-  let m = Matcher::new(chars, self.group_count)
+  let m = Matcher(chars, self.group_count)
   for start in 0..<=chars.length() {
     match m.run(self.node, start) {
       Some(end) => return Some({ start: offsets[start], end: offsets[end], })
