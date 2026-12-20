@@ -164,7 +164,7 @@ tests in [examples/evolution](examples/evolution).
 
 ```moonbit
 let root = @schema.RootSchema::from_json_str(schema_text)
-let space = @typify.TypeSpace::new(@typify.TypeSpaceSettings::default())
+let space = @typify.TypeSpace(@typify.TypeSpaceSettings::default())
 space.add_root_schema(root)
 let rust : String = @rust.to_stream(space).to_string()
 let moonbit : String = @moonbit.generate(space)
