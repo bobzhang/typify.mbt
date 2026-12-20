@@ -9,8 +9,8 @@ pub fn compare_str(a : StringView, b : StringView) -> Int32 {
   let la = a.length()
   let lb = b.length()
   for i = 0, j = 0; i < la && j < lb; {
-    let ca = a.code_unit_at(i).to_int()
-    let cb = b.code_unit_at(j).to_int()
+    let ca = a[i].to_int()
+    let cb = b[j].to_int()
     if ca == cb {
       continue i + 1, j + 1
     }
