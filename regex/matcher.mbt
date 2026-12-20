@@ -9,7 +9,7 @@ priv struct Matcher {
 }
 
 ///|
-fn Matcher::new(input : Array[Int32], group_count : Int32) -> Matcher {
+fn Matcher::Matcher(input : Array[Int32], group_count : Int32) -> Matcher {
   { input, caps: Array::make(group_count * 2, -1), }
 }
 

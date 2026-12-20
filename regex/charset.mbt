@@ -6,13 +6,13 @@ priv struct CharSet {
 }
 
 ///|
-fn CharSet::new() -> CharSet {
+fn CharSet::CharSet() -> CharSet {
   { ranges: [], }
 }
 
 ///|
 fn CharSet::from_ranges(ranges : Array[(Int32, Int32)]) -> CharSet {
-  let s = CharSet::new()
+  let s = CharSet()
   for r in ranges {
     s.add(r.0, r.1)
   }

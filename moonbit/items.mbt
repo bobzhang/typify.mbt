@@ -1002,7 +1002,7 @@ pub fn generate_with(
   space : @typify.TypeSpace,
   options : Options,
 ) -> String raise OptionsError {
-  let gen = Gen::new(space, options)
+  let gen = Gen(space, options)
   let out = StringBuilder()
   out.write_string(header)
   if !options.strict_warnings {
@@ -1237,7 +1237,7 @@ fn Gen::finish_item(
 ///|
 /// The MoonBit name generated for a named type.
 pub fn type_name_of(space : @typify.TypeSpace, id : @typify.TypeId) -> String {
-  let gen = Gen::new(space, Options::default()) catch {
+  let gen = Gen(space, Options::default()) catch {
     e => abort("type_name_of: \{e}")
   }
   gen.type_name(id)

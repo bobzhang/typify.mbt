@@ -49,7 +49,7 @@ let conversion_error_item : String =
 ///|
 /// All Rust code for the type space, as tokens (upstream `to_stream`).
 pub fn to_stream(space : @typify.TypeSpace) -> Tokens raise @typify.TypifyError {
-  let output = OutputSpace::new()
+  let output = OutputSpace()
   for pair in space.entries() {
     output_entry(space, pair.1, output)
   }

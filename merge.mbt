@@ -391,7 +391,7 @@ fn try_merge_schema_object_not(
   }
   match (schema_object.object, not_object.object) {
     (Some(obj), Some(not_obj)) => {
-      let properties = @collections.StrMap::new()
+      let properties = @collections.StrMap()
       for name, prop_schema in obj.properties {
         match not_obj.properties.get(name) {
           Some(not_prop) =>
@@ -766,7 +766,7 @@ fn merge_so_object(
   )
   // Properties of a, then those only in b, resolved and checked in order
   // (upstream short-circuits on the first unsatisfiable required property).
-  let properties = @collections.StrMap::new()
+  let properties = @collections.StrMap()
   let add = (name : String, resolved : @schema.Schema) => {
     match resolved {
       Bool(false) if required.contains(name) => false
@@ -810,7 +810,7 @@ fn merge_so_object(
       additional_properties,
       max_properties,
       min_properties,
-      pattern_properties: @collections.StrMap::new(),
+      pattern_properties: @collections.StrMap(),
       property_names: None,
     }),
   )

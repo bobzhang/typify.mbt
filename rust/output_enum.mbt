@@ -11,12 +11,12 @@ fn output_variant(
   let variant_name = ident(ident_name)
   let doc = match variant.description {
     Some(s) => quote("#[doc = #s]", args={ "s": lit_str(s) })
-    None => Tokens::new()
+    None => Tokens()
   }
   let serde = if variant.raw_name != ident_name {
     quote("#[serde(rename = #s)]", args={ "s": lit_str(variant.raw_name) })
   } else {
-    Tokens::new()
+    Tokens()
   }
   let head = concat([doc, serde, variant_name])
   match variant.details {
@@ -40,7 +40,7 @@ fn output_variant(
       let streams = props.map(prop => {
         let prop_doc = match prop.description {
           Some(s) => quote("#[doc = #s]", args={ "s": lit_str(s) })
-          None => Tokens::new()
+          None => Tokens()
         }
         let prop_entry = entry(space, prop.type_id)
         let (prop_serde, _) = generate_serde_attr(
@@ -110,7 +110,7 @@ fn output_enum(
     options.push(quote("deny_unknown_fields"))
   }
   let serde = if options.is_empty() {
-    Tokens::new()
+    Tokens()
   } else {
     quote("#[serde( #opts )]", args={ "opts": join(options, ',') })
   }
@@ -166,11 +166,11 @@ fn output_enum(
       },
     )
   } else {
-    Tokens::new()
+    Tokens()
   }
   let default_impl = match d.default {
     Some(value) => {
-      guard output_value(space, e, value, Tokens::new()) is Some(v) else {
+      guard output_value(space, e, value, Tokens()) is Some(v) else {
         raise @typify.TypifyError::Panic(
           "called `Option::unwrap()` on a `None` value (enum default)",
         )
@@ -180,7 +180,7 @@ fn output_enum(
         args={ "type_name": type_name, "v": v },
       )
     }
-    None => Tokens::new()
+    None => Tokens()
   }
   let untagged_from_str = if d.bespoke_impls.contains(UntaggedFromStr) {
     let tries = concat(
@@ -203,7 +203,7 @@ fn output_enum(
       args={ "type_name": type_name, "tries": tries },
     )
   } else {
-    Tokens::new()
+    Tokens()
   }
   let untagged_display = if d.bespoke_impls.contains(UntaggedDisplay) {
     let arms = concat(
@@ -224,7 +224,7 @@ fn output_enum(
       args={ "type_name": type_name, "arms": arms },
     )
   } else {
-    Tokens::new()
+    Tokens()
   }
   let convenience_from = concat(
     unique_payload_variants(d.variants).map(v => {
@@ -232,7 +232,7 @@ fn output_enum(
         Item(type_id) => {
           let variant_type = entry(space, type_id)
           if variant_type.details is String {
-            return Tokens::new()
+            return Tokens()
           }
           quote(
             "impl ::std::convert::From<#t> for #type_name { fn from(value: #t) -> Self { Self::#v(value) } }",
@@ -267,7 +267,7 @@ fn output_enum(
             },
           )
         }
-        _ => Tokens::new()
+        _ => Tokens()
       }
     }),
   )

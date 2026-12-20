@@ -5,13 +5,13 @@ struct StrSet {
 }
 
 ///|
-pub fn StrSet::new() -> StrSet {
-  { map: StrMap::new(), }
+pub fn StrSet::StrSet() -> StrSet {
+  { map: StrMap(), }
 }
 
 ///|
 pub fn StrSet::from_array(items : ArrayView[String]) -> StrSet {
-  let s = StrSet::new()
+  let s = StrSet()
   for item in items {
     s.add(item)
   }

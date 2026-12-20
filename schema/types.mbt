@@ -186,9 +186,9 @@ pub fn ObjectValidation::default() -> ObjectValidation {
   {
     max_properties: None,
     min_properties: None,
-    required: @collections.StrSet::new(),
-    properties: @collections.StrMap::new(),
-    pattern_properties: @collections.StrMap::new(),
+    required: @collections.StrSet(),
+    properties: @collections.StrMap(),
+    pattern_properties: @collections.StrMap(),
     additional_properties: None,
     property_names: None,
   }
@@ -208,7 +208,7 @@ pub fn SchemaObject::default() -> SchemaObject {
     array: None,
     object: None,
     reference: None,
-    extensions: @collections.StrMap::new(),
+    extensions: @collections.StrMap(),
   }
 }
 

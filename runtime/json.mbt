@@ -112,7 +112,7 @@ pub fn json_to_value(
       let o = if preserve_order {
         @collections.StrMap::new_ordered()
       } else {
-        @collections.StrMap::new()
+        @collections.StrMap()
       }
       for k, v in m {
         o.set(k, json_to_value(v, preserve_order~))

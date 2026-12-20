@@ -51,7 +51,7 @@ pub struct TypeSpacePatch {
 }
 
 ///|
-pub fn TypeSpacePatch::new() -> TypeSpacePatch {
+pub fn TypeSpacePatch::TypeSpacePatch() -> TypeSpacePatch {
   { rename: None, derives: [], attrs: [], }
 }
 

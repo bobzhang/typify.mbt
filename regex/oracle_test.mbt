@@ -15209,7 +15209,7 @@ test "differential: regress 0.12.0" {
   let failures = []
   for case in regex_cases {
     let (pattern, subject, expected) = case
-    let got = try @regex.Regex::new(pattern) catch {
+    let got = try @regex.Regex(pattern) catch {
       e => "ERR: \{e}"
     } noraise {
       re =>

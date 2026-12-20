@@ -50,7 +50,7 @@ fn TypeSpace::convert_string(
         Some(v) => {
           if v.pattern is Some(pattern) {
             ignore(
-              @regex.Regex::new(pattern) catch {
+              @regex.Regex(pattern) catch {
                 e =>
                   raise InvalidSchema(
                     type_name=type_name.into_option(),
@@ -82,14 +82,14 @@ fn TypeSpace::convert_enum_string(
   validation : @schema.StringValidation?,
 ) -> Converted raise TypifyError {
   let mut has_null = false
-  let validator = StringValidator::new(type_name, validation)
+  let validator = StringValidator(type_name, validation)
   let variants = []
   for value in enum_values {
     match value {
       Null => has_null = true
       String(variant_name) =>
         if validator.is_valid(variant_name) {
-          variants.push(Variant::new(variant_name, None, Simple))
+          variants.push(Variant(variant_name, None, Simple))
         }
       _ => raise BadValue("string", value)
     }

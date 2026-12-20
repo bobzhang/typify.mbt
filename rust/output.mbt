@@ -26,8 +26,8 @@ struct OutputSpace {
 }
 
 ///|
-pub fn OutputSpace::new() -> OutputSpace {
-  { items: Array::makei(4, _ => @collections.StrMap::new()), }
+pub fn OutputSpace::OutputSpace() -> OutputSpace {
+  { items: Array::makei(4, _ => @collections.StrMap()), }
 }
 
 ///|
@@ -41,7 +41,7 @@ pub fn OutputSpace::add_item(
   match m.get(order_hint) {
     Some(existing) => existing.append(stream)
     None => {
-      let t = Tokens::new()
+      let t = Tokens()
       t.append(stream)
       m.set(order_hint, t)
     }
@@ -63,7 +63,7 @@ pub fn OutputSpace::contains(self : OutputSpace, needle : String) -> Bool {
 
 ///|
 pub fn OutputSpace::into_stream(self : OutputSpace) -> Tokens {
-  let out = Tokens::new()
+  let out = Tokens()
   for i, m in self.items {
     if m.is_empty() {
       continue

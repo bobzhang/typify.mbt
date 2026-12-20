@@ -10,7 +10,7 @@ struct StrMap[V] {
 }
 
 ///|
-pub fn[V] StrMap::new() -> StrMap[V] {
+pub fn[V] StrMap::StrMap() -> StrMap[V] {
   { entries: [], ordered: false, }
 }
 
@@ -36,7 +36,7 @@ pub fn[V] StrMap::is_ordered(self : StrMap[V]) -> Bool {
 ///|
 /// Build a map from pairs; later duplicates overwrite earlier ones.
 pub fn[V] StrMap::from_array(pairs : ArrayView[(String, V)]) -> StrMap[V] {
-  let m = StrMap::new()
+  let m = StrMap()
   for pair in pairs {
     m.set(pair.0, pair.1)
   }

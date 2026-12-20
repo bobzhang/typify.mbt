@@ -29,7 +29,7 @@ fn schemas_settings(
   .with_replacement("HandGeneratedType", "String", [Display])
   .with_patch(
     "TypeThatNeedsMoreDerives",
-    @typify.TypeSpacePatch::new()
+    @typify.TypeSpacePatch()
     .with_rename("TypeThatHasMoreDerives")
     .with_derive("Eq")
     .with_derive("PartialEq"),

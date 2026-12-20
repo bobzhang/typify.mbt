@@ -115,7 +115,7 @@ pub using @regex {type Regex}
 ///|
 /// Compile a pattern that is known to be valid.
 pub fn regex(pattern : String) -> Regex {
-  @regex.Regex::new(pattern) catch {
+  @regex.Regex(pattern) catch {
     e => abort("invalid pattern \{pattern}: \{e}")
   }
 }

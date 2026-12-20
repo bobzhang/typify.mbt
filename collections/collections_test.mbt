@@ -52,7 +52,7 @@ test "compare_str is antisymmetric" {
 
 ///|
 test "StrMap basic operations" {
-  let m : @collections.StrMap[Int32] = @collections.StrMap::new()
+  let m : @collections.StrMap[Int32] = @collections.StrMap()
   m.set("b", 2)
   m.set("aa", 1)
   m.set("c", 3)
@@ -72,7 +72,7 @@ test "StrMap basic operations" {
 ///|
 test "StrMap behaves like a model map with sorted keys" {
   @quickcheck.check((ops : Array[(String, Int32)]) => {
-    let m = @collections.StrMap::new()
+    let m = @collections.StrMap()
     let model : Map[String, Int32] = Map([])
     for op in ops {
       m.set(op.0, op.1)

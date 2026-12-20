@@ -607,7 +607,7 @@ fn de_json_with(d : De, preserve_order : Bool) -> Json raise DeError {
       let o = if preserve_order {
         @collections.StrMap::new_ordered()
       } else {
-        @collections.StrMap::new()
+        @collections.StrMap()
       }
       for e in de_map_entries(d) {
         guard e.0 is Value(String(key), _) else { continue }

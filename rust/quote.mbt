@@ -208,7 +208,7 @@ fn instantiate(
           None => abort("quote: missing argument #\{name}")
         }
       TplGroup(delim, inner) => {
-        let g = Tokens::new()
+        let g = Tokens()
         instantiate(inner, args, g)
         out.push(Group(delim, g))
       }
@@ -222,7 +222,7 @@ pub fn quote(
   template : String,
   args~ : Map[String, Tokens] = Map([]),
 ) -> Tokens {
-  let out = Tokens::new()
+  let out = Tokens()
   instantiate(lex_template(template), args, out)
   out
 }
@@ -231,7 +231,7 @@ pub fn quote(
 /// Tokens for a Rust path or type as `syn` prints it (e.g. a derive name or
 /// a native type path): operator-based spacing like `quote!`.
 pub fn path_tokens(path : String) -> Tokens {
-  let out = Tokens::new()
+  let out = Tokens()
   instantiate(
     TplLexer::{ chars: path.to_array(), pos: 0, }
     .lex(None)
@@ -260,7 +260,7 @@ pub fn parse_tokens(src : String) -> Tokens {
     "~!@#$%^&*-=+|;:,<.>/?'".contains_char(c)
   }
   fn go(chars : Array[Char], pos : Ref[Int32], close : Char?) -> Tokens {
-    let out = Tokens::new()
+    let out = Tokens()
     for ;; {
       guard chars.get(pos.val) is Some(c) else { break }
       if Some(c) == close {

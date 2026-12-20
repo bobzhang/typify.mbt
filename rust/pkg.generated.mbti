@@ -56,10 +56,10 @@ pub(all) enum Delim {
 }
 
 type OutputSpace
+pub fn OutputSpace::OutputSpace() -> Self
 pub fn OutputSpace::add_item(Self, OutputSpaceMod, String, Tokens) -> Unit
 pub fn OutputSpace::contains(Self, String) -> Bool
 pub fn OutputSpace::into_stream(Self) -> Tokens
-pub fn OutputSpace::new() -> Self
 
 #derive(Eq, @debug.Debug)
 pub(all) enum OutputSpaceMod {
@@ -79,10 +79,10 @@ pub(all) enum Token {
 
 #derive(Eq, @debug.Debug)
 type Tokens
+pub fn Tokens::Tokens() -> Self
 pub fn Tokens::append(Self, Self) -> Unit
 pub fn Tokens::from_array(Array[Token]) -> Self
 pub fn Tokens::is_empty(Self) -> Bool
-pub fn Tokens::new() -> Self
 pub fn Tokens::push(Self, Token) -> Unit
 pub fn Tokens::to_string(Self) -> String
 pub fn Tokens::tokens(Self) -> Array[Token]

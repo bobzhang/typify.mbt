@@ -28,7 +28,7 @@ priv struct Gen {
 }
 
 ///|
-fn Gen::new(
+fn Gen::Gen(
   space : @typify.TypeSpace,
   options : Options,
 ) -> Gen raise OptionsError {
@@ -54,7 +54,7 @@ fn Gen::new(
       replaced[id] = r
     }
   }
-  let type_scope = Scope::new()
+  let type_scope = Scope()
   let names : Map[Int32, String] = Map([])
   let ctors : Map[Int32, Array[String]] = Map([])
   let fields : Map[String, Array[String]] = Map([])
@@ -83,7 +83,7 @@ fn Gen::new(
             )
           }
         }
-        let scope = Scope::new()
+        let scope = Scope()
         ctors[id.0] = d.variants.map(v => {
           match renames.get(v.raw_name) {
             Some(custom) => scope.alloc(custom)
@@ -120,7 +120,7 @@ fn Gen::new(
     names,
     ctors,
     fields,
-    globals: Scope::new(),
+    globals: Scope(),
     defaults: {},
     sorted_maps: map_type.contains("BTreeMap"),
     ordered_json: space.settings.preserve_property_order,
@@ -260,7 +260,7 @@ fn emitted_types(
 
 ///|
 fn alloc_fields(props : Array[@typify.StructProperty]) -> Array[String] {
-  let scope = Scope::new()
+  let scope = Scope()
   props.map(p => scope.alloc(lower_ident(p.name)))
 }
 

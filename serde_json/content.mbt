@@ -61,7 +61,7 @@ pub fn Content::to_value(
       let o = if preserve_order {
         @collections.StrMap::new_ordered()
       } else {
-        @collections.StrMap::new()
+        @collections.StrMap()
       }
       for e in entries {
         if e.key_error is Some(err) {

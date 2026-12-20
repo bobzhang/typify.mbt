@@ -1,6 +1,6 @@
 ///|
 fn find(pattern : String, text : String) -> String {
-  let re = @regex.Regex::new(pattern) catch { e => return "ERR: \{e}" }
+  let re = @regex.Regex(pattern) catch { e => return "ERR: \{e}" }
   match re.find(text) {
     Some(m) => "\{m.start}..\{m.end}"
     None => "NONE"
@@ -82,7 +82,7 @@ fn escape_literal(s : String) -> String {
 ///|
 test "an escaped literal matches itself exactly" {
   @quickcheck.check((s : String) => {
-    let re = @regex.Regex::new("^" + escape_literal(s) + "$") catch {
+    let re = @regex.Regex("^" + escape_literal(s) + "$") catch {
       _ => return false
     }
     re.find(s) == Some({ start: 0, end: s.length(), })
@@ -92,7 +92,7 @@ test "an escaped literal matches itself exactly" {
 ///|
 test "matches lie within the subject" {
   @quickcheck.check((s : String) => {
-    let re = @regex.Regex::new("[a-m]+|\\d") catch { _ => return false }
+    let re = @regex.Regex("[a-m]+|\\d") catch { _ => return false }
     match re.find(s) {
       Some(m) => 0 <= m.start && m.start <= m.end && m.end <= s.length()
       None => true

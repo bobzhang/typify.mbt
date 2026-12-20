@@ -107,7 +107,7 @@ pub(all) struct Variant {
 }
 
 ///|
-pub fn Variant::new(
+pub fn Variant::Variant(
   raw_name : String,
   description : String?,
   details : VariantDetails,
@@ -221,8 +221,8 @@ pub(all) struct TypeEntry {
 pub fn TypeEntry::from_details(details : TypeEntryDetails) -> TypeEntry {
   {
     details,
-    extra_derives: @collections.StrSet::new(),
-    extra_attrs: @collections.StrSet::new(),
+    extra_derives: @collections.StrSet(),
+    extra_attrs: @collections.StrSet(),
   }
 }
 

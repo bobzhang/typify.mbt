@@ -22,10 +22,10 @@ pub(all) struct Match {
 }
 
 type Regex
+pub fn Regex::Regex(StringView) -> Self raise RegexError
 pub fn Regex::as_str(Self) -> String
 pub fn Regex::find(Self, StringView) -> Match?
 pub fn Regex::is_match(Self, StringView) -> Bool
-pub fn Regex::new(StringView) -> Self raise RegexError
 
 // Type aliases
 

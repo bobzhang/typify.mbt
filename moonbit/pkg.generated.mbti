@@ -51,7 +51,7 @@ pub(all) struct TypeOptions {
   variants : Map[String, String]
   mut replace : (String, Codec)?
 }
-pub fn TypeOptions::new() -> Self
+pub fn TypeOptions::TypeOptions() -> Self
 
 #derive(Eq, @debug.Debug)
 pub(all) enum Visibility {

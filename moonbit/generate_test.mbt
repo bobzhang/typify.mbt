@@ -1,6 +1,6 @@
 ///|
 fn gen(schema : String) -> String raise {
-  let space = @typify.TypeSpace::new(@typify.TypeSpaceSettings::default())
+  let space = @typify.TypeSpace(@typify.TypeSpaceSettings::default())
   ignore(space.add_root_schema(@schema.RootSchema::from_json_str(schema)))
   @moonbit.generate(space)
 }
@@ -59,7 +59,7 @@ test "preserve property order" {
     #| "properties": {"version": {"type": "integer"}, "id": {"type": "string"},
     #|   "data": {}}}
   let gen_with = (preserve : Bool) => {
-    let space = @typify.TypeSpace::new(
+    let space = @typify.TypeSpace(
       @typify.TypeSpaceSettings::default().with_preserve_property_order(
         preserve,
       ),

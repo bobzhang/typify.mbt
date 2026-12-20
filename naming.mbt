@@ -160,7 +160,7 @@ priv struct TypePatch {
 }
 
 ///|
-fn TypePatch::new(
+fn TypePatch::TypePatch(
   settings : TypeSpaceSettings,
   type_name : String,
 ) -> TypePatch {
@@ -168,8 +168,8 @@ fn TypePatch::new(
     None =>
       {
         name: type_name,
-        derives: @collections.StrSet::new(),
-        attrs: @collections.StrSet::new(),
+        derives: @collections.StrSet(),
+        attrs: @collections.StrSet(),
       }
     Some(patch) =>
       {

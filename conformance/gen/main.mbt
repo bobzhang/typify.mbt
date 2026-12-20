@@ -70,7 +70,7 @@ fn Gen::any(self : Gen, depth : Int32) -> @serde_json.Value {
     3 | 4 => String(self.pick(sample_strings))
     5 => Array(Array::makei(self.below(3), _ => self.any(depth + 1)))
     _ => {
-      let o = @collections.StrMap::new()
+      let o = @collections.StrMap()
       for i in 0..<self.below(3) {
         o.set("k\{i}", self.any(depth + 1))
       }
@@ -215,7 +215,7 @@ fn Gen::object_for(
   o : @schema.SchemaObject,
   depth : Int32,
 ) -> @serde_json.Value {
-  let out = @collections.StrMap::new()
+  let out = @collections.StrMap()
   guard o.object is Some(v) else {
     if self.chance(50) {
       out.set("key", self.any(depth + 1))
@@ -281,7 +281,7 @@ fn Gen::value(
     match (sub.all_of, sub.any_of, sub.one_of) {
       (Some(all), _, _) => {
         // Merge object instances of every member.
-        let merged = @collections.StrMap::new()
+        let merged = @collections.StrMap()
         let mut last = @serde_json.Value::Null
         for s in all {
           let v = self.value(s, depth + 1)
