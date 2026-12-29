@@ -194,7 +194,7 @@ unit tests pass.
 - CLI parity: `-b/-B`, `-d`, `-a`, `-o` (default `input.rs`, `-` for stdout), `--crate`,
   `--map-type`, `--unknown-crates`, and the 4 `#![allow(clippy::…)]` prelude lines.
 
-Accepted when: `scripts/check-rust-goldens.sh` passes for **all 23 schema goldens and the 3 `.out`
+Accepted when: `moon run --target wasm scripts/check-rust-goldens.mbtx` passes for **all 23 schema goldens and the 3 `.out`
 files**, byte-equal after `rustfmt` on both sides (§6.1).
 
 ### M5: MoonBit backend
@@ -315,7 +315,7 @@ Unit tests (ported upstream `#[test]`s plus our own) and property tests
 (ordering, parse/print roundtrips), bounded random schemas (conversion never crashes, generated
 code type-checks), naming-collision generators, and random instances for codec agreement.
 
-### 6.1 Rust golden oracle (`scripts/check-rust-goldens.sh`)
+### 6.1 Rust golden oracle (`scripts/check-rust-goldens.mbtx`)
 
 For each `typify/tests/schemas/*.json` (with the settings from `typify/tests/schemas.rs`: builder,
 the `HandGeneratedType` replacement, the `TypeThatNeedsMoreDerives` patch, the `{"enum":[1,"one"]}`

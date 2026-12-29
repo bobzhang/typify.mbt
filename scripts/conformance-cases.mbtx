@@ -1,0 +1,135 @@
+----
+import {
+  "moonbitlang/core/async/fs",
+  "moonbitlang/core/async/process",
+  "moonbitlang/core/env",
+  "moonbitlang/core/path",
+}
+----
+
+///|
+/// Generate conformance instances from the fixture schemas and record the
+/// behaviour of upstream typify's generated Rust (serde) on each of them.
+///   conformance/cases/<name>.tsv       schema<TAB>Type<TAB>json
+///   conformance/cases/<name>.expected  OK <json> | ERR <message> | NOTYPE
+async fn find_root() -> String {
+  let starts : Array[String] = []
+  if @env.current_dir() is Some(cwd) {
+    starts.push(cwd)
+  }
+  let args = @env.args()
+  if !args.is_empty() {
+    starts.push(@path.Path(args[0]).dirname().to_string())
+  }
+  for start in starts {
+    let mut dir = @path.Path(start).resolve() catch { _ => @path.Path(start) }
+    while true {
+      let candidate = dir.join(@path.Path("moon.mod")).to_string()
+      let ok = @fs.exists(candidate) catch { _ => false }
+      if ok {
+        return dir.to_string()
+      }
+      let parent = dir.dirname()
+      if parent == dir {
+        break
+      }
+      dir = parent
+    }
+  }
+  fail("cannot locate repository root (moon.mod)")
+}
+
+///|
+fn env_or(name : String, fallback : String) -> String {
+  match @env.get_env_var(name) {
+    Some(value) if !value.is_empty() => value
+    _ => fallback
+  }
+}
+
+///|
+fn count_newlines(data : Bytes) -> Int32 {
+  let mut count = 0
+  for b in data {
+    if b == b'\n' {
+      count += 1
+    }
+  }
+  count
+}
+
+///|
+fn main {
+  let root = find_root()
+  let toolchain = env_or("TOOLCHAIN", "1.97.1")
+  let per_type = env_or("PER_TYPE", "16")
+  let github_per_type = env_or("GITHUB_PER_TYPE", "4")
+
+  @fs.mkdir("\{root}/conformance/cases", recursive=true, allow_existing=true)
+
+  @process.run(
+    "moon",
+    ["build", "--target", "wasm", "conformance/gen"],
+    cwd=root,
+    stdout=Discard,
+    accepted_exit_code=code => code == 0,
+  )
+  |> ignore
+
+  let gen = "_build/wasm/debug/build/conformance/gen/gen.wasm"
+
+  @process.run(
+    "rustup",
+    ["run", toolchain, "cargo", "build", "--offline", "-q", "--release"],
+    cwd="\{root}/conformance/rust",
+    accepted_exit_code=code => code == 0,
+  )
+  |> ignore
+
+  let harness = "\{root}/conformance/rust/target/release/conformance-rust"
+  let oracle_dir = "\{root}/tests/oracle/typify"
+  let oracle_files = @fs.readdir(oracle_dir)
+  oracle_files.sort_by(String::lexical_compare)
+  for file in oracle_files {
+    guard file.strip_suffix(".tokens") is Some(name_view) else { continue }
+    let name = name_view.to_owned()
+    let src = match name {
+      "vega" | "various-enums-json-schema" => continue
+      "maps_custom" => "tests/upstream/schemas/maps.json"
+      "github" => "tests/upstream/impl/github.json"
+      _ => "tests/upstream/schemas/\{name}.json"
+    }
+    let n = if name == "github" { github_per_type } else { per_type }
+    let tsv_rel = "conformance/cases/\{name}.tsv"
+    let tsv_abs = "\{root}/\{tsv_rel}"
+    let exp_abs = "\{root}/conformance/cases/\{name}.expected"
+
+    @process.run("moonrun", [gen, "--", src, name, tsv_rel, n], cwd=root, accepted_exit_code=code => {
+      code == 0
+    })
+    |> ignore
+
+    @process.run(
+      harness,
+      [],
+      cwd=root,
+      stdin=FromFile(tsv_abs),
+      stdout=ToFile(exp_abs),
+      accepted_exit_code=code => code == 0,
+    )
+    |> ignore
+
+    let total = count_newlines(@fs.read_binary(tsv_abs))
+    let expected_lines = @fs.read_lines(exp_abs)
+    let mut ok = 0
+    let mut notype = 0
+    for line in expected_lines {
+      if line.has_prefix("OK") {
+        ok += 1
+      } else if line.has_prefix("NOTYPE") {
+        notype += 1
+      }
+    }
+    println("\{name}: \{total} cases, \{ok} accepted, \{notype} without a type")
+  }
+}
