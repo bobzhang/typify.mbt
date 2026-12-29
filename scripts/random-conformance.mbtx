@@ -1,0 +1,285 @@
+----
+import {
+  "moonbitlang/core/async/fs",
+  "moonbitlang/core/async/process",
+  "moonbitlang/core/env",
+  "moonbitlang/core/path",
+  "moonbitlang/core/set",
+}
+----
+
+///|
+/// Conformance of the MoonBit backend on random schemas: upstream typify's
+/// Rust (compiled with serde) versus the generated MoonBit, on instances
+/// generated from each schema. Everything is written to conformance/random
+/// (git-ignored); remove it afterwards to keep `moon check` fast.
+///   moon run --target wasm scripts/random-conformance.mbtx -- [cases.jsonl] [schemas] [instances-per-type]
+async fn find_root() -> String {
+  let starts : Array[String] = []
+  if @env.current_dir() is Some(cwd) {
+    starts.push(cwd)
+  }
+  let args = @env.args()
+  if !args.is_empty() {
+    starts.push(@path.Path(args[0]).dirname().to_string())
+  }
+  for start in starts {
+    let mut dir = @path.Path(start).resolve() catch { _ => @path.Path(start) }
+    while true {
+      let candidate = dir.join(@path.Path("moon.mod")).to_string()
+      let ok = @fs.exists(candidate) catch { _ => false }
+      if ok {
+        return dir.to_string()
+      }
+      let parent = dir.dirname()
+      if parent == dir {
+        break
+      }
+      dir = parent
+    }
+  }
+  fail("cannot locate repository root (moon.mod)")
+}
+
+///|
+fn env_or(name : String, fallback : String) -> String {
+  match @env.get_env_var(name) {
+    Some(value) if !value.is_empty() => value
+    _ => fallback
+  }
+}
+
+///|
+fn arg_or(args : Array[String], idx : Int32, fallback : String) -> String {
+  match args.get(idx) {
+    Some(value) if !value.is_empty() => value
+    _ => fallback
+  }
+}
+
+///|
+/// Find the newest `conformance-rust-*/out/generated.rs` under cargo's build dir.
+async fn find_latest_generated_rs(root : String) -> String {
+  let build_dir = "\{root}/conformance/rust/target/release/build"
+  let mut best_path : String? = None
+  let mut best_mtime : @fs.Timestamp? = None
+  for entry in @fs.readdir(build_dir) {
+    if !entry.has_prefix("conformance-rust-") {
+      continue
+    }
+    let candidate = "\{build_dir}/\{entry}/out/generated.rs"
+    if !@fs.exists(candidate) {
+      continue
+    }
+    let mt = @fs.mtime(candidate)
+    match best_mtime {
+      None => {
+        best_path = Some(candidate)
+        best_mtime = Some(mt)
+      }
+      Some(prev) if mt > prev => {
+        best_path = Some(candidate)
+        best_mtime = Some(mt)
+      }
+      _ => ()
+    }
+  }
+  match best_path {
+    Some(p) => p
+    None => fail("no generated.rs found under \{build_dir}")
+  }
+}
+
+///|
+/// Extract sorted unique 1-based line numbers referenced as `generated.rs:<num>`.
+fn extract_generated_rs_lines(log : String) -> Array[Int32] {
+  let needle = "generated.rs:"
+  let seen : @set.Set[Int32] = @set.Set([])
+  let mut rest : StringView = log
+  while rest.find(needle) is Some(pos) {
+    let after = rest[pos + needle.length():]
+    let mut n = 0
+    let mut digits = 0
+    for c in after {
+      if c >= '0' && c <= '9' {
+        n = n * 10 + (c.to_int() - '0'.to_int())
+        digits += 1
+      } else {
+        break
+      }
+    }
+    if digits > 0 {
+      seen.insert(n)
+    }
+    rest = after
+  }
+  let lines = seen.to_array()
+  lines.sort()
+  lines
+}
+
+///|
+/// Extract module name from a line matching `^pub mod ([a-z0-9_]+)`.
+fn extract_mod_name(line : String) -> String? {
+  guard line.strip_prefix("pub mod ") is Some(rest) else { return None }
+  let buf = StringBuilder()
+  for c in rest {
+    if (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '_' {
+      buf.write_char(c)
+    } else {
+      break
+    }
+  }
+  let name = buf.to_string()
+  if name.is_empty() {
+    None
+  } else {
+    Some(name)
+  }
+}
+
+///|
+fn main {
+  let root = find_root()
+  let args = @env.args()
+  let cases = arg_or(args, 1, "tests/oracle/typify-random/cases.jsonl")
+  let count = arg_or(args, 2, "200")
+  let per_type = arg_or(args, 3, "12")
+  let toolchain = env_or("TOOLCHAIN", "1.97.1")
+
+  let random_dir = "\{root}/conformance/random"
+  @fs.remove(random_dir, recursive=true, allow_missing=true)
+
+  @process.run(
+    "moon",
+    ["build", "--target", "wasm", "conformance/codegen", "conformance/gen"],
+    cwd=root,
+    stdout=Discard,
+    accepted_exit_code=code => code == 0,
+  )
+  |> ignore
+
+  let codegen = "_build/wasm/debug/build/conformance/codegen/codegen.wasm"
+  @process.run("moonrun", [codegen, "random", cases, count], cwd=root, accepted_exit_code=code => {
+    code == 0
+  })
+  |> ignore
+
+  // Upstream sometimes emits Rust that does not compile (e.g. duplicate type
+  // names); drop those schemas until the harness builds.
+  let tokens = "\{random_dir}/tokens"
+  let rustc_log = "\{random_dir}/rustc.log"
+  let mut built = false
+  for _ in 0..<10 {
+    let res = @process.run(
+      "rustup",
+      ["run", toolchain, "cargo", "build", "--offline", "-q", "--release"],
+      cwd="\{root}/conformance/rust",
+      extra_env={ "CONFORMANCE_RANDOM": tokens },
+      stderr=ToFile(rustc_log),
+    )
+    if res.exit_code == 0 {
+      built = true
+      break
+    }
+    let gen_rs = find_latest_generated_rs(root)
+    let log_text = @fs.read_text(rustc_log)
+    let lines = extract_generated_rs_lines(log_text)
+    if lines.is_empty() {
+      println(log_text)
+      @env.exit(1)
+    }
+    let gen_lines = @fs.read_lines(gen_rs)
+    for line_no in lines {
+      if line_no >= 1 && line_no <= gen_lines.length() {
+        if extract_mod_name(gen_lines[line_no - 1]) is Some(m) {
+          @fs.remove("\{tokens}/\{m}.tokens", allow_missing=true)
+          @fs.remove("\{tokens}/\{m}.types", allow_missing=true)
+        }
+      }
+    }
+  }
+  if !built {
+    println(@fs.read_text(rustc_log))
+    @env.exit(1)
+  }
+
+  let kept : Array[String] = []
+  let kept_set : @set.Set[String] = @set.Set([])
+  let token_files = @fs.readdir(tokens)
+  token_files.sort_by(String::lexical_compare)
+  for file in token_files {
+    if file.strip_suffix(".tokens") is Some(name_view) {
+      let name = name_view.to_owned()
+      kept.push(name)
+      kept_set.insert(name)
+    }
+  }
+  let keep_content = if kept.is_empty() { "" } else { kept.join("\n") + "\n" }
+  @fs.write_text(
+    "\{random_dir}/keep.txt",
+    keep_content,
+    create_mode=CreateOrTruncate,
+  )
+  println("\{kept.length()} schemas compile with upstream's Rust")
+
+  for entry in @fs.readdir(random_dir) {
+    if entry.has_prefix("fx_") {
+      @fs.remove("\{random_dir}/\{entry}", recursive=true, allow_missing=true)
+    }
+  }
+
+  @process.run("moonrun", [codegen, "random", cases, count], cwd=root, accepted_exit_code=code => {
+    code == 0
+  })
+  |> ignore
+
+  let cases_dir = "\{random_dir}/cases"
+  @fs.mkdir(cases_dir, recursive=true, allow_existing=true)
+
+  let gen = "_build/wasm/debug/build/conformance/gen/gen.wasm"
+  let harness = "\{root}/conformance/rust/target/release/conformance-rust"
+  let schemas_dir = "\{random_dir}/schemas"
+  let schema_files = @fs.readdir(schemas_dir)
+  schema_files.sort_by(String::lexical_compare)
+  for file in schema_files {
+    guard file.strip_suffix(".json") is Some(name_view) else { continue }
+    let name = name_view.to_owned()
+    if !kept_set.contains(name) {
+      continue
+    }
+    let schema_rel = "conformance/random/schemas/\{file}"
+    let tsv_rel = "conformance/random/cases/\{name}.tsv"
+    let tsv_abs = "\{cases_dir}/\{name}.tsv"
+    let exp_abs = "\{cases_dir}/\{name}.expected"
+
+    @process.run(
+      "moonrun",
+      [gen, "--", schema_rel, name, tsv_rel, per_type],
+      cwd=root,
+      accepted_exit_code=code => code == 0,
+    )
+    |> ignore
+
+    // Some schemas recurse without end in serde too (e.g. an untagged enum
+    // whose first variant is itself); skip them.
+    let res = @process.run(
+      harness,
+      [],
+      cwd=root,
+      stdin=FromFile(tsv_abs),
+      stdout=ToFile(exp_abs),
+      stderr=Discard,
+    )
+    if res.exit_code != 0 {
+      println("skipping \{name}: the Rust harness crashed")
+      @fs.remove(tsv_abs, allow_missing=true)
+      @fs.remove(exp_abs, allow_missing=true)
+    }
+  }
+
+  let test_res = @process.run("moon", ["test", "conformance/random"], cwd=root)
+  if test_res.exit_code != 0 {
+    @env.exit(test_res.exit_code)
+  }
+}

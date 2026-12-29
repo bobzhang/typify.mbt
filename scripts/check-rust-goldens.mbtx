@@ -1,0 +1,220 @@
+----
+import {
+  "moonbitlang/core/async",
+  "moonbitlang/core/async/fs",
+  "moonbitlang/core/async/process",
+  "moonbitlang/core/env",
+  "moonbitlang/core/path",
+}
+----
+
+///|
+/// Run the MoonBit typify CLI on cargo-typify's integration-test inputs, format
+/// the output with rustfmt exactly as cargo-typify does (edition 2018), and
+/// compare with cargo-typify's expected outputs (tests/upstream/cli).
+///
+/// Also formats the upstream token oracle (tests/oracle/typify/*.tokens) and
+/// checks it against the upstream schema goldens, validating the oracle.
+async fn find_root() -> String {
+  let starts : Array[String] = []
+  if @env.current_dir() is Some(cwd) {
+    starts.push(cwd)
+  }
+  let args = @env.args()
+  if !args.is_empty() {
+    starts.push(@path.Path(args[0]).dirname().to_string())
+  }
+  for start in starts {
+    let mut dir = @path.Path(start).resolve() catch { _ => @path.Path(start) }
+    while true {
+      let candidate = dir.join(@path.Path("moon.mod")).to_string()
+      let ok = @fs.exists(candidate) catch { _ => false }
+      if ok {
+        return dir.to_string()
+      }
+      let parent = dir.dirname()
+      if parent == dir {
+        break
+      }
+      dir = parent
+    }
+  }
+  fail("cannot locate repository root (moon.mod)")
+}
+
+///|
+fn env_or(name : String, fallback : String) -> String {
+  match @env.get_env_var(name) {
+    Some(value) if !value.is_empty() => value
+    _ => fallback
+  }
+}
+
+///|
+fn print_head(text : String, max_lines : Int32) -> Unit {
+  let mut count = 0
+  for line in text.split("\n") {
+    if count >= max_lines {
+      break
+    }
+    println(line)
+    count += 1
+  }
+}
+
+///|
+async fn compare_files(
+  root : String,
+  kind : String,
+  label : String,
+  expected_path : String,
+  actual_path : String,
+  max_diff_lines : Int32,
+) -> Bool {
+  let expected_bytes = @fs.read_binary(expected_path)
+  let actual_bytes = @fs.read_binary(actual_path)
+  if expected_bytes == actual_bytes {
+    println("ok   \{kind} \{label}")
+    true
+  } else {
+    println("FAIL \{kind} \{label}")
+    let diff = @process.run(
+      "diff",
+      ["-u", expected_path, actual_path],
+      cwd=root,
+      stdout=Collect,
+    )
+    print_head(diff.stdout_text(), max_diff_lines)
+    false
+  }
+}
+
+///|
+fn main {
+  let root = find_root()
+  let toolchain = env_or("TOOLCHAIN", "1.97.1")
+  let work = @fs.tmpdir(prefix="check-rust-goldens-")
+  let mut failed = false
+
+  @async.with_task_group(group => {
+    group.add_defer(() => @fs.remove(work, recursive=true, allow_missing=true))
+
+    let rustfmt_toml = "\{work}/rustfmt.toml"
+    @fs.write_text(
+      rustfmt_toml,
+      "edition = \"2018\"\n",
+      create_mode=CreateOrTruncate,
+    )
+
+    @process.run(
+      "moon",
+      ["build", "--target", "wasm", "cmd/typify"],
+      cwd=root,
+      stdout=Discard,
+      accepted_exit_code=code => code == 0,
+    )
+    |> ignore
+
+    let wasm = "_build/wasm/debug/build/cmd/typify/typify.wasm"
+    if !@fs.exists("\{root}/\{wasm}") {
+      fail("missing built wasm module: \{root}/\{wasm}")
+    }
+
+    let cli_cases : Array[(String, Array[String])] = [
+      ("builder.rs", []),
+      ("builder.rs", ["--builder"]),
+      ("no-builder.rs", ["--no-builder"]),
+      ("derive.rs", ["--no-builder", "--additional-derive", "ExtraDerive"]),
+      ("attr.rs", ["--no-builder", "--additional-attr", "#[extra_attr]"]),
+      (
+        "multi_derive.rs",
+        [
+          "--no-builder", "--additional-derive", "ExtraDerive", "--additional-derive",
+          "AnotherDerive",
+        ],
+      ),
+      ("custom_btree_map.rs", ["--map-type", "::std::collections::BTreeMap"]),
+    ]
+
+    let out_rs = "\{work}/out.rs"
+    for entry in cli_cases {
+      let (expected, extra_args) = entry
+      let typify_args : Array[String] = [
+        wasm, "--", "tests/upstream/cli/example.json",
+      ]
+      for arg in extra_args {
+        typify_args.push(arg)
+      }
+      typify_args.push("--output")
+      typify_args.push("-")
+
+      let pipeline = @process.Cmd("moonrun", typify_args, accepted_exit_code=code => {
+          code == 0
+        }) |
+        @process.Cmd(
+          "rustup",
+          ["run", toolchain, "rustfmt", "--config-path=\{rustfmt_toml}"],
+          accepted_exit_code=code => code == 0,
+        )
+      pipeline.run(cwd=root, stdout=ToFile(out_rs)) |> ignore
+
+      if !compare_files(
+          root,
+          "cli",
+          expected,
+          "\{root}/tests/upstream/cli/\{expected}",
+          out_rs,
+          40,
+        ) {
+        failed = true
+      }
+    }
+
+    let oracle_dir = "\{root}/tests/oracle/typify"
+    let in_rs = "\{work}/in.rs"
+    let g_rs = "\{work}/g.rs"
+    let oracle_files = @fs.readdir(oracle_dir)
+    oracle_files.sort_by(String::lexical_compare)
+    for file in oracle_files {
+      guard file.strip_suffix(".tokens") is Some(name_view) else { continue }
+      let name = name_view.to_owned()
+      let tokens_path = "\{oracle_dir}/\{file}"
+      let golden = match name {
+        "github" | "vega" => {
+          @process.run(
+            "rustup",
+            ["run", toolchain, "rustfmt", "--config-path=\{rustfmt_toml}"],
+            cwd=root,
+            stdin=FromFile(tokens_path),
+            stdout=ToFile(g_rs),
+            accepted_exit_code=code => code == 0,
+          )
+          |> ignore
+          "\{root}/tests/upstream/impl/\{name}.out"
+        }
+        _ => {
+          let tokens_text = @fs.read_text(tokens_path)
+          let wrapped = "#![deny(warnings)]\n\{tokens_text}\nfn main() {}\n"
+          @fs.write_text(in_rs, wrapped, create_mode=CreateOrTruncate)
+          @process.run(
+            "rustup",
+            ["run", toolchain, "rustfmt", "--config-path=\{rustfmt_toml}"],
+            cwd=root,
+            stdin=FromFile(in_rs),
+            stdout=ToFile(g_rs),
+            accepted_exit_code=code => code == 0,
+          )
+          |> ignore
+          "\{root}/tests/upstream/schemas/\{name}.rs"
+        }
+      }
+      if !compare_files(root, "golden", name, golden, g_rs, 20) {
+        failed = true
+      }
+    }
+  })
+
+  if failed {
+    @env.exit(1)
+  }
+}

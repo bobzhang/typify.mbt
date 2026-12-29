@@ -61,7 +61,7 @@
 >   - `runtime/uuid.mbt`: uuid 1.16's `parse_str` with its error messages;
 >   - `runtime/net.mbt`: `std::net`.
 > - Conformance: `conformance/` covers all fixtures, with text-level
->   perturbations. `scripts/random-conformance.sh` covers random schemas.
+>   perturbations. `moon run --target wasm scripts/random-conformance.mbtx` covers random schemas.
 >   Output and error text must match serde exactly.
 
 Goal: for every type the Rust backend emits, emit a MoonBit type whose JSON

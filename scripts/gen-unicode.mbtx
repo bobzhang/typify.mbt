@@ -1,0 +1,79 @@
+----
+import {
+  "moonbitlang/core/async/fs",
+  "moonbitlang/core/async/process",
+  "moonbitlang/core/env",
+  "moonbitlang/core/path",
+}
+----
+
+///|
+/// Regenerate internal/unicode/tables.mbt using the same Rust toolchain that
+/// upstream typify pins (see .repos/typify/rust-toolchain.toml).
+async fn find_root() -> String {
+  let starts : Array[String] = []
+  if @env.current_dir() is Some(cwd) {
+    starts.push(cwd)
+  }
+  let args = @env.args()
+  if !args.is_empty() {
+    starts.push(@path.Path(args[0]).dirname().to_string())
+  }
+  for start in starts {
+    let mut dir = @path.Path(start).resolve() catch { _ => @path.Path(start) }
+    while true {
+      let candidate = dir.join(@path.Path("moon.mod")).to_string()
+      let ok = @fs.exists(candidate) catch { _ => false }
+      if ok {
+        return dir.to_string()
+      }
+      let parent = dir.dirname()
+      if parent == dir {
+        break
+      }
+      dir = parent
+    }
+  }
+  fail("cannot locate repository root (moon.mod)")
+}
+
+///|
+fn env_or(name : String, fallback : String) -> String {
+  match @env.get_env_var(name) {
+    Some(value) if !value.is_empty() => value
+    _ => fallback
+  }
+}
+
+///|
+fn main {
+  let root = find_root()
+  let toolchain = env_or("TOOLCHAIN", "1.97.1")
+  let gen_dir = "\{root}/scripts/gen-unicode"
+
+  let version_res = @process.run(
+    "rustup",
+    ["run", toolchain, "rustc", "--version"],
+    cwd=gen_dir,
+    stdout=Collect,
+    accepted_exit_code=code => code == 0,
+  )
+  let rustc_version = version_res.stdout_text().trim().to_owned()
+
+  let gen_res = @process.run(
+    "rustup",
+    ["run", toolchain, "cargo", "run", "--offline", "-q"],
+    cwd=gen_dir,
+    extra_env={ "GEN_RUSTC_VERSION": rustc_version },
+    stdout=Collect,
+    accepted_exit_code=code => code == 0,
+  )
+  @fs.write_binary(
+    "\{root}/internal/unicode/tables.mbt",
+    gen_res.stdout_binary(),
+    create_mode=CreateOrTruncate,
+  )
+
+  @process.run("moon", ["-C", root, "fmt"], stdout=Discard, stderr=Discard)
+  |> ignore
+}

@@ -14,7 +14,7 @@ fn main() {
         .filter(|n| n != "vega" && n != "various-enums-json-schema")
         .collect();
     names.sort();
-    // Optionally, the random suite (scripts/random-conformance.sh):
+    // Optionally, the random suite (scripts/random-conformance.mbtx):
     // `CONFORMANCE_RANDOM=<dir>` holds `<name>.tokens` and `<name>.types`.
     println!("cargo:rerun-if-env-changed=CONFORMANCE_RANDOM");
     let mut sources: Vec<(String, PathBuf)> =

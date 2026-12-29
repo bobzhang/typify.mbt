@@ -1,0 +1,86 @@
+----
+import {
+  "moonbitlang/core/async/fs",
+  "moonbitlang/core/async/process",
+  "moonbitlang/core/env",
+  "moonbitlang/core/path",
+}
+----
+
+///|
+/// Copy upstream typify test fixtures into tests/upstream (see its README).
+async fn find_root() -> String {
+  let starts : Array[String] = []
+  if @env.current_dir() is Some(cwd) {
+    starts.push(cwd)
+  }
+  let args = @env.args()
+  if !args.is_empty() {
+    starts.push(@path.Path(args[0]).dirname().to_string())
+  }
+  for start in starts {
+    let mut dir = @path.Path(start).resolve() catch { _ => @path.Path(start) }
+    while true {
+      let candidate = dir.join(@path.Path("moon.mod")).to_string()
+      let ok = @fs.exists(candidate) catch { _ => false }
+      if ok {
+        return dir.to_string()
+      }
+      let parent = dir.dirname()
+      if parent == dir {
+        break
+      }
+      dir = parent
+    }
+  }
+  fail("cannot locate repository root (moon.mod)")
+}
+
+///|
+async fn copy_file(src : String, dst : String) -> Unit {
+  let data = @fs.read_binary(src)
+  @fs.write_binary(dst, data, create_mode=CreateOrTruncate)
+}
+
+///|
+fn main {
+  let root = find_root()
+  let up = "\{root}/.repos/typify"
+  if !@fs.exists(up) {
+    fail("upstream checkout not found at \{up}")
+  }
+  let schemas_dst = "\{root}/tests/upstream/schemas"
+  let impl_dst = "\{root}/tests/upstream/impl"
+  @fs.remove(schemas_dst, recursive=true, allow_missing=true)
+  @fs.remove(impl_dst, recursive=true, allow_missing=true)
+  @fs.mkdir(schemas_dst, recursive=true, allow_existing=true)
+  @fs.mkdir(impl_dst, recursive=true, allow_existing=true)
+
+  let schemas_src = "\{up}/typify/tests/schemas"
+  let schema_files = @fs.readdir(schemas_src)
+  schema_files.sort_by(String::lexical_compare)
+  for name in schema_files {
+    let src = "\{schemas_src}/\{name}"
+    if @fs.kind(src) is Regular {
+      copy_file(src, "\{schemas_dst}/\{name}")
+    }
+  }
+
+  let impl_files = [
+    "github.json", "github.out", "vega.json", "vega.out", "generator.out",
+  ]
+  for name in impl_files {
+    copy_file("\{up}/typify-impl/tests/\{name}", "\{impl_dst}/\{name}")
+  }
+
+  copy_file("\{up}/LICENSE", "\{root}/tests/upstream/LICENSE")
+
+  let rev = @process.run(
+    "git",
+    ["-C", up, "rev-parse", "--short", "HEAD"],
+    stdout=Collect,
+    accepted_exit_code=code => code == 0,
+  )
+  let commit = rev.stdout_text().trim().to_owned()
+  println("upstream commit: \{commit}")
+}
