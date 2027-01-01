@@ -1072,7 +1072,7 @@ pub impl @typify_rt.Serde for Unsatisfiable3B with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn Unsatisfiable3B::variant_index(self : Unsatisfiable3B) -> Int {
+pub fn Unsatisfiable3B::variant_index(self : Unsatisfiable3B) -> Int32 {
   match self {
     Bar => 0
   }
@@ -1132,7 +1132,7 @@ pub impl @typify_rt.Serde for Unsatisfiable3C with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn Unsatisfiable3C::variant_index(self : Unsatisfiable3C) -> Int {
+pub fn Unsatisfiable3C::variant_index(self : Unsatisfiable3C) -> Int32 {
   match self {
     Foo => 0
   }
@@ -1320,7 +1320,7 @@ pub impl @typify_rt.Serde for JsonSuccessResult with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn JsonSuccessResult::variant_index(self : JsonSuccessResult) -> Int {
+pub fn JsonSuccessResult::variant_index(self : JsonSuccessResult) -> Int32 {
   match self {
     Success => 0
   }
@@ -1380,7 +1380,7 @@ pub impl @typify_rt.Serde for JsonSuccessBaseResult with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn JsonSuccessBaseResult::variant_index(self : JsonSuccessBaseResult) -> Int {
+pub fn JsonSuccessBaseResult::variant_index(self : JsonSuccessBaseResult) -> Int32 {
   match self {
     Success => 0
   }
@@ -1488,7 +1488,7 @@ pub impl @typify_rt.Serde for UnchangedByMergeTag with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn UnchangedByMergeTag::variant_index(self : UnchangedByMergeTag) -> Int {
+pub fn UnchangedByMergeTag::variant_index(self : UnchangedByMergeTag) -> Int32 {
   match self {
     Something => 0
   }

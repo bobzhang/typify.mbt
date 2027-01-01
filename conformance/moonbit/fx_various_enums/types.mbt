@@ -38,7 +38,7 @@ pub impl @typify_rt.Serde for AlternativeEnum with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AlternativeEnum::variant_index(self : AlternativeEnum) -> Int {
+pub fn AlternativeEnum::variant_index(self : AlternativeEnum) -> Int32 {
   match self {
     Choice1 => 0
     Choice2 => 1
@@ -872,7 +872,7 @@ pub impl @typify_rt.Serde for CommentedVariants with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn CommentedVariants::variant_index(self : CommentedVariants) -> Int {
+pub fn CommentedVariants::variant_index(self : CommentedVariants) -> Int32 {
   match self {
     A => 0
     B => 1
@@ -1397,7 +1397,7 @@ pub impl @typify_rt.Serde for VariantsDifferByPunct with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn VariantsDifferByPunct::variant_index(self : VariantsDifferByPunct) -> Int {
+pub fn VariantsDifferByPunct::variant_index(self : VariantsDifferByPunct) -> Int32 {
   match self {
     X2x5gbasext => 0
     X25gbasext => 1
@@ -1469,7 +1469,7 @@ pub impl @typify_rt.Serde for DiskAttachmentState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiskAttachmentState::variant_index(self : DiskAttachmentState) -> Int {
+pub fn DiskAttachmentState::variant_index(self : DiskAttachmentState) -> Int32 {
   match self {
     Detached => 0
     Destroyed => 1
@@ -1595,7 +1595,7 @@ pub impl @typify_rt.Serde for NullStringEnumWithUnknownFormatInner with fn seria
 
 ///|
 /// The variant's position in declaration order.
-pub fn NullStringEnumWithUnknownFormatInner::variant_index(self : NullStringEnumWithUnknownFormatInner) -> Int {
+pub fn NullStringEnumWithUnknownFormatInner::variant_index(self : NullStringEnumWithUnknownFormatInner) -> Int32 {
   match self {
     A => 0
     B => 1

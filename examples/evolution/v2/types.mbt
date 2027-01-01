@@ -364,7 +364,7 @@ pub impl @typify_rt.Serde for ClosedEnum with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ClosedEnum::variant_index(self : ClosedEnum) -> Int {
+pub fn ClosedEnum::variant_index(self : ClosedEnum) -> Int32 {
   match self {
     Pending => 0
     Shipped => 1
@@ -1095,7 +1095,7 @@ pub impl @typify_rt.Serde for OpenEnumVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn OpenEnumVariant0::variant_index(self : OpenEnumVariant0) -> Int {
+pub fn OpenEnumVariant0::variant_index(self : OpenEnumVariant0) -> Int32 {
   match self {
     Pending => 0
     Shipped => 1

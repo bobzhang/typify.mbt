@@ -83,7 +83,7 @@ pub impl @typify_rt.Serde for LetterBoxLetter with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LetterBoxLetter::variant_index(self : LetterBoxLetter) -> Int {
+pub fn LetterBoxLetter::variant_index(self : LetterBoxLetter) -> Int32 {
   match self {
     A => 0
     B => 1

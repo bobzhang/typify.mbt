@@ -322,7 +322,7 @@ pub impl @typify_rt.Serde for ClosedEnum with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ClosedEnum::variant_index(self : ClosedEnum) -> Int {
+pub fn ClosedEnum::variant_index(self : ClosedEnum) -> Int32 {
   match self {
     Pending => 0
     Shipped => 1
@@ -956,12 +956,12 @@ pub impl ToJson for TightenBound with fn to_json(self) {
 /// `Widen`
 #derive(Debug, Eq)
 pub(all) struct Widen {
-  n : Int
+  n : Int32
 }
 
 ///|
 /// Construct a `Widen` (fields with defaults are optional).
-pub fn Widen::Widen(n~ : Int) -> Widen {
+pub fn Widen::Widen(n~ : Int32) -> Widen {
   Widen::{
     n: n,
   }
@@ -972,7 +972,7 @@ let widen_fields : @typify_rt.Fields = @typify_rt.Fields::new(["n"])
 
 ///|
 pub impl @typify_rt.Serde for Widen with fn deserialize(d) {
-  let mut f0 : Int? = None
+  let mut f0 : Int32? = None
   let r = @typify_rt.de_fields(d, "struct Widen", widen_fields, (j, v) => match j {
     0 => f0 = Some(@typify_rt.de_i32(v))
     _ => ()
@@ -1053,7 +1053,7 @@ pub impl @typify_rt.Serde for OpenEnumVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn OpenEnumVariant0::variant_index(self : OpenEnumVariant0) -> Int {
+pub fn OpenEnumVariant0::variant_index(self : OpenEnumVariant0) -> Int32 {
   match self {
     Pending => 0
     Shipped => 1

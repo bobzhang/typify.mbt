@@ -944,7 +944,7 @@ fn Gen::output_enum(
       (
         $|///|
         $|/// The variant's position in declaration order.
-        $|pub fn \{name}::variant_index(self : \{name}) -> Int {
+        $|pub fn \{name}::variant_index(self : \{name}) -> Int32 {
         $|  match self {
         $|\{idx_arms}
         $|  }

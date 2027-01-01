@@ -275,7 +275,7 @@ pub impl @typify_rt.Serde for AuthorAssociation with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AuthorAssociation::variant_index(self : AuthorAssociation) -> Int {
+pub fn AuthorAssociation::variant_index(self : AuthorAssociation) -> Int32 {
   match self {
     Collaborator => 0
     Contributor => 1
@@ -24871,7 +24871,7 @@ pub impl @typify_rt.Serde for AlertInstanceState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AlertInstanceState::variant_index(self : AlertInstanceState) -> Int {
+pub fn AlertInstanceState::variant_index(self : AlertInstanceState) -> Int32 {
   match self {
     Open => 0
     Dismissed => 1
@@ -25066,7 +25066,7 @@ pub impl @typify_rt.Serde for AppEventsItem with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppEventsItem::variant_index(self : AppEventsItem) -> Int {
+pub fn AppEventsItem::variant_index(self : AppEventsItem) -> Int32 {
   match self {
     CheckRun => 0
     CheckSuite => 1
@@ -25258,7 +25258,7 @@ pub impl @typify_rt.Serde for AppPermissionsActions with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsActions::variant_index(self : AppPermissionsActions) -> Int {
+pub fn AppPermissionsActions::variant_index(self : AppPermissionsActions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25324,7 +25324,7 @@ pub impl @typify_rt.Serde for AppPermissionsAdministration with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsAdministration::variant_index(self : AppPermissionsAdministration) -> Int {
+pub fn AppPermissionsAdministration::variant_index(self : AppPermissionsAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25390,7 +25390,7 @@ pub impl @typify_rt.Serde for AppPermissionsChecks with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsChecks::variant_index(self : AppPermissionsChecks) -> Int {
+pub fn AppPermissionsChecks::variant_index(self : AppPermissionsChecks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25456,7 +25456,7 @@ pub impl @typify_rt.Serde for AppPermissionsContentReferences with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsContentReferences::variant_index(self : AppPermissionsContentReferences) -> Int {
+pub fn AppPermissionsContentReferences::variant_index(self : AppPermissionsContentReferences) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25522,7 +25522,7 @@ pub impl @typify_rt.Serde for AppPermissionsContents with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsContents::variant_index(self : AppPermissionsContents) -> Int {
+pub fn AppPermissionsContents::variant_index(self : AppPermissionsContents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25588,7 +25588,7 @@ pub impl @typify_rt.Serde for AppPermissionsDeployments with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsDeployments::variant_index(self : AppPermissionsDeployments) -> Int {
+pub fn AppPermissionsDeployments::variant_index(self : AppPermissionsDeployments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25654,7 +25654,7 @@ pub impl @typify_rt.Serde for AppPermissionsDiscussions with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsDiscussions::variant_index(self : AppPermissionsDiscussions) -> Int {
+pub fn AppPermissionsDiscussions::variant_index(self : AppPermissionsDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25720,7 +25720,7 @@ pub impl @typify_rt.Serde for AppPermissionsEmails with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsEmails::variant_index(self : AppPermissionsEmails) -> Int {
+pub fn AppPermissionsEmails::variant_index(self : AppPermissionsEmails) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25786,7 +25786,7 @@ pub impl @typify_rt.Serde for AppPermissionsEnvironments with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsEnvironments::variant_index(self : AppPermissionsEnvironments) -> Int {
+pub fn AppPermissionsEnvironments::variant_index(self : AppPermissionsEnvironments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25852,7 +25852,7 @@ pub impl @typify_rt.Serde for AppPermissionsIssues with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsIssues::variant_index(self : AppPermissionsIssues) -> Int {
+pub fn AppPermissionsIssues::variant_index(self : AppPermissionsIssues) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25918,7 +25918,7 @@ pub impl @typify_rt.Serde for AppPermissionsMembers with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsMembers::variant_index(self : AppPermissionsMembers) -> Int {
+pub fn AppPermissionsMembers::variant_index(self : AppPermissionsMembers) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -25984,7 +25984,7 @@ pub impl @typify_rt.Serde for AppPermissionsMetadata with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsMetadata::variant_index(self : AppPermissionsMetadata) -> Int {
+pub fn AppPermissionsMetadata::variant_index(self : AppPermissionsMetadata) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26050,7 +26050,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationAdministration with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationAdministration::variant_index(self : AppPermissionsOrganizationAdministration) -> Int {
+pub fn AppPermissionsOrganizationAdministration::variant_index(self : AppPermissionsOrganizationAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26116,7 +26116,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationHooks with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationHooks::variant_index(self : AppPermissionsOrganizationHooks) -> Int {
+pub fn AppPermissionsOrganizationHooks::variant_index(self : AppPermissionsOrganizationHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26182,7 +26182,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationPackages with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationPackages::variant_index(self : AppPermissionsOrganizationPackages) -> Int {
+pub fn AppPermissionsOrganizationPackages::variant_index(self : AppPermissionsOrganizationPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26248,7 +26248,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationPlan with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationPlan::variant_index(self : AppPermissionsOrganizationPlan) -> Int {
+pub fn AppPermissionsOrganizationPlan::variant_index(self : AppPermissionsOrganizationPlan) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26314,7 +26314,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationProjects with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationProjects::variant_index(self : AppPermissionsOrganizationProjects) -> Int {
+pub fn AppPermissionsOrganizationProjects::variant_index(self : AppPermissionsOrganizationProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26380,7 +26380,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationSecrets with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationSecrets::variant_index(self : AppPermissionsOrganizationSecrets) -> Int {
+pub fn AppPermissionsOrganizationSecrets::variant_index(self : AppPermissionsOrganizationSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26446,7 +26446,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationSelfHostedRunners with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationSelfHostedRunners::variant_index(self : AppPermissionsOrganizationSelfHostedRunners) -> Int {
+pub fn AppPermissionsOrganizationSelfHostedRunners::variant_index(self : AppPermissionsOrganizationSelfHostedRunners) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26512,7 +26512,7 @@ pub impl @typify_rt.Serde for AppPermissionsOrganizationUserBlocking with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsOrganizationUserBlocking::variant_index(self : AppPermissionsOrganizationUserBlocking) -> Int {
+pub fn AppPermissionsOrganizationUserBlocking::variant_index(self : AppPermissionsOrganizationUserBlocking) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26578,7 +26578,7 @@ pub impl @typify_rt.Serde for AppPermissionsPackages with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsPackages::variant_index(self : AppPermissionsPackages) -> Int {
+pub fn AppPermissionsPackages::variant_index(self : AppPermissionsPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26644,7 +26644,7 @@ pub impl @typify_rt.Serde for AppPermissionsPages with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsPages::variant_index(self : AppPermissionsPages) -> Int {
+pub fn AppPermissionsPages::variant_index(self : AppPermissionsPages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26710,7 +26710,7 @@ pub impl @typify_rt.Serde for AppPermissionsPullRequests with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsPullRequests::variant_index(self : AppPermissionsPullRequests) -> Int {
+pub fn AppPermissionsPullRequests::variant_index(self : AppPermissionsPullRequests) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26776,7 +26776,7 @@ pub impl @typify_rt.Serde for AppPermissionsRepositoryHooks with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsRepositoryHooks::variant_index(self : AppPermissionsRepositoryHooks) -> Int {
+pub fn AppPermissionsRepositoryHooks::variant_index(self : AppPermissionsRepositoryHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26842,7 +26842,7 @@ pub impl @typify_rt.Serde for AppPermissionsRepositoryProjects with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsRepositoryProjects::variant_index(self : AppPermissionsRepositoryProjects) -> Int {
+pub fn AppPermissionsRepositoryProjects::variant_index(self : AppPermissionsRepositoryProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26908,7 +26908,7 @@ pub impl @typify_rt.Serde for AppPermissionsSecretScanningAlerts with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsSecretScanningAlerts::variant_index(self : AppPermissionsSecretScanningAlerts) -> Int {
+pub fn AppPermissionsSecretScanningAlerts::variant_index(self : AppPermissionsSecretScanningAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -26974,7 +26974,7 @@ pub impl @typify_rt.Serde for AppPermissionsSecrets with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsSecrets::variant_index(self : AppPermissionsSecrets) -> Int {
+pub fn AppPermissionsSecrets::variant_index(self : AppPermissionsSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27040,7 +27040,7 @@ pub impl @typify_rt.Serde for AppPermissionsSecurityEvents with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsSecurityEvents::variant_index(self : AppPermissionsSecurityEvents) -> Int {
+pub fn AppPermissionsSecurityEvents::variant_index(self : AppPermissionsSecurityEvents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27106,7 +27106,7 @@ pub impl @typify_rt.Serde for AppPermissionsSecurityScanningAlert with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsSecurityScanningAlert::variant_index(self : AppPermissionsSecurityScanningAlert) -> Int {
+pub fn AppPermissionsSecurityScanningAlert::variant_index(self : AppPermissionsSecurityScanningAlert) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27172,7 +27172,7 @@ pub impl @typify_rt.Serde for AppPermissionsSingleFile with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsSingleFile::variant_index(self : AppPermissionsSingleFile) -> Int {
+pub fn AppPermissionsSingleFile::variant_index(self : AppPermissionsSingleFile) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27238,7 +27238,7 @@ pub impl @typify_rt.Serde for AppPermissionsStatuses with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsStatuses::variant_index(self : AppPermissionsStatuses) -> Int {
+pub fn AppPermissionsStatuses::variant_index(self : AppPermissionsStatuses) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27304,7 +27304,7 @@ pub impl @typify_rt.Serde for AppPermissionsTeamDiscussions with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsTeamDiscussions::variant_index(self : AppPermissionsTeamDiscussions) -> Int {
+pub fn AppPermissionsTeamDiscussions::variant_index(self : AppPermissionsTeamDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27370,7 +27370,7 @@ pub impl @typify_rt.Serde for AppPermissionsVulnerabilityAlerts with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsVulnerabilityAlerts::variant_index(self : AppPermissionsVulnerabilityAlerts) -> Int {
+pub fn AppPermissionsVulnerabilityAlerts::variant_index(self : AppPermissionsVulnerabilityAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27436,7 +27436,7 @@ pub impl @typify_rt.Serde for AppPermissionsWorkflows with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AppPermissionsWorkflows::variant_index(self : AppPermissionsWorkflows) -> Int {
+pub fn AppPermissionsWorkflows::variant_index(self : AppPermissionsWorkflows) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -27817,7 +27817,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleAllowDeletionsEnforcementLevel
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleAllowDeletionsEnforcementLevel::variant_index(self : BranchProtectionRuleAllowDeletionsEnforcementLevel) -> Int {
+pub fn BranchProtectionRuleAllowDeletionsEnforcementLevel::variant_index(self : BranchProtectionRuleAllowDeletionsEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -27889,7 +27889,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleAllowForcePushesEnforcementLev
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleAllowForcePushesEnforcementLevel::variant_index(self : BranchProtectionRuleAllowForcePushesEnforcementLevel) -> Int {
+pub fn BranchProtectionRuleAllowForcePushesEnforcementLevel::variant_index(self : BranchProtectionRuleAllowForcePushesEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -27961,7 +27961,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleLinearHistoryRequirementEnforc
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleLinearHistoryRequirementEnforcementLevel::variant_index(self : BranchProtectionRuleLinearHistoryRequirementEnforcementLevel) -> Int {
+pub fn BranchProtectionRuleLinearHistoryRequirementEnforcementLevel::variant_index(self : BranchProtectionRuleLinearHistoryRequirementEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -28033,7 +28033,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleMergeQueueEnforcementLevel wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleMergeQueueEnforcementLevel::variant_index(self : BranchProtectionRuleMergeQueueEnforcementLevel) -> Int {
+pub fn BranchProtectionRuleMergeQueueEnforcementLevel::variant_index(self : BranchProtectionRuleMergeQueueEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -28105,7 +28105,7 @@ pub impl @typify_rt.Serde for BranchProtectionRulePullRequestReviewsEnforcementL
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRulePullRequestReviewsEnforcementLevel::variant_index(self : BranchProtectionRulePullRequestReviewsEnforcementLevel) -> Int {
+pub fn BranchProtectionRulePullRequestReviewsEnforcementLevel::variant_index(self : BranchProtectionRulePullRequestReviewsEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -28177,7 +28177,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleRequiredConversationResolution
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleRequiredConversationResolutionLevel::variant_index(self : BranchProtectionRuleRequiredConversationResolutionLevel) -> Int {
+pub fn BranchProtectionRuleRequiredConversationResolutionLevel::variant_index(self : BranchProtectionRuleRequiredConversationResolutionLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -28249,7 +28249,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleRequiredDeploymentsEnforcement
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleRequiredDeploymentsEnforcementLevel::variant_index(self : BranchProtectionRuleRequiredDeploymentsEnforcementLevel) -> Int {
+pub fn BranchProtectionRuleRequiredDeploymentsEnforcementLevel::variant_index(self : BranchProtectionRuleRequiredDeploymentsEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -28321,7 +28321,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleRequiredStatusChecksEnforcemen
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleRequiredStatusChecksEnforcementLevel::variant_index(self : BranchProtectionRuleRequiredStatusChecksEnforcementLevel) -> Int {
+pub fn BranchProtectionRuleRequiredStatusChecksEnforcementLevel::variant_index(self : BranchProtectionRuleRequiredStatusChecksEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -28393,7 +28393,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleSignatureRequirementEnforcemen
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleSignatureRequirementEnforcementLevel::variant_index(self : BranchProtectionRuleSignatureRequirementEnforcementLevel) -> Int {
+pub fn BranchProtectionRuleSignatureRequirementEnforcementLevel::variant_index(self : BranchProtectionRuleSignatureRequirementEnforcementLevel) -> Int32 {
   match self {
     Off => 0
     NonAdmins => 1
@@ -28459,7 +28459,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleCreatedAction with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleCreatedAction::variant_index(self : BranchProtectionRuleCreatedAction) -> Int {
+pub fn BranchProtectionRuleCreatedAction::variant_index(self : BranchProtectionRuleCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -28519,7 +28519,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleDeletedAction with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleDeletedAction::variant_index(self : BranchProtectionRuleDeletedAction) -> Int {
+pub fn BranchProtectionRuleDeletedAction::variant_index(self : BranchProtectionRuleDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -28579,7 +28579,7 @@ pub impl @typify_rt.Serde for BranchProtectionRuleEditedAction with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn BranchProtectionRuleEditedAction::variant_index(self : BranchProtectionRuleEditedAction) -> Int {
+pub fn BranchProtectionRuleEditedAction::variant_index(self : BranchProtectionRuleEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -28903,7 +28903,7 @@ pub impl @typify_rt.Serde for CheckRunCompletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCompletedAction::variant_index(self : CheckRunCompletedAction) -> Int {
+pub fn CheckRunCompletedAction::variant_index(self : CheckRunCompletedAction) -> Int32 {
   match self {
     Completed => 0
   }
@@ -28981,7 +28981,7 @@ pub impl @typify_rt.Serde for CheckRunCompletedCheckRunCheckSuiteConclusion with
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCompletedCheckRunCheckSuiteConclusion::variant_index(self : CheckRunCompletedCheckRunCheckSuiteConclusion) -> Int {
+pub fn CheckRunCompletedCheckRunCheckSuiteConclusion::variant_index(self : CheckRunCompletedCheckRunCheckSuiteConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -29065,7 +29065,7 @@ pub impl @typify_rt.Serde for CheckRunCompletedCheckRunCheckSuiteStatus with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCompletedCheckRunCheckSuiteStatus::variant_index(self : CheckRunCompletedCheckRunCheckSuiteStatus) -> Int {
+pub fn CheckRunCompletedCheckRunCheckSuiteStatus::variant_index(self : CheckRunCompletedCheckRunCheckSuiteStatus) -> Int32 {
   match self {
     InProgress => 0
     Completed => 1
@@ -29283,7 +29283,7 @@ pub impl @typify_rt.Serde for CheckRunCompletedCheckRunConclusion with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCompletedCheckRunConclusion::variant_index(self : CheckRunCompletedCheckRunConclusion) -> Int {
+pub fn CheckRunCompletedCheckRunConclusion::variant_index(self : CheckRunCompletedCheckRunConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -29436,7 +29436,7 @@ pub impl @typify_rt.Serde for CheckRunCompletedCheckRunStatus with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCompletedCheckRunStatus::variant_index(self : CheckRunCompletedCheckRunStatus) -> Int {
+pub fn CheckRunCompletedCheckRunStatus::variant_index(self : CheckRunCompletedCheckRunStatus) -> Int32 {
   match self {
     Completed => 0
   }
@@ -29692,7 +29692,7 @@ pub impl @typify_rt.Serde for CheckRunCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCreatedAction::variant_index(self : CheckRunCreatedAction) -> Int {
+pub fn CheckRunCreatedAction::variant_index(self : CheckRunCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -29770,7 +29770,7 @@ pub impl @typify_rt.Serde for CheckRunCreatedCheckRunCheckSuiteConclusion with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCreatedCheckRunCheckSuiteConclusion::variant_index(self : CheckRunCreatedCheckRunCheckSuiteConclusion) -> Int {
+pub fn CheckRunCreatedCheckRunCheckSuiteConclusion::variant_index(self : CheckRunCreatedCheckRunCheckSuiteConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -29854,7 +29854,7 @@ pub impl @typify_rt.Serde for CheckRunCreatedCheckRunCheckSuiteStatus with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCreatedCheckRunCheckSuiteStatus::variant_index(self : CheckRunCreatedCheckRunCheckSuiteStatus) -> Int {
+pub fn CheckRunCreatedCheckRunCheckSuiteStatus::variant_index(self : CheckRunCreatedCheckRunCheckSuiteStatus) -> Int32 {
   match self {
     Queued => 0
     InProgress => 1
@@ -30072,7 +30072,7 @@ pub impl @typify_rt.Serde for CheckRunCreatedCheckRunConclusion with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCreatedCheckRunConclusion::variant_index(self : CheckRunCreatedCheckRunConclusion) -> Int {
+pub fn CheckRunCreatedCheckRunConclusion::variant_index(self : CheckRunCreatedCheckRunConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -30231,7 +30231,7 @@ pub impl @typify_rt.Serde for CheckRunCreatedCheckRunStatus with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunCreatedCheckRunStatus::variant_index(self : CheckRunCreatedCheckRunStatus) -> Int {
+pub fn CheckRunCreatedCheckRunStatus::variant_index(self : CheckRunCreatedCheckRunStatus) -> Int32 {
   match self {
     Queued => 0
     InProgress => 1
@@ -30493,7 +30493,7 @@ pub impl @typify_rt.Serde for CheckRunRequestedActionAction with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRequestedActionAction::variant_index(self : CheckRunRequestedActionAction) -> Int {
+pub fn CheckRunRequestedActionAction::variant_index(self : CheckRunRequestedActionAction) -> Int32 {
   match self {
     RequestedAction => 0
   }
@@ -30571,7 +30571,7 @@ pub impl @typify_rt.Serde for CheckRunRequestedActionCheckRunCheckSuiteConclusio
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRequestedActionCheckRunCheckSuiteConclusion::variant_index(self : CheckRunRequestedActionCheckRunCheckSuiteConclusion) -> Int {
+pub fn CheckRunRequestedActionCheckRunCheckSuiteConclusion::variant_index(self : CheckRunRequestedActionCheckRunCheckSuiteConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -30655,7 +30655,7 @@ pub impl @typify_rt.Serde for CheckRunRequestedActionCheckRunCheckSuiteStatus wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRequestedActionCheckRunCheckSuiteStatus::variant_index(self : CheckRunRequestedActionCheckRunCheckSuiteStatus) -> Int {
+pub fn CheckRunRequestedActionCheckRunCheckSuiteStatus::variant_index(self : CheckRunRequestedActionCheckRunCheckSuiteStatus) -> Int32 {
   match self {
     Queued => 0
     InProgress => 1
@@ -30873,7 +30873,7 @@ pub impl @typify_rt.Serde for CheckRunRequestedActionCheckRunConclusion with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRequestedActionCheckRunConclusion::variant_index(self : CheckRunRequestedActionCheckRunConclusion) -> Int {
+pub fn CheckRunRequestedActionCheckRunConclusion::variant_index(self : CheckRunRequestedActionCheckRunConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -31032,7 +31032,7 @@ pub impl @typify_rt.Serde for CheckRunRequestedActionCheckRunStatus with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRequestedActionCheckRunStatus::variant_index(self : CheckRunRequestedActionCheckRunStatus) -> Int {
+pub fn CheckRunRequestedActionCheckRunStatus::variant_index(self : CheckRunRequestedActionCheckRunStatus) -> Int32 {
   match self {
     Queued => 0
     InProgress => 1
@@ -31294,7 +31294,7 @@ pub impl @typify_rt.Serde for CheckRunRerequestedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRerequestedAction::variant_index(self : CheckRunRerequestedAction) -> Int {
+pub fn CheckRunRerequestedAction::variant_index(self : CheckRunRerequestedAction) -> Int32 {
   match self {
     Rerequested => 0
   }
@@ -31372,7 +31372,7 @@ pub impl @typify_rt.Serde for CheckRunRerequestedCheckRunCheckSuiteConclusion wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRerequestedCheckRunCheckSuiteConclusion::variant_index(self : CheckRunRerequestedCheckRunCheckSuiteConclusion) -> Int {
+pub fn CheckRunRerequestedCheckRunCheckSuiteConclusion::variant_index(self : CheckRunRerequestedCheckRunCheckSuiteConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -31450,7 +31450,7 @@ pub impl @typify_rt.Serde for CheckRunRerequestedCheckRunCheckSuiteStatus with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRerequestedCheckRunCheckSuiteStatus::variant_index(self : CheckRunRerequestedCheckRunCheckSuiteStatus) -> Int {
+pub fn CheckRunRerequestedCheckRunCheckSuiteStatus::variant_index(self : CheckRunRerequestedCheckRunCheckSuiteStatus) -> Int32 {
   match self {
     Completed => 0
   }
@@ -31662,7 +31662,7 @@ pub impl @typify_rt.Serde for CheckRunRerequestedCheckRunConclusion with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRerequestedCheckRunConclusion::variant_index(self : CheckRunRerequestedCheckRunConclusion) -> Int {
+pub fn CheckRunRerequestedCheckRunConclusion::variant_index(self : CheckRunRerequestedCheckRunConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -31815,7 +31815,7 @@ pub impl @typify_rt.Serde for CheckRunRerequestedCheckRunStatus with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckRunRerequestedCheckRunStatus::variant_index(self : CheckRunRerequestedCheckRunStatus) -> Int {
+pub fn CheckRunRerequestedCheckRunStatus::variant_index(self : CheckRunRerequestedCheckRunStatus) -> Int32 {
   match self {
     Completed => 0
   }
@@ -32071,7 +32071,7 @@ pub impl @typify_rt.Serde for CheckSuiteCompletedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteCompletedAction::variant_index(self : CheckSuiteCompletedAction) -> Int {
+pub fn CheckSuiteCompletedAction::variant_index(self : CheckSuiteCompletedAction) -> Int32 {
   match self {
     Completed => 0
   }
@@ -32149,7 +32149,7 @@ pub impl @typify_rt.Serde for CheckSuiteCompletedCheckSuiteConclusion with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteCompletedCheckSuiteConclusion::variant_index(self : CheckSuiteCompletedCheckSuiteConclusion) -> Int {
+pub fn CheckSuiteCompletedCheckSuiteConclusion::variant_index(self : CheckSuiteCompletedCheckSuiteConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -32236,7 +32236,7 @@ pub impl @typify_rt.Serde for CheckSuiteCompletedCheckSuiteStatus with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteCompletedCheckSuiteStatus::variant_index(self : CheckSuiteCompletedCheckSuiteStatus) -> Int {
+pub fn CheckSuiteCompletedCheckSuiteStatus::variant_index(self : CheckSuiteCompletedCheckSuiteStatus) -> Int32 {
   match self {
     Requested => 0
     InProgress => 1
@@ -32447,7 +32447,7 @@ pub impl @typify_rt.Serde for CheckSuiteRequestedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteRequestedAction::variant_index(self : CheckSuiteRequestedAction) -> Int {
+pub fn CheckSuiteRequestedAction::variant_index(self : CheckSuiteRequestedAction) -> Int32 {
   match self {
     Requested => 0
   }
@@ -32525,7 +32525,7 @@ pub impl @typify_rt.Serde for CheckSuiteRequestedCheckSuiteConclusion with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteRequestedCheckSuiteConclusion::variant_index(self : CheckSuiteRequestedCheckSuiteConclusion) -> Int {
+pub fn CheckSuiteRequestedCheckSuiteConclusion::variant_index(self : CheckSuiteRequestedCheckSuiteConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -32612,7 +32612,7 @@ pub impl @typify_rt.Serde for CheckSuiteRequestedCheckSuiteStatus with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteRequestedCheckSuiteStatus::variant_index(self : CheckSuiteRequestedCheckSuiteStatus) -> Int {
+pub fn CheckSuiteRequestedCheckSuiteStatus::variant_index(self : CheckSuiteRequestedCheckSuiteStatus) -> Int32 {
   match self {
     Requested => 0
     InProgress => 1
@@ -32823,7 +32823,7 @@ pub impl @typify_rt.Serde for CheckSuiteRerequestedAction with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteRerequestedAction::variant_index(self : CheckSuiteRerequestedAction) -> Int {
+pub fn CheckSuiteRerequestedAction::variant_index(self : CheckSuiteRerequestedAction) -> Int32 {
   match self {
     Rerequested => 0
   }
@@ -32901,7 +32901,7 @@ pub impl @typify_rt.Serde for CheckSuiteRerequestedCheckSuiteConclusion with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteRerequestedCheckSuiteConclusion::variant_index(self : CheckSuiteRerequestedCheckSuiteConclusion) -> Int {
+pub fn CheckSuiteRerequestedCheckSuiteConclusion::variant_index(self : CheckSuiteRerequestedCheckSuiteConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -32988,7 +32988,7 @@ pub impl @typify_rt.Serde for CheckSuiteRerequestedCheckSuiteStatus with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn CheckSuiteRerequestedCheckSuiteStatus::variant_index(self : CheckSuiteRerequestedCheckSuiteStatus) -> Int {
+pub fn CheckSuiteRerequestedCheckSuiteStatus::variant_index(self : CheckSuiteRerequestedCheckSuiteStatus) -> Int32 {
   match self {
     Requested => 0
     InProgress => 1
@@ -33199,7 +33199,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertAppearedInBranchAction with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertAppearedInBranchAction::variant_index(self : CodeScanningAlertAppearedInBranchAction) -> Int {
+pub fn CodeScanningAlertAppearedInBranchAction::variant_index(self : CodeScanningAlertAppearedInBranchAction) -> Int32 {
   match self {
     AppearedInBranch => 0
   }
@@ -33265,7 +33265,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertAppearedInBranchAlertDismissedRea
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertAppearedInBranchAlertDismissedReason::variant_index(self : CodeScanningAlertAppearedInBranchAlertDismissedReason) -> Int {
+pub fn CodeScanningAlertAppearedInBranchAlertDismissedReason::variant_index(self : CodeScanningAlertAppearedInBranchAlertDismissedReason) -> Int32 {
   match self {
     FalsePositive => 0
     WontFix => 1
@@ -33340,7 +33340,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertAppearedInBranchAlertRuleSeverity
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertAppearedInBranchAlertRuleSeverity::variant_index(self : CodeScanningAlertAppearedInBranchAlertRuleSeverity) -> Int {
+pub fn CodeScanningAlertAppearedInBranchAlertRuleSeverity::variant_index(self : CodeScanningAlertAppearedInBranchAlertRuleSeverity) -> Int32 {
   match self {
     None_ => 0
     Note => 1
@@ -33476,7 +33476,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertAppearedInBranchAlertState with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertAppearedInBranchAlertState::variant_index(self : CodeScanningAlertAppearedInBranchAlertState) -> Int {
+pub fn CodeScanningAlertAppearedInBranchAlertState::variant_index(self : CodeScanningAlertAppearedInBranchAlertState) -> Int32 {
   match self {
     Open => 0
     Dismissed => 1
@@ -33716,7 +33716,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertClosedByUserAction with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertClosedByUserAction::variant_index(self : CodeScanningAlertClosedByUserAction) -> Int {
+pub fn CodeScanningAlertClosedByUserAction::variant_index(self : CodeScanningAlertClosedByUserAction) -> Int32 {
   match self {
     ClosedByUser => 0
   }
@@ -33782,7 +33782,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertClosedByUserAlertDismissedReason 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertClosedByUserAlertDismissedReason::variant_index(self : CodeScanningAlertClosedByUserAlertDismissedReason) -> Int {
+pub fn CodeScanningAlertClosedByUserAlertDismissedReason::variant_index(self : CodeScanningAlertClosedByUserAlertDismissedReason) -> Int32 {
   match self {
     FalsePositive => 0
     WontFix => 1
@@ -33976,7 +33976,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertClosedByUserAlertInstancesItemSta
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertClosedByUserAlertInstancesItemState::variant_index(self : CodeScanningAlertClosedByUserAlertInstancesItemState) -> Int {
+pub fn CodeScanningAlertClosedByUserAlertInstancesItemState::variant_index(self : CodeScanningAlertClosedByUserAlertInstancesItemState) -> Int32 {
   match self {
     Dismissed => 0
   }
@@ -34144,7 +34144,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertClosedByUserAlertRuleSeverity wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertClosedByUserAlertRuleSeverity::variant_index(self : CodeScanningAlertClosedByUserAlertRuleSeverity) -> Int {
+pub fn CodeScanningAlertClosedByUserAlertRuleSeverity::variant_index(self : CodeScanningAlertClosedByUserAlertRuleSeverity) -> Int32 {
   match self {
     None_ => 0
     Note => 1
@@ -34302,7 +34302,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertClosedByUserAlertState with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertClosedByUserAlertState::variant_index(self : CodeScanningAlertClosedByUserAlertState) -> Int {
+pub fn CodeScanningAlertClosedByUserAlertState::variant_index(self : CodeScanningAlertClosedByUserAlertState) -> Int32 {
   match self {
     Dismissed => 0
   }
@@ -34544,7 +34544,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertCreatedAction with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertCreatedAction::variant_index(self : CodeScanningAlertCreatedAction) -> Int {
+pub fn CodeScanningAlertCreatedAction::variant_index(self : CodeScanningAlertCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -34735,7 +34735,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertCreatedAlertInstancesItemState wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertCreatedAlertInstancesItemState::variant_index(self : CodeScanningAlertCreatedAlertInstancesItemState) -> Int {
+pub fn CodeScanningAlertCreatedAlertInstancesItemState::variant_index(self : CodeScanningAlertCreatedAlertInstancesItemState) -> Int32 {
   match self {
     Open => 0
     Dismissed => 1
@@ -34906,7 +34906,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertCreatedAlertRuleSeverity with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertCreatedAlertRuleSeverity::variant_index(self : CodeScanningAlertCreatedAlertRuleSeverity) -> Int {
+pub fn CodeScanningAlertCreatedAlertRuleSeverity::variant_index(self : CodeScanningAlertCreatedAlertRuleSeverity) -> Int32 {
   match self {
     None_ => 0
     Note => 1
@@ -35067,7 +35067,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertCreatedAlertState with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertCreatedAlertState::variant_index(self : CodeScanningAlertCreatedAlertState) -> Int {
+pub fn CodeScanningAlertCreatedAlertState::variant_index(self : CodeScanningAlertCreatedAlertState) -> Int32 {
   match self {
     Open => 0
     Dismissed => 1
@@ -35312,7 +35312,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertFixedAction with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertFixedAction::variant_index(self : CodeScanningAlertFixedAction) -> Int {
+pub fn CodeScanningAlertFixedAction::variant_index(self : CodeScanningAlertFixedAction) -> Int32 {
   match self {
     Fixed => 0
   }
@@ -35378,7 +35378,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertFixedAlertDismissedReason with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertFixedAlertDismissedReason::variant_index(self : CodeScanningAlertFixedAlertDismissedReason) -> Int {
+pub fn CodeScanningAlertFixedAlertDismissedReason::variant_index(self : CodeScanningAlertFixedAlertDismissedReason) -> Int32 {
   match self {
     FalsePositive => 0
     WontFix => 1
@@ -35572,7 +35572,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertFixedAlertInstancesItemState with
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertFixedAlertInstancesItemState::variant_index(self : CodeScanningAlertFixedAlertInstancesItemState) -> Int {
+pub fn CodeScanningAlertFixedAlertInstancesItemState::variant_index(self : CodeScanningAlertFixedAlertInstancesItemState) -> Int32 {
   match self {
     Fixed => 0
   }
@@ -35740,7 +35740,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertFixedAlertRuleSeverity with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertFixedAlertRuleSeverity::variant_index(self : CodeScanningAlertFixedAlertRuleSeverity) -> Int {
+pub fn CodeScanningAlertFixedAlertRuleSeverity::variant_index(self : CodeScanningAlertFixedAlertRuleSeverity) -> Int32 {
   match self {
     None_ => 0
     Note => 1
@@ -35898,7 +35898,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertFixedAlertState with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertFixedAlertState::variant_index(self : CodeScanningAlertFixedAlertState) -> Int {
+pub fn CodeScanningAlertFixedAlertState::variant_index(self : CodeScanningAlertFixedAlertState) -> Int32 {
   match self {
     Fixed => 0
   }
@@ -36148,7 +36148,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedAction::variant_index(self : CodeScanningAlertReopenedAction) -> Int {
+pub fn CodeScanningAlertReopenedAction::variant_index(self : CodeScanningAlertReopenedAction) -> Int32 {
   match self {
     Reopened => 0
   }
@@ -36336,7 +36336,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedAlertInstancesItemState w
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedAlertInstancesItemState::variant_index(self : CodeScanningAlertReopenedAlertInstancesItemState) -> Int {
+pub fn CodeScanningAlertReopenedAlertInstancesItemState::variant_index(self : CodeScanningAlertReopenedAlertInstancesItemState) -> Int32 {
   match self {
     Open => 0
   }
@@ -36504,7 +36504,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedAlertRuleSeverity with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedAlertRuleSeverity::variant_index(self : CodeScanningAlertReopenedAlertRuleSeverity) -> Int {
+pub fn CodeScanningAlertReopenedAlertRuleSeverity::variant_index(self : CodeScanningAlertReopenedAlertRuleSeverity) -> Int32 {
   match self {
     None_ => 0
     Note => 1
@@ -36668,7 +36668,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedAlertState with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedAlertState::variant_index(self : CodeScanningAlertReopenedAlertState) -> Int {
+pub fn CodeScanningAlertReopenedAlertState::variant_index(self : CodeScanningAlertReopenedAlertState) -> Int32 {
   match self {
     Open => 0
     Dismissed => 1
@@ -36916,7 +36916,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedByUserAction with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedByUserAction::variant_index(self : CodeScanningAlertReopenedByUserAction) -> Int {
+pub fn CodeScanningAlertReopenedByUserAction::variant_index(self : CodeScanningAlertReopenedByUserAction) -> Int32 {
   match self {
     ReopenedByUser => 0
   }
@@ -37104,7 +37104,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedByUserAlertInstancesItemS
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedByUserAlertInstancesItemState::variant_index(self : CodeScanningAlertReopenedByUserAlertInstancesItemState) -> Int {
+pub fn CodeScanningAlertReopenedByUserAlertInstancesItemState::variant_index(self : CodeScanningAlertReopenedByUserAlertInstancesItemState) -> Int32 {
   match self {
     Open => 0
   }
@@ -37272,7 +37272,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedByUserAlertRuleSeverity w
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedByUserAlertRuleSeverity::variant_index(self : CodeScanningAlertReopenedByUserAlertRuleSeverity) -> Int {
+pub fn CodeScanningAlertReopenedByUserAlertRuleSeverity::variant_index(self : CodeScanningAlertReopenedByUserAlertRuleSeverity) -> Int32 {
   match self {
     None_ => 0
     Note => 1
@@ -37402,7 +37402,7 @@ pub impl @typify_rt.Serde for CodeScanningAlertReopenedByUserAlertState with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CodeScanningAlertReopenedByUserAlertState::variant_index(self : CodeScanningAlertReopenedByUserAlertState) -> Int {
+pub fn CodeScanningAlertReopenedByUserAlertState::variant_index(self : CodeScanningAlertReopenedByUserAlertState) -> Int32 {
   match self {
     Open => 0
   }
@@ -37636,7 +37636,7 @@ pub impl @typify_rt.Serde for CommitCommentCreatedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn CommitCommentCreatedAction::variant_index(self : CommitCommentCreatedAction) -> Int {
+pub fn CommitCommentCreatedAction::variant_index(self : CommitCommentCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -37821,7 +37821,7 @@ pub impl @typify_rt.Serde for ContentReferenceCreatedAction with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn ContentReferenceCreatedAction::variant_index(self : ContentReferenceCreatedAction) -> Int {
+pub fn ContentReferenceCreatedAction::variant_index(self : ContentReferenceCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -37942,7 +37942,7 @@ pub impl @typify_rt.Serde for CreateEventRefType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn CreateEventRefType::variant_index(self : CreateEventRefType) -> Int {
+pub fn CreateEventRefType::variant_index(self : CreateEventRefType) -> Int32 {
   match self {
     Tag => 0
     Branch => 1
@@ -38008,7 +38008,7 @@ pub impl @typify_rt.Serde for DeleteEventRefType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DeleteEventRefType::variant_index(self : DeleteEventRefType) -> Int {
+pub fn DeleteEventRefType::variant_index(self : DeleteEventRefType) -> Int32 {
   match self {
     Tag => 0
     Branch => 1
@@ -38071,7 +38071,7 @@ pub impl @typify_rt.Serde for DeployKeyCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DeployKeyCreatedAction::variant_index(self : DeployKeyCreatedAction) -> Int {
+pub fn DeployKeyCreatedAction::variant_index(self : DeployKeyCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -38213,7 +38213,7 @@ pub impl @typify_rt.Serde for DeployKeyDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DeployKeyDeletedAction::variant_index(self : DeployKeyDeletedAction) -> Int {
+pub fn DeployKeyDeletedAction::variant_index(self : DeployKeyDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -38355,7 +38355,7 @@ pub impl @typify_rt.Serde for DeploymentCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DeploymentCreatedAction::variant_index(self : DeploymentCreatedAction) -> Int {
+pub fn DeploymentCreatedAction::variant_index(self : DeploymentCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -38591,7 +38591,7 @@ pub impl @typify_rt.Serde for DeploymentStatusCreatedAction with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn DeploymentStatusCreatedAction::variant_index(self : DeploymentStatusCreatedAction) -> Int {
+pub fn DeploymentStatusCreatedAction::variant_index(self : DeploymentStatusCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -39048,7 +39048,7 @@ pub impl @typify_rt.Serde for DiscussionState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionState::variant_index(self : DiscussionState) -> Int {
+pub fn DiscussionState::variant_index(self : DiscussionState) -> Int32 {
   match self {
     Open => 0
     Locked => 1
@@ -39114,7 +39114,7 @@ pub impl @typify_rt.Serde for DiscussionAnsweredAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionAnsweredAction::variant_index(self : DiscussionAnsweredAction) -> Int {
+pub fn DiscussionAnsweredAction::variant_index(self : DiscussionAnsweredAction) -> Int32 {
   match self {
     Answered => 0
   }
@@ -39292,7 +39292,7 @@ pub impl @typify_rt.Serde for DiscussionAnsweredDiscussionAnswerChosenByType wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionAnsweredDiscussionAnswerChosenByType::variant_index(self : DiscussionAnsweredDiscussionAnswerChosenByType) -> Int {
+pub fn DiscussionAnsweredDiscussionAnswerChosenByType::variant_index(self : DiscussionAnsweredDiscussionAnswerChosenByType) -> Int32 {
   match self {
     Bot => 0
     User => 1
@@ -39622,7 +39622,7 @@ pub impl @typify_rt.Serde for DiscussionAnsweredDiscussionState with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionAnsweredDiscussionState::variant_index(self : DiscussionAnsweredDiscussionState) -> Int {
+pub fn DiscussionAnsweredDiscussionState::variant_index(self : DiscussionAnsweredDiscussionState) -> Int32 {
   match self {
     Open => 0
     Locked => 1
@@ -39842,7 +39842,7 @@ pub impl @typify_rt.Serde for DiscussionCategoryChangedAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionCategoryChangedAction::variant_index(self : DiscussionCategoryChangedAction) -> Int {
+pub fn DiscussionCategoryChangedAction::variant_index(self : DiscussionCategoryChangedAction) -> Int32 {
   match self {
     CategoryChanged => 0
   }
@@ -40088,7 +40088,7 @@ pub impl @typify_rt.Serde for DiscussionCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionCreatedAction::variant_index(self : DiscussionCreatedAction) -> Int {
+pub fn DiscussionCreatedAction::variant_index(self : DiscussionCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -40245,7 +40245,7 @@ pub impl @typify_rt.Serde for DiscussionCreatedDiscussionState with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionCreatedDiscussionState::variant_index(self : DiscussionCreatedDiscussionState) -> Int {
+pub fn DiscussionCreatedDiscussionState::variant_index(self : DiscussionCreatedDiscussionState) -> Int32 {
   match self {
     Open => 0
     Converting => 1
@@ -40462,7 +40462,7 @@ pub impl @typify_rt.Serde for DiscussionDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionDeletedAction::variant_index(self : DiscussionDeletedAction) -> Int {
+pub fn DiscussionDeletedAction::variant_index(self : DiscussionDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -40522,7 +40522,7 @@ pub impl @typify_rt.Serde for DiscussionEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionEditedAction::variant_index(self : DiscussionEditedAction) -> Int {
+pub fn DiscussionEditedAction::variant_index(self : DiscussionEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -40730,7 +40730,7 @@ pub impl @typify_rt.Serde for DiscussionLabeledAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionLabeledAction::variant_index(self : DiscussionLabeledAction) -> Int {
+pub fn DiscussionLabeledAction::variant_index(self : DiscussionLabeledAction) -> Int32 {
   match self {
     Labeled => 0
   }
@@ -40790,7 +40790,7 @@ pub impl @typify_rt.Serde for DiscussionLockedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionLockedAction::variant_index(self : DiscussionLockedAction) -> Int {
+pub fn DiscussionLockedAction::variant_index(self : DiscussionLockedAction) -> Int32 {
   match self {
     Locked => 0
   }
@@ -40944,7 +40944,7 @@ pub impl @typify_rt.Serde for DiscussionLockedDiscussionState with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionLockedDiscussionState::variant_index(self : DiscussionLockedDiscussionState) -> Int {
+pub fn DiscussionLockedDiscussionState::variant_index(self : DiscussionLockedDiscussionState) -> Int32 {
   match self {
     Locked => 0
   }
@@ -41158,7 +41158,7 @@ pub impl @typify_rt.Serde for DiscussionPinnedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionPinnedAction::variant_index(self : DiscussionPinnedAction) -> Int {
+pub fn DiscussionPinnedAction::variant_index(self : DiscussionPinnedAction) -> Int32 {
   match self {
     Pinned => 0
   }
@@ -41218,7 +41218,7 @@ pub impl @typify_rt.Serde for DiscussionTransferredAction with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionTransferredAction::variant_index(self : DiscussionTransferredAction) -> Int {
+pub fn DiscussionTransferredAction::variant_index(self : DiscussionTransferredAction) -> Int32 {
   match self {
     Transferred => 0
   }
@@ -41330,7 +41330,7 @@ pub impl @typify_rt.Serde for DiscussionUnansweredAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionUnansweredAction::variant_index(self : DiscussionUnansweredAction) -> Int {
+pub fn DiscussionUnansweredAction::variant_index(self : DiscussionUnansweredAction) -> Int32 {
   match self {
     Unanswered => 0
   }
@@ -41490,7 +41490,7 @@ pub impl @typify_rt.Serde for DiscussionUnansweredDiscussionState with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionUnansweredDiscussionState::variant_index(self : DiscussionUnansweredDiscussionState) -> Int {
+pub fn DiscussionUnansweredDiscussionState::variant_index(self : DiscussionUnansweredDiscussionState) -> Int32 {
   match self {
     Open => 0
     Locked => 1
@@ -41822,7 +41822,7 @@ pub impl @typify_rt.Serde for DiscussionUnlabeledAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionUnlabeledAction::variant_index(self : DiscussionUnlabeledAction) -> Int {
+pub fn DiscussionUnlabeledAction::variant_index(self : DiscussionUnlabeledAction) -> Int32 {
   match self {
     Unlabeled => 0
   }
@@ -41882,7 +41882,7 @@ pub impl @typify_rt.Serde for DiscussionUnlockedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionUnlockedAction::variant_index(self : DiscussionUnlockedAction) -> Int {
+pub fn DiscussionUnlockedAction::variant_index(self : DiscussionUnlockedAction) -> Int32 {
   match self {
     Unlocked => 0
   }
@@ -42036,7 +42036,7 @@ pub impl @typify_rt.Serde for DiscussionUnlockedDiscussionState with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionUnlockedDiscussionState::variant_index(self : DiscussionUnlockedDiscussionState) -> Int {
+pub fn DiscussionUnlockedDiscussionState::variant_index(self : DiscussionUnlockedDiscussionState) -> Int32 {
   match self {
     Open => 0
   }
@@ -42250,7 +42250,7 @@ pub impl @typify_rt.Serde for DiscussionUnpinnedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionUnpinnedAction::variant_index(self : DiscussionUnpinnedAction) -> Int {
+pub fn DiscussionUnpinnedAction::variant_index(self : DiscussionUnpinnedAction) -> Int32 {
   match self {
     Unpinned => 0
   }
@@ -42310,7 +42310,7 @@ pub impl @typify_rt.Serde for DiscussionCommentCreatedAction with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionCommentCreatedAction::variant_index(self : DiscussionCommentCreatedAction) -> Int {
+pub fn DiscussionCommentCreatedAction::variant_index(self : DiscussionCommentCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -42482,7 +42482,7 @@ pub impl @typify_rt.Serde for DiscussionCommentDeletedAction with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionCommentDeletedAction::variant_index(self : DiscussionCommentDeletedAction) -> Int {
+pub fn DiscussionCommentDeletedAction::variant_index(self : DiscussionCommentDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -42654,7 +42654,7 @@ pub impl @typify_rt.Serde for DiscussionCommentEditedAction with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn DiscussionCommentEditedAction::variant_index(self : DiscussionCommentEditedAction) -> Int {
+pub fn DiscussionCommentEditedAction::variant_index(self : DiscussionCommentEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -43687,7 +43687,7 @@ pub impl @typify_rt.Serde for GithubAppAuthorizationRevokedAction with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn GithubAppAuthorizationRevokedAction::variant_index(self : GithubAppAuthorizationRevokedAction) -> Int {
+pub fn GithubAppAuthorizationRevokedAction::variant_index(self : GithubAppAuthorizationRevokedAction) -> Int32 {
   match self {
     Revoked => 0
   }
@@ -43750,7 +43750,7 @@ pub impl @typify_rt.Serde for GollumEventPagesItemAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn GollumEventPagesItemAction::variant_index(self : GollumEventPagesItemAction) -> Int {
+pub fn GollumEventPagesItemAction::variant_index(self : GollumEventPagesItemAction) -> Int32 {
   match self {
     Created => 0
     Edited => 1
@@ -44074,7 +44074,7 @@ pub impl @typify_rt.Serde for InstallationEventsItem with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationEventsItem::variant_index(self : InstallationEventsItem) -> Int {
+pub fn InstallationEventsItem::variant_index(self : InstallationEventsItem) -> Int32 {
   match self {
     CheckRun => 0
     CheckSuite => 1
@@ -44269,7 +44269,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsActions with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsActions::variant_index(self : InstallationPermissionsActions) -> Int {
+pub fn InstallationPermissionsActions::variant_index(self : InstallationPermissionsActions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44335,7 +44335,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsAdministration with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsAdministration::variant_index(self : InstallationPermissionsAdministration) -> Int {
+pub fn InstallationPermissionsAdministration::variant_index(self : InstallationPermissionsAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44401,7 +44401,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsChecks with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsChecks::variant_index(self : InstallationPermissionsChecks) -> Int {
+pub fn InstallationPermissionsChecks::variant_index(self : InstallationPermissionsChecks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44467,7 +44467,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsContentReferences with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsContentReferences::variant_index(self : InstallationPermissionsContentReferences) -> Int {
+pub fn InstallationPermissionsContentReferences::variant_index(self : InstallationPermissionsContentReferences) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44533,7 +44533,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsContents with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsContents::variant_index(self : InstallationPermissionsContents) -> Int {
+pub fn InstallationPermissionsContents::variant_index(self : InstallationPermissionsContents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44599,7 +44599,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsDeployments with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsDeployments::variant_index(self : InstallationPermissionsDeployments) -> Int {
+pub fn InstallationPermissionsDeployments::variant_index(self : InstallationPermissionsDeployments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44665,7 +44665,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsDiscussions with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsDiscussions::variant_index(self : InstallationPermissionsDiscussions) -> Int {
+pub fn InstallationPermissionsDiscussions::variant_index(self : InstallationPermissionsDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44731,7 +44731,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsEmails with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsEmails::variant_index(self : InstallationPermissionsEmails) -> Int {
+pub fn InstallationPermissionsEmails::variant_index(self : InstallationPermissionsEmails) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44797,7 +44797,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsEnvironments with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsEnvironments::variant_index(self : InstallationPermissionsEnvironments) -> Int {
+pub fn InstallationPermissionsEnvironments::variant_index(self : InstallationPermissionsEnvironments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44863,7 +44863,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsIssues with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsIssues::variant_index(self : InstallationPermissionsIssues) -> Int {
+pub fn InstallationPermissionsIssues::variant_index(self : InstallationPermissionsIssues) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44929,7 +44929,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsMembers with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsMembers::variant_index(self : InstallationPermissionsMembers) -> Int {
+pub fn InstallationPermissionsMembers::variant_index(self : InstallationPermissionsMembers) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -44995,7 +44995,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsMetadata with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsMetadata::variant_index(self : InstallationPermissionsMetadata) -> Int {
+pub fn InstallationPermissionsMetadata::variant_index(self : InstallationPermissionsMetadata) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45061,7 +45061,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationAdministration 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationAdministration::variant_index(self : InstallationPermissionsOrganizationAdministration) -> Int {
+pub fn InstallationPermissionsOrganizationAdministration::variant_index(self : InstallationPermissionsOrganizationAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45127,7 +45127,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationEvents with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationEvents::variant_index(self : InstallationPermissionsOrganizationEvents) -> Int {
+pub fn InstallationPermissionsOrganizationEvents::variant_index(self : InstallationPermissionsOrganizationEvents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45193,7 +45193,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationHooks with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationHooks::variant_index(self : InstallationPermissionsOrganizationHooks) -> Int {
+pub fn InstallationPermissionsOrganizationHooks::variant_index(self : InstallationPermissionsOrganizationHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45259,7 +45259,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationPackages with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationPackages::variant_index(self : InstallationPermissionsOrganizationPackages) -> Int {
+pub fn InstallationPermissionsOrganizationPackages::variant_index(self : InstallationPermissionsOrganizationPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45325,7 +45325,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationPlan with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationPlan::variant_index(self : InstallationPermissionsOrganizationPlan) -> Int {
+pub fn InstallationPermissionsOrganizationPlan::variant_index(self : InstallationPermissionsOrganizationPlan) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45391,7 +45391,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationProjects with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationProjects::variant_index(self : InstallationPermissionsOrganizationProjects) -> Int {
+pub fn InstallationPermissionsOrganizationProjects::variant_index(self : InstallationPermissionsOrganizationProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45457,7 +45457,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationSecrets with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationSecrets::variant_index(self : InstallationPermissionsOrganizationSecrets) -> Int {
+pub fn InstallationPermissionsOrganizationSecrets::variant_index(self : InstallationPermissionsOrganizationSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45523,7 +45523,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationSelfHostedRunne
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationSelfHostedRunners::variant_index(self : InstallationPermissionsOrganizationSelfHostedRunners) -> Int {
+pub fn InstallationPermissionsOrganizationSelfHostedRunners::variant_index(self : InstallationPermissionsOrganizationSelfHostedRunners) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45589,7 +45589,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsOrganizationUserBlocking wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsOrganizationUserBlocking::variant_index(self : InstallationPermissionsOrganizationUserBlocking) -> Int {
+pub fn InstallationPermissionsOrganizationUserBlocking::variant_index(self : InstallationPermissionsOrganizationUserBlocking) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45655,7 +45655,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsPackages with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsPackages::variant_index(self : InstallationPermissionsPackages) -> Int {
+pub fn InstallationPermissionsPackages::variant_index(self : InstallationPermissionsPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45721,7 +45721,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsPages with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsPages::variant_index(self : InstallationPermissionsPages) -> Int {
+pub fn InstallationPermissionsPages::variant_index(self : InstallationPermissionsPages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45787,7 +45787,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsPullRequests with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsPullRequests::variant_index(self : InstallationPermissionsPullRequests) -> Int {
+pub fn InstallationPermissionsPullRequests::variant_index(self : InstallationPermissionsPullRequests) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45853,7 +45853,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsRepositoryHooks with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsRepositoryHooks::variant_index(self : InstallationPermissionsRepositoryHooks) -> Int {
+pub fn InstallationPermissionsRepositoryHooks::variant_index(self : InstallationPermissionsRepositoryHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45919,7 +45919,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsRepositoryProjects with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsRepositoryProjects::variant_index(self : InstallationPermissionsRepositoryProjects) -> Int {
+pub fn InstallationPermissionsRepositoryProjects::variant_index(self : InstallationPermissionsRepositoryProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -45985,7 +45985,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsSecretScanningAlerts with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsSecretScanningAlerts::variant_index(self : InstallationPermissionsSecretScanningAlerts) -> Int {
+pub fn InstallationPermissionsSecretScanningAlerts::variant_index(self : InstallationPermissionsSecretScanningAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46051,7 +46051,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsSecrets with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsSecrets::variant_index(self : InstallationPermissionsSecrets) -> Int {
+pub fn InstallationPermissionsSecrets::variant_index(self : InstallationPermissionsSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46117,7 +46117,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsSecurityEvents with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsSecurityEvents::variant_index(self : InstallationPermissionsSecurityEvents) -> Int {
+pub fn InstallationPermissionsSecurityEvents::variant_index(self : InstallationPermissionsSecurityEvents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46183,7 +46183,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsSecurityScanningAlert with 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsSecurityScanningAlert::variant_index(self : InstallationPermissionsSecurityScanningAlert) -> Int {
+pub fn InstallationPermissionsSecurityScanningAlert::variant_index(self : InstallationPermissionsSecurityScanningAlert) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46249,7 +46249,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsSingleFile with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsSingleFile::variant_index(self : InstallationPermissionsSingleFile) -> Int {
+pub fn InstallationPermissionsSingleFile::variant_index(self : InstallationPermissionsSingleFile) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46315,7 +46315,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsStatuses with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsStatuses::variant_index(self : InstallationPermissionsStatuses) -> Int {
+pub fn InstallationPermissionsStatuses::variant_index(self : InstallationPermissionsStatuses) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46381,7 +46381,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsTeamDiscussions with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsTeamDiscussions::variant_index(self : InstallationPermissionsTeamDiscussions) -> Int {
+pub fn InstallationPermissionsTeamDiscussions::variant_index(self : InstallationPermissionsTeamDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46447,7 +46447,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsVulnerabilityAlerts with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsVulnerabilityAlerts::variant_index(self : InstallationPermissionsVulnerabilityAlerts) -> Int {
+pub fn InstallationPermissionsVulnerabilityAlerts::variant_index(self : InstallationPermissionsVulnerabilityAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46513,7 +46513,7 @@ pub impl @typify_rt.Serde for InstallationPermissionsWorkflows with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationPermissionsWorkflows::variant_index(self : InstallationPermissionsWorkflows) -> Int {
+pub fn InstallationPermissionsWorkflows::variant_index(self : InstallationPermissionsWorkflows) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -46899,7 +46899,7 @@ pub impl @typify_rt.Serde for InstallationRepositorySelection with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationRepositorySelection::variant_index(self : InstallationRepositorySelection) -> Int {
+pub fn InstallationRepositorySelection::variant_index(self : InstallationRepositorySelection) -> Int32 {
   match self {
     All => 0
     Selected => 1
@@ -46965,7 +46965,7 @@ pub impl @typify_rt.Serde for InstallationTargetType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationTargetType::variant_index(self : InstallationTargetType) -> Int {
+pub fn InstallationTargetType::variant_index(self : InstallationTargetType) -> Int32 {
   match self {
     User => 0
     Organization => 1
@@ -47076,7 +47076,7 @@ pub impl @typify_rt.Serde for InstallationCreatedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationCreatedAction::variant_index(self : InstallationCreatedAction) -> Int {
+pub fn InstallationCreatedAction::variant_index(self : InstallationCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -47209,7 +47209,7 @@ pub impl @typify_rt.Serde for InstallationDeletedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationDeletedAction::variant_index(self : InstallationDeletedAction) -> Int {
+pub fn InstallationDeletedAction::variant_index(self : InstallationDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -47342,7 +47342,7 @@ pub impl @typify_rt.Serde for InstallationNewPermissionsAcceptedAction with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationNewPermissionsAcceptedAction::variant_index(self : InstallationNewPermissionsAcceptedAction) -> Int {
+pub fn InstallationNewPermissionsAcceptedAction::variant_index(self : InstallationNewPermissionsAcceptedAction) -> Int32 {
   match self {
     NewPermissionsAccepted => 0
   }
@@ -47475,7 +47475,7 @@ pub impl @typify_rt.Serde for InstallationSuspendAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendAction::variant_index(self : InstallationSuspendAction) -> Int {
+pub fn InstallationSuspendAction::variant_index(self : InstallationSuspendAction) -> Int32 {
   match self {
     Suspend => 0
   }
@@ -47715,7 +47715,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationEventsItem with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationEventsItem::variant_index(self : InstallationSuspendInstallationEventsItem) -> Int {
+pub fn InstallationSuspendInstallationEventsItem::variant_index(self : InstallationSuspendInstallationEventsItem) -> Int32 {
   match self {
     CheckRun => 0
     CheckSuite => 1
@@ -47910,7 +47910,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsActions 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsActions::variant_index(self : InstallationSuspendInstallationPermissionsActions) -> Int {
+pub fn InstallationSuspendInstallationPermissionsActions::variant_index(self : InstallationSuspendInstallationPermissionsActions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -47976,7 +47976,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsAdminist
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsAdministration::variant_index(self : InstallationSuspendInstallationPermissionsAdministration) -> Int {
+pub fn InstallationSuspendInstallationPermissionsAdministration::variant_index(self : InstallationSuspendInstallationPermissionsAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48042,7 +48042,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsChecks w
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsChecks::variant_index(self : InstallationSuspendInstallationPermissionsChecks) -> Int {
+pub fn InstallationSuspendInstallationPermissionsChecks::variant_index(self : InstallationSuspendInstallationPermissionsChecks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48108,7 +48108,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsContentR
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsContentReferences::variant_index(self : InstallationSuspendInstallationPermissionsContentReferences) -> Int {
+pub fn InstallationSuspendInstallationPermissionsContentReferences::variant_index(self : InstallationSuspendInstallationPermissionsContentReferences) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48174,7 +48174,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsContents
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsContents::variant_index(self : InstallationSuspendInstallationPermissionsContents) -> Int {
+pub fn InstallationSuspendInstallationPermissionsContents::variant_index(self : InstallationSuspendInstallationPermissionsContents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48240,7 +48240,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsDeployme
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsDeployments::variant_index(self : InstallationSuspendInstallationPermissionsDeployments) -> Int {
+pub fn InstallationSuspendInstallationPermissionsDeployments::variant_index(self : InstallationSuspendInstallationPermissionsDeployments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48306,7 +48306,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsDiscussi
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsDiscussions::variant_index(self : InstallationSuspendInstallationPermissionsDiscussions) -> Int {
+pub fn InstallationSuspendInstallationPermissionsDiscussions::variant_index(self : InstallationSuspendInstallationPermissionsDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48372,7 +48372,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsEmails w
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsEmails::variant_index(self : InstallationSuspendInstallationPermissionsEmails) -> Int {
+pub fn InstallationSuspendInstallationPermissionsEmails::variant_index(self : InstallationSuspendInstallationPermissionsEmails) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48438,7 +48438,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsEnvironm
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsEnvironments::variant_index(self : InstallationSuspendInstallationPermissionsEnvironments) -> Int {
+pub fn InstallationSuspendInstallationPermissionsEnvironments::variant_index(self : InstallationSuspendInstallationPermissionsEnvironments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48504,7 +48504,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsIssues w
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsIssues::variant_index(self : InstallationSuspendInstallationPermissionsIssues) -> Int {
+pub fn InstallationSuspendInstallationPermissionsIssues::variant_index(self : InstallationSuspendInstallationPermissionsIssues) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48570,7 +48570,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsMembers 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsMembers::variant_index(self : InstallationSuspendInstallationPermissionsMembers) -> Int {
+pub fn InstallationSuspendInstallationPermissionsMembers::variant_index(self : InstallationSuspendInstallationPermissionsMembers) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48636,7 +48636,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsMetadata
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsMetadata::variant_index(self : InstallationSuspendInstallationPermissionsMetadata) -> Int {
+pub fn InstallationSuspendInstallationPermissionsMetadata::variant_index(self : InstallationSuspendInstallationPermissionsMetadata) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48702,7 +48702,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationAdministration::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationAdministration) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationAdministration::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48768,7 +48768,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationEvents::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationEvents) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationEvents::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationEvents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48834,7 +48834,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationHooks::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationHooks) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationHooks::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48900,7 +48900,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationPackages::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationPackages) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationPackages::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -48966,7 +48966,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationPlan::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationPlan) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationPlan::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationPlan) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49032,7 +49032,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationProjects::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationProjects) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationProjects::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49098,7 +49098,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationSecrets::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationSecrets) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationSecrets::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49164,7 +49164,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationSelfHostedRunners::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationSelfHostedRunners) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationSelfHostedRunners::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationSelfHostedRunners) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49230,7 +49230,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsOrganiza
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsOrganizationUserBlocking::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationUserBlocking) -> Int {
+pub fn InstallationSuspendInstallationPermissionsOrganizationUserBlocking::variant_index(self : InstallationSuspendInstallationPermissionsOrganizationUserBlocking) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49296,7 +49296,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsPackages
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsPackages::variant_index(self : InstallationSuspendInstallationPermissionsPackages) -> Int {
+pub fn InstallationSuspendInstallationPermissionsPackages::variant_index(self : InstallationSuspendInstallationPermissionsPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49362,7 +49362,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsPages wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsPages::variant_index(self : InstallationSuspendInstallationPermissionsPages) -> Int {
+pub fn InstallationSuspendInstallationPermissionsPages::variant_index(self : InstallationSuspendInstallationPermissionsPages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49428,7 +49428,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsPullRequ
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsPullRequests::variant_index(self : InstallationSuspendInstallationPermissionsPullRequests) -> Int {
+pub fn InstallationSuspendInstallationPermissionsPullRequests::variant_index(self : InstallationSuspendInstallationPermissionsPullRequests) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49494,7 +49494,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsReposito
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsRepositoryHooks::variant_index(self : InstallationSuspendInstallationPermissionsRepositoryHooks) -> Int {
+pub fn InstallationSuspendInstallationPermissionsRepositoryHooks::variant_index(self : InstallationSuspendInstallationPermissionsRepositoryHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49560,7 +49560,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsReposito
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsRepositoryProjects::variant_index(self : InstallationSuspendInstallationPermissionsRepositoryProjects) -> Int {
+pub fn InstallationSuspendInstallationPermissionsRepositoryProjects::variant_index(self : InstallationSuspendInstallationPermissionsRepositoryProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49626,7 +49626,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsSecretSc
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsSecretScanningAlerts::variant_index(self : InstallationSuspendInstallationPermissionsSecretScanningAlerts) -> Int {
+pub fn InstallationSuspendInstallationPermissionsSecretScanningAlerts::variant_index(self : InstallationSuspendInstallationPermissionsSecretScanningAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49692,7 +49692,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsSecrets 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsSecrets::variant_index(self : InstallationSuspendInstallationPermissionsSecrets) -> Int {
+pub fn InstallationSuspendInstallationPermissionsSecrets::variant_index(self : InstallationSuspendInstallationPermissionsSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49758,7 +49758,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsSecurity
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsSecurityEvents::variant_index(self : InstallationSuspendInstallationPermissionsSecurityEvents) -> Int {
+pub fn InstallationSuspendInstallationPermissionsSecurityEvents::variant_index(self : InstallationSuspendInstallationPermissionsSecurityEvents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49824,7 +49824,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsSecurity
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsSecurityScanningAlert::variant_index(self : InstallationSuspendInstallationPermissionsSecurityScanningAlert) -> Int {
+pub fn InstallationSuspendInstallationPermissionsSecurityScanningAlert::variant_index(self : InstallationSuspendInstallationPermissionsSecurityScanningAlert) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49890,7 +49890,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsSingleFi
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsSingleFile::variant_index(self : InstallationSuspendInstallationPermissionsSingleFile) -> Int {
+pub fn InstallationSuspendInstallationPermissionsSingleFile::variant_index(self : InstallationSuspendInstallationPermissionsSingleFile) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -49956,7 +49956,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsStatuses
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsStatuses::variant_index(self : InstallationSuspendInstallationPermissionsStatuses) -> Int {
+pub fn InstallationSuspendInstallationPermissionsStatuses::variant_index(self : InstallationSuspendInstallationPermissionsStatuses) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -50022,7 +50022,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsTeamDisc
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsTeamDiscussions::variant_index(self : InstallationSuspendInstallationPermissionsTeamDiscussions) -> Int {
+pub fn InstallationSuspendInstallationPermissionsTeamDiscussions::variant_index(self : InstallationSuspendInstallationPermissionsTeamDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -50088,7 +50088,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsVulnerab
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsVulnerabilityAlerts::variant_index(self : InstallationSuspendInstallationPermissionsVulnerabilityAlerts) -> Int {
+pub fn InstallationSuspendInstallationPermissionsVulnerabilityAlerts::variant_index(self : InstallationSuspendInstallationPermissionsVulnerabilityAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -50154,7 +50154,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationPermissionsWorkflow
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationPermissionsWorkflows::variant_index(self : InstallationSuspendInstallationPermissionsWorkflows) -> Int {
+pub fn InstallationSuspendInstallationPermissionsWorkflows::variant_index(self : InstallationSuspendInstallationPermissionsWorkflows) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -50540,7 +50540,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationRepositorySelection
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationRepositorySelection::variant_index(self : InstallationSuspendInstallationRepositorySelection) -> Int {
+pub fn InstallationSuspendInstallationRepositorySelection::variant_index(self : InstallationSuspendInstallationRepositorySelection) -> Int32 {
   match self {
     All => 0
     Selected => 1
@@ -50609,7 +50609,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationSuspendedByType wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationSuspendedByType::variant_index(self : InstallationSuspendInstallationSuspendedByType) -> Int {
+pub fn InstallationSuspendInstallationSuspendedByType::variant_index(self : InstallationSuspendInstallationSuspendedByType) -> Int32 {
   match self {
     Bot => 0
     User => 1
@@ -50842,7 +50842,7 @@ pub impl @typify_rt.Serde for InstallationSuspendInstallationTargetType with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationSuspendInstallationTargetType::variant_index(self : InstallationSuspendInstallationTargetType) -> Int {
+pub fn InstallationSuspendInstallationTargetType::variant_index(self : InstallationSuspendInstallationTargetType) -> Int32 {
   match self {
     User => 0
     Organization => 1
@@ -51189,7 +51189,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendAction with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendAction::variant_index(self : InstallationUnsuspendAction) -> Int {
+pub fn InstallationUnsuspendAction::variant_index(self : InstallationUnsuspendAction) -> Int32 {
   match self {
     Unsuspend => 0
   }
@@ -51429,7 +51429,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationEventsItem with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationEventsItem::variant_index(self : InstallationUnsuspendInstallationEventsItem) -> Int {
+pub fn InstallationUnsuspendInstallationEventsItem::variant_index(self : InstallationUnsuspendInstallationEventsItem) -> Int32 {
   match self {
     CheckRun => 0
     CheckSuite => 1
@@ -51624,7 +51624,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsAction
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsActions::variant_index(self : InstallationUnsuspendInstallationPermissionsActions) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsActions::variant_index(self : InstallationUnsuspendInstallationPermissionsActions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -51690,7 +51690,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsAdmini
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsAdministration::variant_index(self : InstallationUnsuspendInstallationPermissionsAdministration) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsAdministration::variant_index(self : InstallationUnsuspendInstallationPermissionsAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -51756,7 +51756,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsChecks
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsChecks::variant_index(self : InstallationUnsuspendInstallationPermissionsChecks) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsChecks::variant_index(self : InstallationUnsuspendInstallationPermissionsChecks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -51822,7 +51822,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsConten
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsContentReferences::variant_index(self : InstallationUnsuspendInstallationPermissionsContentReferences) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsContentReferences::variant_index(self : InstallationUnsuspendInstallationPermissionsContentReferences) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -51888,7 +51888,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsConten
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsContents::variant_index(self : InstallationUnsuspendInstallationPermissionsContents) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsContents::variant_index(self : InstallationUnsuspendInstallationPermissionsContents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -51954,7 +51954,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsDeploy
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsDeployments::variant_index(self : InstallationUnsuspendInstallationPermissionsDeployments) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsDeployments::variant_index(self : InstallationUnsuspendInstallationPermissionsDeployments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52020,7 +52020,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsDiscus
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsDiscussions::variant_index(self : InstallationUnsuspendInstallationPermissionsDiscussions) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsDiscussions::variant_index(self : InstallationUnsuspendInstallationPermissionsDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52086,7 +52086,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsEmails
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsEmails::variant_index(self : InstallationUnsuspendInstallationPermissionsEmails) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsEmails::variant_index(self : InstallationUnsuspendInstallationPermissionsEmails) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52152,7 +52152,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsEnviro
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsEnvironments::variant_index(self : InstallationUnsuspendInstallationPermissionsEnvironments) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsEnvironments::variant_index(self : InstallationUnsuspendInstallationPermissionsEnvironments) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52218,7 +52218,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsIssues
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsIssues::variant_index(self : InstallationUnsuspendInstallationPermissionsIssues) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsIssues::variant_index(self : InstallationUnsuspendInstallationPermissionsIssues) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52284,7 +52284,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsMember
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsMembers::variant_index(self : InstallationUnsuspendInstallationPermissionsMembers) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsMembers::variant_index(self : InstallationUnsuspendInstallationPermissionsMembers) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52350,7 +52350,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsMetada
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsMetadata::variant_index(self : InstallationUnsuspendInstallationPermissionsMetadata) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsMetadata::variant_index(self : InstallationUnsuspendInstallationPermissionsMetadata) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52416,7 +52416,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationAdministration::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationAdministration) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationAdministration::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationAdministration) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52482,7 +52482,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationEvents::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationEvents) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationEvents::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationEvents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52548,7 +52548,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationHooks::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationHooks) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationHooks::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52614,7 +52614,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationPackages::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationPackages) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationPackages::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52680,7 +52680,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationPlan::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationPlan) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationPlan::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationPlan) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52746,7 +52746,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationProjects::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationProjects) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationProjects::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52812,7 +52812,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationSecrets::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationSecrets) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationSecrets::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52878,7 +52878,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationSelfHostedRunners::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationSelfHostedRunners) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationSelfHostedRunners::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationSelfHostedRunners) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -52944,7 +52944,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsOrgani
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsOrganizationUserBlocking::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationUserBlocking) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsOrganizationUserBlocking::variant_index(self : InstallationUnsuspendInstallationPermissionsOrganizationUserBlocking) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53010,7 +53010,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsPackag
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsPackages::variant_index(self : InstallationUnsuspendInstallationPermissionsPackages) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsPackages::variant_index(self : InstallationUnsuspendInstallationPermissionsPackages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53076,7 +53076,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsPages 
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsPages::variant_index(self : InstallationUnsuspendInstallationPermissionsPages) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsPages::variant_index(self : InstallationUnsuspendInstallationPermissionsPages) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53142,7 +53142,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsPullRe
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsPullRequests::variant_index(self : InstallationUnsuspendInstallationPermissionsPullRequests) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsPullRequests::variant_index(self : InstallationUnsuspendInstallationPermissionsPullRequests) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53208,7 +53208,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsReposi
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsRepositoryHooks::variant_index(self : InstallationUnsuspendInstallationPermissionsRepositoryHooks) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsRepositoryHooks::variant_index(self : InstallationUnsuspendInstallationPermissionsRepositoryHooks) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53274,7 +53274,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsReposi
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsRepositoryProjects::variant_index(self : InstallationUnsuspendInstallationPermissionsRepositoryProjects) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsRepositoryProjects::variant_index(self : InstallationUnsuspendInstallationPermissionsRepositoryProjects) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53340,7 +53340,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsSecret
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsSecretScanningAlerts::variant_index(self : InstallationUnsuspendInstallationPermissionsSecretScanningAlerts) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsSecretScanningAlerts::variant_index(self : InstallationUnsuspendInstallationPermissionsSecretScanningAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53406,7 +53406,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsSecret
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsSecrets::variant_index(self : InstallationUnsuspendInstallationPermissionsSecrets) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsSecrets::variant_index(self : InstallationUnsuspendInstallationPermissionsSecrets) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53472,7 +53472,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsSecuri
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsSecurityEvents::variant_index(self : InstallationUnsuspendInstallationPermissionsSecurityEvents) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsSecurityEvents::variant_index(self : InstallationUnsuspendInstallationPermissionsSecurityEvents) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53538,7 +53538,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsSecuri
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsSecurityScanningAlert::variant_index(self : InstallationUnsuspendInstallationPermissionsSecurityScanningAlert) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsSecurityScanningAlert::variant_index(self : InstallationUnsuspendInstallationPermissionsSecurityScanningAlert) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53604,7 +53604,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsSingle
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsSingleFile::variant_index(self : InstallationUnsuspendInstallationPermissionsSingleFile) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsSingleFile::variant_index(self : InstallationUnsuspendInstallationPermissionsSingleFile) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53670,7 +53670,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsStatus
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsStatuses::variant_index(self : InstallationUnsuspendInstallationPermissionsStatuses) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsStatuses::variant_index(self : InstallationUnsuspendInstallationPermissionsStatuses) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53736,7 +53736,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsTeamDi
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsTeamDiscussions::variant_index(self : InstallationUnsuspendInstallationPermissionsTeamDiscussions) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsTeamDiscussions::variant_index(self : InstallationUnsuspendInstallationPermissionsTeamDiscussions) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53802,7 +53802,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsVulner
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsVulnerabilityAlerts::variant_index(self : InstallationUnsuspendInstallationPermissionsVulnerabilityAlerts) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsVulnerabilityAlerts::variant_index(self : InstallationUnsuspendInstallationPermissionsVulnerabilityAlerts) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -53868,7 +53868,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationPermissionsWorkfl
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationPermissionsWorkflows::variant_index(self : InstallationUnsuspendInstallationPermissionsWorkflows) -> Int {
+pub fn InstallationUnsuspendInstallationPermissionsWorkflows::variant_index(self : InstallationUnsuspendInstallationPermissionsWorkflows) -> Int32 {
   match self {
     Read => 0
     Write => 1
@@ -54254,7 +54254,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationRepositorySelecti
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationRepositorySelection::variant_index(self : InstallationUnsuspendInstallationRepositorySelection) -> Int {
+pub fn InstallationUnsuspendInstallationRepositorySelection::variant_index(self : InstallationUnsuspendInstallationRepositorySelection) -> Int32 {
   match self {
     All => 0
     Selected => 1
@@ -54320,7 +54320,7 @@ pub impl @typify_rt.Serde for InstallationUnsuspendInstallationTargetType with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationUnsuspendInstallationTargetType::variant_index(self : InstallationUnsuspendInstallationTargetType) -> Int {
+pub fn InstallationUnsuspendInstallationTargetType::variant_index(self : InstallationUnsuspendInstallationTargetType) -> Int32 {
   match self {
     User => 0
     Organization => 1
@@ -54667,7 +54667,7 @@ pub impl @typify_rt.Serde for InstallationRepositoriesAddedAction with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationRepositoriesAddedAction::variant_index(self : InstallationRepositoriesAddedAction) -> Int {
+pub fn InstallationRepositoriesAddedAction::variant_index(self : InstallationRepositoriesAddedAction) -> Int32 {
   match self {
     Added => 0
   }
@@ -54886,7 +54886,7 @@ pub impl @typify_rt.Serde for InstallationRepositoriesAddedRepositorySelection w
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationRepositoriesAddedRepositorySelection::variant_index(self : InstallationRepositoriesAddedRepositorySelection) -> Int {
+pub fn InstallationRepositoriesAddedRepositorySelection::variant_index(self : InstallationRepositoriesAddedRepositorySelection) -> Int32 {
   match self {
     All => 0
     Selected => 1
@@ -54949,7 +54949,7 @@ pub impl @typify_rt.Serde for InstallationRepositoriesRemovedAction with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationRepositoriesRemovedAction::variant_index(self : InstallationRepositoriesRemovedAction) -> Int {
+pub fn InstallationRepositoriesRemovedAction::variant_index(self : InstallationRepositoriesRemovedAction) -> Int32 {
   match self {
     Removed => 0
   }
@@ -55158,7 +55158,7 @@ pub impl @typify_rt.Serde for InstallationRepositoriesRemovedRepositorySelection
 
 ///|
 /// The variant's position in declaration order.
-pub fn InstallationRepositoriesRemovedRepositorySelection::variant_index(self : InstallationRepositoriesRemovedRepositorySelection) -> Int {
+pub fn InstallationRepositoriesRemovedRepositorySelection::variant_index(self : InstallationRepositoriesRemovedRepositorySelection) -> Int32 {
   match self {
     All => 0
     Selected => 1
@@ -55230,7 +55230,7 @@ pub impl @typify_rt.Serde for IssueActiveLockReason with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueActiveLockReason::variant_index(self : IssueActiveLockReason) -> Int {
+pub fn IssueActiveLockReason::variant_index(self : IssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -55374,7 +55374,7 @@ pub impl @typify_rt.Serde for IssueState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueState::variant_index(self : IssueState) -> Int {
+pub fn IssueState::variant_index(self : IssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -55437,7 +55437,7 @@ pub impl @typify_rt.Serde for IssueCommentCreatedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentCreatedAction::variant_index(self : IssueCommentCreatedAction) -> Int {
+pub fn IssueCommentCreatedAction::variant_index(self : IssueCommentCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -55506,7 +55506,7 @@ pub impl @typify_rt.Serde for IssueCommentCreatedIssueActiveLockReason with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentCreatedIssueActiveLockReason::variant_index(self : IssueCommentCreatedIssueActiveLockReason) -> Int {
+pub fn IssueCommentCreatedIssueActiveLockReason::variant_index(self : IssueCommentCreatedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -55581,7 +55581,7 @@ pub impl @typify_rt.Serde for IssueCommentCreatedIssueAssigneeType with fn seria
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentCreatedIssueAssigneeType::variant_index(self : IssueCommentCreatedIssueAssigneeType) -> Int {
+pub fn IssueCommentCreatedIssueAssigneeType::variant_index(self : IssueCommentCreatedIssueAssigneeType) -> Int32 {
   match self {
     Bot => 0
     User => 1
@@ -55878,7 +55878,7 @@ pub impl @typify_rt.Serde for IssueCommentCreatedIssueState with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentCreatedIssueState::variant_index(self : IssueCommentCreatedIssueState) -> Int {
+pub fn IssueCommentCreatedIssueState::variant_index(self : IssueCommentCreatedIssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -56144,7 +56144,7 @@ pub impl @typify_rt.Serde for IssueCommentDeletedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentDeletedAction::variant_index(self : IssueCommentDeletedAction) -> Int {
+pub fn IssueCommentDeletedAction::variant_index(self : IssueCommentDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -56213,7 +56213,7 @@ pub impl @typify_rt.Serde for IssueCommentDeletedIssueActiveLockReason with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentDeletedIssueActiveLockReason::variant_index(self : IssueCommentDeletedIssueActiveLockReason) -> Int {
+pub fn IssueCommentDeletedIssueActiveLockReason::variant_index(self : IssueCommentDeletedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -56288,7 +56288,7 @@ pub impl @typify_rt.Serde for IssueCommentDeletedIssueAssigneeType with fn seria
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentDeletedIssueAssigneeType::variant_index(self : IssueCommentDeletedIssueAssigneeType) -> Int {
+pub fn IssueCommentDeletedIssueAssigneeType::variant_index(self : IssueCommentDeletedIssueAssigneeType) -> Int32 {
   match self {
     Bot => 0
     User => 1
@@ -56585,7 +56585,7 @@ pub impl @typify_rt.Serde for IssueCommentDeletedIssueState with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentDeletedIssueState::variant_index(self : IssueCommentDeletedIssueState) -> Int {
+pub fn IssueCommentDeletedIssueState::variant_index(self : IssueCommentDeletedIssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -56851,7 +56851,7 @@ pub impl @typify_rt.Serde for IssueCommentEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentEditedAction::variant_index(self : IssueCommentEditedAction) -> Int {
+pub fn IssueCommentEditedAction::variant_index(self : IssueCommentEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -57015,7 +57015,7 @@ pub impl @typify_rt.Serde for IssueCommentEditedIssueActiveLockReason with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentEditedIssueActiveLockReason::variant_index(self : IssueCommentEditedIssueActiveLockReason) -> Int {
+pub fn IssueCommentEditedIssueActiveLockReason::variant_index(self : IssueCommentEditedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -57090,7 +57090,7 @@ pub impl @typify_rt.Serde for IssueCommentEditedIssueAssigneeType with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentEditedIssueAssigneeType::variant_index(self : IssueCommentEditedIssueAssigneeType) -> Int {
+pub fn IssueCommentEditedIssueAssigneeType::variant_index(self : IssueCommentEditedIssueAssigneeType) -> Int32 {
   match self {
     Bot => 0
     User => 1
@@ -57387,7 +57387,7 @@ pub impl @typify_rt.Serde for IssueCommentEditedIssueState with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssueCommentEditedIssueState::variant_index(self : IssueCommentEditedIssueState) -> Int {
+pub fn IssueCommentEditedIssueState::variant_index(self : IssueCommentEditedIssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -57653,7 +57653,7 @@ pub impl @typify_rt.Serde for IssuesAssignedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesAssignedAction::variant_index(self : IssuesAssignedAction) -> Int {
+pub fn IssuesAssignedAction::variant_index(self : IssuesAssignedAction) -> Int32 {
   match self {
     Assigned => 0
   }
@@ -57713,7 +57713,7 @@ pub impl @typify_rt.Serde for IssuesClosedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesClosedAction::variant_index(self : IssuesClosedAction) -> Int {
+pub fn IssuesClosedAction::variant_index(self : IssuesClosedAction) -> Int32 {
   match self {
     Closed => 0
   }
@@ -57782,7 +57782,7 @@ pub impl @typify_rt.Serde for IssuesClosedIssueActiveLockReason with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesClosedIssueActiveLockReason::variant_index(self : IssuesClosedIssueActiveLockReason) -> Int {
+pub fn IssuesClosedIssueActiveLockReason::variant_index(self : IssuesClosedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -57923,7 +57923,7 @@ pub impl @typify_rt.Serde for IssuesClosedIssueState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesClosedIssueState::variant_index(self : IssuesClosedIssueState) -> Int {
+pub fn IssuesClosedIssueState::variant_index(self : IssuesClosedIssueState) -> Int32 {
   match self {
     Closed => 0
   }
@@ -58192,7 +58192,7 @@ pub impl @typify_rt.Serde for IssuesDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesDeletedAction::variant_index(self : IssuesDeletedAction) -> Int {
+pub fn IssuesDeletedAction::variant_index(self : IssuesDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -58252,7 +58252,7 @@ pub impl @typify_rt.Serde for IssuesDemilestonedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesDemilestonedAction::variant_index(self : IssuesDemilestonedAction) -> Int {
+pub fn IssuesDemilestonedAction::variant_index(self : IssuesDemilestonedAction) -> Int32 {
   match self {
     Demilestoned => 0
   }
@@ -58321,7 +58321,7 @@ pub impl @typify_rt.Serde for IssuesDemilestonedIssueActiveLockReason with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesDemilestonedIssueActiveLockReason::variant_index(self : IssuesDemilestonedIssueActiveLockReason) -> Int {
+pub fn IssuesDemilestonedIssueActiveLockReason::variant_index(self : IssuesDemilestonedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -58465,7 +58465,7 @@ pub impl @typify_rt.Serde for IssuesDemilestonedIssueState with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesDemilestonedIssueState::variant_index(self : IssuesDemilestonedIssueState) -> Int {
+pub fn IssuesDemilestonedIssueState::variant_index(self : IssuesDemilestonedIssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -58740,7 +58740,7 @@ pub impl @typify_rt.Serde for IssuesEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesEditedAction::variant_index(self : IssuesEditedAction) -> Int {
+pub fn IssuesEditedAction::variant_index(self : IssuesEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -58950,7 +58950,7 @@ pub impl @typify_rt.Serde for IssuesLabeledAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesLabeledAction::variant_index(self : IssuesLabeledAction) -> Int {
+pub fn IssuesLabeledAction::variant_index(self : IssuesLabeledAction) -> Int32 {
   match self {
     Labeled => 0
   }
@@ -59010,7 +59010,7 @@ pub impl @typify_rt.Serde for IssuesLockedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesLockedAction::variant_index(self : IssuesLockedAction) -> Int {
+pub fn IssuesLockedAction::variant_index(self : IssuesLockedAction) -> Int32 {
   match self {
     Locked => 0
   }
@@ -59079,7 +59079,7 @@ pub impl @typify_rt.Serde for IssuesLockedIssueActiveLockReason with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesLockedIssueActiveLockReason::variant_index(self : IssuesLockedIssueActiveLockReason) -> Int {
+pub fn IssuesLockedIssueActiveLockReason::variant_index(self : IssuesLockedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -59223,7 +59223,7 @@ pub impl @typify_rt.Serde for IssuesLockedIssueState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesLockedIssueState::variant_index(self : IssuesLockedIssueState) -> Int {
+pub fn IssuesLockedIssueState::variant_index(self : IssuesLockedIssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -59496,7 +59496,7 @@ pub impl @typify_rt.Serde for IssuesMilestonedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesMilestonedAction::variant_index(self : IssuesMilestonedAction) -> Int {
+pub fn IssuesMilestonedAction::variant_index(self : IssuesMilestonedAction) -> Int32 {
   match self {
     Milestoned => 0
   }
@@ -59565,7 +59565,7 @@ pub impl @typify_rt.Serde for IssuesMilestonedIssueActiveLockReason with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesMilestonedIssueActiveLockReason::variant_index(self : IssuesMilestonedIssueActiveLockReason) -> Int {
+pub fn IssuesMilestonedIssueActiveLockReason::variant_index(self : IssuesMilestonedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -59637,7 +59637,7 @@ pub impl @typify_rt.Serde for IssuesMilestonedIssueMilestoneState with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesMilestonedIssueMilestoneState::variant_index(self : IssuesMilestonedIssueMilestoneState) -> Int {
+pub fn IssuesMilestonedIssueMilestoneState::variant_index(self : IssuesMilestonedIssueMilestoneState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -59911,7 +59911,7 @@ pub impl @typify_rt.Serde for IssuesMilestonedIssueState with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesMilestonedIssueState::variant_index(self : IssuesMilestonedIssueState) -> Int {
+pub fn IssuesMilestonedIssueState::variant_index(self : IssuesMilestonedIssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -60186,7 +60186,7 @@ pub impl @typify_rt.Serde for IssuesOpenedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesOpenedAction::variant_index(self : IssuesOpenedAction) -> Int {
+pub fn IssuesOpenedAction::variant_index(self : IssuesOpenedAction) -> Int32 {
   match self {
     Opened => 0
   }
@@ -60307,7 +60307,7 @@ pub impl @typify_rt.Serde for IssuesOpenedIssueActiveLockReason with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesOpenedIssueActiveLockReason::variant_index(self : IssuesOpenedIssueActiveLockReason) -> Int {
+pub fn IssuesOpenedIssueActiveLockReason::variant_index(self : IssuesOpenedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -60448,7 +60448,7 @@ pub impl @typify_rt.Serde for IssuesOpenedIssueState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesOpenedIssueState::variant_index(self : IssuesOpenedIssueState) -> Int {
+pub fn IssuesOpenedIssueState::variant_index(self : IssuesOpenedIssueState) -> Int32 {
   match self {
     Open => 0
   }
@@ -60717,7 +60717,7 @@ pub impl @typify_rt.Serde for IssuesPinnedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesPinnedAction::variant_index(self : IssuesPinnedAction) -> Int {
+pub fn IssuesPinnedAction::variant_index(self : IssuesPinnedAction) -> Int32 {
   match self {
     Pinned => 0
   }
@@ -60777,7 +60777,7 @@ pub impl @typify_rt.Serde for IssuesReopenedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesReopenedAction::variant_index(self : IssuesReopenedAction) -> Int {
+pub fn IssuesReopenedAction::variant_index(self : IssuesReopenedAction) -> Int32 {
   match self {
     Reopened => 0
   }
@@ -60846,7 +60846,7 @@ pub impl @typify_rt.Serde for IssuesReopenedIssueActiveLockReason with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesReopenedIssueActiveLockReason::variant_index(self : IssuesReopenedIssueActiveLockReason) -> Int {
+pub fn IssuesReopenedIssueActiveLockReason::variant_index(self : IssuesReopenedIssueActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -60987,7 +60987,7 @@ pub impl @typify_rt.Serde for IssuesReopenedIssueState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesReopenedIssueState::variant_index(self : IssuesReopenedIssueState) -> Int {
+pub fn IssuesReopenedIssueState::variant_index(self : IssuesReopenedIssueState) -> Int32 {
   match self {
     Open => 0
   }
@@ -61256,7 +61256,7 @@ pub impl @typify_rt.Serde for IssuesTransferredAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesTransferredAction::variant_index(self : IssuesTransferredAction) -> Int {
+pub fn IssuesTransferredAction::variant_index(self : IssuesTransferredAction) -> Int32 {
   match self {
     Transferred => 0
   }
@@ -61368,7 +61368,7 @@ pub impl @typify_rt.Serde for IssuesUnassignedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesUnassignedAction::variant_index(self : IssuesUnassignedAction) -> Int {
+pub fn IssuesUnassignedAction::variant_index(self : IssuesUnassignedAction) -> Int32 {
   match self {
     Unassigned => 0
   }
@@ -61428,7 +61428,7 @@ pub impl @typify_rt.Serde for IssuesUnlabeledAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesUnlabeledAction::variant_index(self : IssuesUnlabeledAction) -> Int {
+pub fn IssuesUnlabeledAction::variant_index(self : IssuesUnlabeledAction) -> Int32 {
   match self {
     Unlabeled => 0
   }
@@ -61488,7 +61488,7 @@ pub impl @typify_rt.Serde for IssuesUnlockedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesUnlockedAction::variant_index(self : IssuesUnlockedAction) -> Int {
+pub fn IssuesUnlockedAction::variant_index(self : IssuesUnlockedAction) -> Int32 {
   match self {
     Unlocked => 0
   }
@@ -61669,7 +61669,7 @@ pub impl @typify_rt.Serde for IssuesUnlockedIssueState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesUnlockedIssueState::variant_index(self : IssuesUnlockedIssueState) -> Int {
+pub fn IssuesUnlockedIssueState::variant_index(self : IssuesUnlockedIssueState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -61942,7 +61942,7 @@ pub impl @typify_rt.Serde for IssuesUnpinnedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IssuesUnpinnedAction::variant_index(self : IssuesUnpinnedAction) -> Int {
+pub fn IssuesUnpinnedAction::variant_index(self : IssuesUnpinnedAction) -> Int32 {
   match self {
     Unpinned => 0
   }
@@ -62002,7 +62002,7 @@ pub impl @typify_rt.Serde for LabelCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LabelCreatedAction::variant_index(self : LabelCreatedAction) -> Int {
+pub fn LabelCreatedAction::variant_index(self : LabelCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -62062,7 +62062,7 @@ pub impl @typify_rt.Serde for LabelDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LabelDeletedAction::variant_index(self : LabelDeletedAction) -> Int {
+pub fn LabelDeletedAction::variant_index(self : LabelDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -62122,7 +62122,7 @@ pub impl @typify_rt.Serde for LabelEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LabelEditedAction::variant_index(self : LabelEditedAction) -> Int {
+pub fn LabelEditedAction::variant_index(self : LabelEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -62551,7 +62551,7 @@ pub impl @typify_rt.Serde for MarketplacePurchaseCancelledAction with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn MarketplacePurchaseCancelledAction::variant_index(self : MarketplacePurchaseCancelledAction) -> Int {
+pub fn MarketplacePurchaseCancelledAction::variant_index(self : MarketplacePurchaseCancelledAction) -> Int32 {
   match self {
     Cancelled => 0
   }
@@ -63005,7 +63005,7 @@ pub impl @typify_rt.Serde for MarketplacePurchaseChangedAction with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn MarketplacePurchaseChangedAction::variant_index(self : MarketplacePurchaseChangedAction) -> Int {
+pub fn MarketplacePurchaseChangedAction::variant_index(self : MarketplacePurchaseChangedAction) -> Int32 {
   match self {
     Changed => 0
   }
@@ -63459,7 +63459,7 @@ pub impl @typify_rt.Serde for MarketplacePurchasePendingChangeAction with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn MarketplacePurchasePendingChangeAction::variant_index(self : MarketplacePurchasePendingChangeAction) -> Int {
+pub fn MarketplacePurchasePendingChangeAction::variant_index(self : MarketplacePurchasePendingChangeAction) -> Int32 {
   match self {
     PendingChange => 0
   }
@@ -63913,7 +63913,7 @@ pub impl @typify_rt.Serde for MarketplacePurchasePendingChangeCancelledAction wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn MarketplacePurchasePendingChangeCancelledAction::variant_index(self : MarketplacePurchasePendingChangeCancelledAction) -> Int {
+pub fn MarketplacePurchasePendingChangeCancelledAction::variant_index(self : MarketplacePurchasePendingChangeCancelledAction) -> Int32 {
   match self {
     PendingChangeCancelled => 0
   }
@@ -64367,7 +64367,7 @@ pub impl @typify_rt.Serde for MarketplacePurchasePurchasedAction with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn MarketplacePurchasePurchasedAction::variant_index(self : MarketplacePurchasePurchasedAction) -> Int {
+pub fn MarketplacePurchasePurchasedAction::variant_index(self : MarketplacePurchasePurchasedAction) -> Int32 {
   match self {
     Purchased => 0
   }
@@ -64821,7 +64821,7 @@ pub impl @typify_rt.Serde for MemberAddedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MemberAddedAction::variant_index(self : MemberAddedAction) -> Int {
+pub fn MemberAddedAction::variant_index(self : MemberAddedAction) -> Int32 {
   match self {
     Added => 0
   }
@@ -64884,7 +64884,7 @@ pub impl @typify_rt.Serde for MemberAddedChangesPermissionTo with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn MemberAddedChangesPermissionTo::variant_index(self : MemberAddedChangesPermissionTo) -> Int {
+pub fn MemberAddedChangesPermissionTo::variant_index(self : MemberAddedChangesPermissionTo) -> Int32 {
   match self {
     Write => 0
     Admin => 1
@@ -65041,7 +65041,7 @@ pub impl @typify_rt.Serde for MemberEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MemberEditedAction::variant_index(self : MemberEditedAction) -> Int {
+pub fn MemberEditedAction::variant_index(self : MemberEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -65194,7 +65194,7 @@ pub impl @typify_rt.Serde for MemberRemovedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MemberRemovedAction::variant_index(self : MemberRemovedAction) -> Int {
+pub fn MemberRemovedAction::variant_index(self : MemberRemovedAction) -> Int32 {
   match self {
     Removed => 0
   }
@@ -65254,7 +65254,7 @@ pub impl @typify_rt.Serde for MembershipAddedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MembershipAddedAction::variant_index(self : MembershipAddedAction) -> Int {
+pub fn MembershipAddedAction::variant_index(self : MembershipAddedAction) -> Int32 {
   match self {
     Added => 0
   }
@@ -65314,7 +65314,7 @@ pub impl @typify_rt.Serde for MembershipAddedScope with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MembershipAddedScope::variant_index(self : MembershipAddedScope) -> Int {
+pub fn MembershipAddedScope::variant_index(self : MembershipAddedScope) -> Int32 {
   match self {
     Team => 0
   }
@@ -65374,7 +65374,7 @@ pub impl @typify_rt.Serde for MembershipRemovedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MembershipRemovedAction::variant_index(self : MembershipRemovedAction) -> Int {
+pub fn MembershipRemovedAction::variant_index(self : MembershipRemovedAction) -> Int32 {
   match self {
     Removed => 0
   }
@@ -65437,7 +65437,7 @@ pub impl @typify_rt.Serde for MembershipRemovedScope with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MembershipRemovedScope::variant_index(self : MembershipRemovedScope) -> Int {
+pub fn MembershipRemovedScope::variant_index(self : MembershipRemovedScope) -> Int32 {
   match self {
     Team => 0
     Organization => 1
@@ -65573,7 +65573,7 @@ pub impl @typify_rt.Serde for MetaDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MetaDeletedAction::variant_index(self : MetaDeletedAction) -> Int {
+pub fn MetaDeletedAction::variant_index(self : MetaDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -65636,7 +65636,7 @@ pub impl @typify_rt.Serde for MetaDeletedHookConfigContentType with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn MetaDeletedHookConfigContentType::variant_index(self : MetaDeletedHookConfigContentType) -> Int {
+pub fn MetaDeletedHookConfigContentType::variant_index(self : MetaDeletedHookConfigContentType) -> Int32 {
   match self {
     Json => 0
     Form => 1
@@ -65848,7 +65848,7 @@ pub impl @typify_rt.Serde for MilestoneState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneState::variant_index(self : MilestoneState) -> Int {
+pub fn MilestoneState::variant_index(self : MilestoneState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -65911,7 +65911,7 @@ pub impl @typify_rt.Serde for MilestoneClosedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneClosedAction::variant_index(self : MilestoneClosedAction) -> Int {
+pub fn MilestoneClosedAction::variant_index(self : MilestoneClosedAction) -> Int32 {
   match self {
     Closed => 0
   }
@@ -65971,7 +65971,7 @@ pub impl @typify_rt.Serde for MilestoneClosedMilestoneState with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneClosedMilestoneState::variant_index(self : MilestoneClosedMilestoneState) -> Int {
+pub fn MilestoneClosedMilestoneState::variant_index(self : MilestoneClosedMilestoneState) -> Int32 {
   match self {
     Closed => 0
   }
@@ -66169,7 +66169,7 @@ pub impl @typify_rt.Serde for MilestoneCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneCreatedAction::variant_index(self : MilestoneCreatedAction) -> Int {
+pub fn MilestoneCreatedAction::variant_index(self : MilestoneCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -66229,7 +66229,7 @@ pub impl @typify_rt.Serde for MilestoneCreatedMilestoneState with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneCreatedMilestoneState::variant_index(self : MilestoneCreatedMilestoneState) -> Int {
+pub fn MilestoneCreatedMilestoneState::variant_index(self : MilestoneCreatedMilestoneState) -> Int32 {
   match self {
     Open => 0
   }
@@ -66427,7 +66427,7 @@ pub impl @typify_rt.Serde for MilestoneDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneDeletedAction::variant_index(self : MilestoneDeletedAction) -> Int {
+pub fn MilestoneDeletedAction::variant_index(self : MilestoneDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -66487,7 +66487,7 @@ pub impl @typify_rt.Serde for MilestoneEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneEditedAction::variant_index(self : MilestoneEditedAction) -> Int {
+pub fn MilestoneEditedAction::variant_index(self : MilestoneEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -66752,7 +66752,7 @@ pub impl @typify_rt.Serde for MilestoneOpenedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneOpenedAction::variant_index(self : MilestoneOpenedAction) -> Int {
+pub fn MilestoneOpenedAction::variant_index(self : MilestoneOpenedAction) -> Int32 {
   match self {
     Opened => 0
   }
@@ -66812,7 +66812,7 @@ pub impl @typify_rt.Serde for MilestoneOpenedMilestoneState with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn MilestoneOpenedMilestoneState::variant_index(self : MilestoneOpenedMilestoneState) -> Int {
+pub fn MilestoneOpenedMilestoneState::variant_index(self : MilestoneOpenedMilestoneState) -> Int32 {
   match self {
     Open => 0
   }
@@ -67010,7 +67010,7 @@ pub impl @typify_rt.Serde for OrgBlockBlockedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrgBlockBlockedAction::variant_index(self : OrgBlockBlockedAction) -> Int {
+pub fn OrgBlockBlockedAction::variant_index(self : OrgBlockBlockedAction) -> Int32 {
   match self {
     Blocked => 0
   }
@@ -67070,7 +67070,7 @@ pub impl @typify_rt.Serde for OrgBlockUnblockedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrgBlockUnblockedAction::variant_index(self : OrgBlockUnblockedAction) -> Int {
+pub fn OrgBlockUnblockedAction::variant_index(self : OrgBlockUnblockedAction) -> Int32 {
   match self {
     Unblocked => 0
   }
@@ -67130,7 +67130,7 @@ pub impl @typify_rt.Serde for OrganizationDeletedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrganizationDeletedAction::variant_index(self : OrganizationDeletedAction) -> Int {
+pub fn OrganizationDeletedAction::variant_index(self : OrganizationDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -67190,7 +67190,7 @@ pub impl @typify_rt.Serde for OrganizationMemberAddedAction with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrganizationMemberAddedAction::variant_index(self : OrganizationMemberAddedAction) -> Int {
+pub fn OrganizationMemberAddedAction::variant_index(self : OrganizationMemberAddedAction) -> Int32 {
   match self {
     MemberAdded => 0
   }
@@ -67250,7 +67250,7 @@ pub impl @typify_rt.Serde for OrganizationMemberInvitedAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrganizationMemberInvitedAction::variant_index(self : OrganizationMemberInvitedAction) -> Int {
+pub fn OrganizationMemberInvitedAction::variant_index(self : OrganizationMemberInvitedAction) -> Int32 {
   match self {
     MemberInvited => 0
   }
@@ -67416,7 +67416,7 @@ pub impl @typify_rt.Serde for OrganizationMemberRemovedAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrganizationMemberRemovedAction::variant_index(self : OrganizationMemberRemovedAction) -> Int {
+pub fn OrganizationMemberRemovedAction::variant_index(self : OrganizationMemberRemovedAction) -> Int32 {
   match self {
     MemberRemoved => 0
   }
@@ -67476,7 +67476,7 @@ pub impl @typify_rt.Serde for OrganizationRenamedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrganizationRenamedAction::variant_index(self : OrganizationRenamedAction) -> Int {
+pub fn OrganizationRenamedAction::variant_index(self : OrganizationRenamedAction) -> Int32 {
   match self {
     Renamed => 0
   }
@@ -67536,7 +67536,7 @@ pub impl @typify_rt.Serde for PackagePublishedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PackagePublishedAction::variant_index(self : PackagePublishedAction) -> Int {
+pub fn PackagePublishedAction::variant_index(self : PackagePublishedAction) -> Int32 {
   match self {
     Published => 0
   }
@@ -68168,7 +68168,7 @@ pub impl @typify_rt.Serde for PackageUpdatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PackageUpdatedAction::variant_index(self : PackageUpdatedAction) -> Int {
+pub fn PackageUpdatedAction::variant_index(self : PackageUpdatedAction) -> Int32 {
   match self {
     Updated => 0
   }
@@ -68937,7 +68937,7 @@ pub impl @typify_rt.Serde for PingEventHookConfigContentType with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn PingEventHookConfigContentType::variant_index(self : PingEventHookConfigContentType) -> Int {
+pub fn PingEventHookConfigContentType::variant_index(self : PingEventHookConfigContentType) -> Int32 {
   match self {
     Json => 0
     Form => 1
@@ -69252,7 +69252,7 @@ pub impl @typify_rt.Serde for ProjectState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectState::variant_index(self : ProjectState) -> Int {
+pub fn ProjectState::variant_index(self : ProjectState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -69315,7 +69315,7 @@ pub impl @typify_rt.Serde for ProjectClosedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectClosedAction::variant_index(self : ProjectClosedAction) -> Int {
+pub fn ProjectClosedAction::variant_index(self : ProjectClosedAction) -> Int32 {
   match self {
     Closed => 0
   }
@@ -69375,7 +69375,7 @@ pub impl @typify_rt.Serde for ProjectCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectCreatedAction::variant_index(self : ProjectCreatedAction) -> Int {
+pub fn ProjectCreatedAction::variant_index(self : ProjectCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -69435,7 +69435,7 @@ pub impl @typify_rt.Serde for ProjectDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectDeletedAction::variant_index(self : ProjectDeletedAction) -> Int {
+pub fn ProjectDeletedAction::variant_index(self : ProjectDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -69495,7 +69495,7 @@ pub impl @typify_rt.Serde for ProjectEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectEditedAction::variant_index(self : ProjectEditedAction) -> Int {
+pub fn ProjectEditedAction::variant_index(self : ProjectEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -69705,7 +69705,7 @@ pub impl @typify_rt.Serde for ProjectReopenedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectReopenedAction::variant_index(self : ProjectReopenedAction) -> Int {
+pub fn ProjectReopenedAction::variant_index(self : ProjectReopenedAction) -> Int32 {
   match self {
     Reopened => 0
   }
@@ -69765,7 +69765,7 @@ pub impl @typify_rt.Serde for ProjectCardConvertedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectCardConvertedAction::variant_index(self : ProjectCardConvertedAction) -> Int {
+pub fn ProjectCardConvertedAction::variant_index(self : ProjectCardConvertedAction) -> Int32 {
   match self {
     Converted => 0
   }
@@ -69917,7 +69917,7 @@ pub impl @typify_rt.Serde for ProjectCardCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectCardCreatedAction::variant_index(self : ProjectCardCreatedAction) -> Int {
+pub fn ProjectCardCreatedAction::variant_index(self : ProjectCardCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -69977,7 +69977,7 @@ pub impl @typify_rt.Serde for ProjectCardDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectCardDeletedAction::variant_index(self : ProjectCardDeletedAction) -> Int {
+pub fn ProjectCardDeletedAction::variant_index(self : ProjectCardDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -70037,7 +70037,7 @@ pub impl @typify_rt.Serde for ProjectCardEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectCardEditedAction::variant_index(self : ProjectCardEditedAction) -> Int {
+pub fn ProjectCardEditedAction::variant_index(self : ProjectCardEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -70189,7 +70189,7 @@ pub impl @typify_rt.Serde for ProjectCardMovedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectCardMovedAction::variant_index(self : ProjectCardMovedAction) -> Int {
+pub fn ProjectCardMovedAction::variant_index(self : ProjectCardMovedAction) -> Int32 {
   match self {
     Moved => 0
   }
@@ -70463,7 +70463,7 @@ pub impl @typify_rt.Serde for ProjectColumnCreatedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectColumnCreatedAction::variant_index(self : ProjectColumnCreatedAction) -> Int {
+pub fn ProjectColumnCreatedAction::variant_index(self : ProjectColumnCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -70523,7 +70523,7 @@ pub impl @typify_rt.Serde for ProjectColumnDeletedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectColumnDeletedAction::variant_index(self : ProjectColumnDeletedAction) -> Int {
+pub fn ProjectColumnDeletedAction::variant_index(self : ProjectColumnDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -70583,7 +70583,7 @@ pub impl @typify_rt.Serde for ProjectColumnEditedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectColumnEditedAction::variant_index(self : ProjectColumnEditedAction) -> Int {
+pub fn ProjectColumnEditedAction::variant_index(self : ProjectColumnEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -70737,7 +70737,7 @@ pub impl @typify_rt.Serde for ProjectColumnMovedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectColumnMovedAction::variant_index(self : ProjectColumnMovedAction) -> Int {
+pub fn ProjectColumnMovedAction::variant_index(self : ProjectColumnMovedAction) -> Int32 {
   match self {
     Moved => 0
   }
@@ -71662,7 +71662,7 @@ pub impl @typify_rt.Serde for PullRequestActiveLockReason with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestActiveLockReason::variant_index(self : PullRequestActiveLockReason) -> Int {
+pub fn PullRequestActiveLockReason::variant_index(self : PullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -71922,7 +71922,7 @@ pub impl @typify_rt.Serde for PullRequestState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestState::variant_index(self : PullRequestState) -> Int {
+pub fn PullRequestState::variant_index(self : PullRequestState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -72046,7 +72046,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentSide with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentSide::variant_index(self : PullRequestReviewCommentSide) -> Int {
+pub fn PullRequestReviewCommentSide::variant_index(self : PullRequestReviewCommentSide) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -72112,7 +72112,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentStartSide with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentStartSide::variant_index(self : PullRequestReviewCommentStartSide) -> Int {
+pub fn PullRequestReviewCommentStartSide::variant_index(self : PullRequestReviewCommentStartSide) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -72175,7 +72175,7 @@ pub impl @typify_rt.Serde for PullRequestAssignedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestAssignedAction::variant_index(self : PullRequestAssignedAction) -> Int {
+pub fn PullRequestAssignedAction::variant_index(self : PullRequestAssignedAction) -> Int32 {
   match self {
     Assigned => 0
   }
@@ -72235,7 +72235,7 @@ pub impl @typify_rt.Serde for PullRequestAutoMergeDisabledAction with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestAutoMergeDisabledAction::variant_index(self : PullRequestAutoMergeDisabledAction) -> Int {
+pub fn PullRequestAutoMergeDisabledAction::variant_index(self : PullRequestAutoMergeDisabledAction) -> Int32 {
   match self {
     AutoMergeDisabled => 0
   }
@@ -72295,7 +72295,7 @@ pub impl @typify_rt.Serde for PullRequestAutoMergeEnabledAction with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestAutoMergeEnabledAction::variant_index(self : PullRequestAutoMergeEnabledAction) -> Int {
+pub fn PullRequestAutoMergeEnabledAction::variant_index(self : PullRequestAutoMergeEnabledAction) -> Int32 {
   match self {
     AutoMergeEnabled => 0
   }
@@ -72355,7 +72355,7 @@ pub impl @typify_rt.Serde for PullRequestClosedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestClosedAction::variant_index(self : PullRequestClosedAction) -> Int {
+pub fn PullRequestClosedAction::variant_index(self : PullRequestClosedAction) -> Int32 {
   match self {
     Closed => 0
   }
@@ -72512,7 +72512,7 @@ pub impl @typify_rt.Serde for PullRequestClosedPullRequestActiveLockReason with 
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestClosedPullRequestActiveLockReason::variant_index(self : PullRequestClosedPullRequestActiveLockReason) -> Int {
+pub fn PullRequestClosedPullRequestActiveLockReason::variant_index(self : PullRequestClosedPullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -72769,7 +72769,7 @@ pub impl @typify_rt.Serde for PullRequestClosedPullRequestState with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestClosedPullRequestState::variant_index(self : PullRequestClosedPullRequestState) -> Int {
+pub fn PullRequestClosedPullRequestState::variant_index(self : PullRequestClosedPullRequestState) -> Int32 {
   match self {
     Closed => 0
   }
@@ -73161,7 +73161,7 @@ pub impl @typify_rt.Serde for PullRequestConvertedToDraftAction with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestConvertedToDraftAction::variant_index(self : PullRequestConvertedToDraftAction) -> Int {
+pub fn PullRequestConvertedToDraftAction::variant_index(self : PullRequestConvertedToDraftAction) -> Int32 {
   match self {
     ConvertedToDraft => 0
   }
@@ -73318,7 +73318,7 @@ pub impl @typify_rt.Serde for PullRequestConvertedToDraftPullRequestActiveLockRe
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestConvertedToDraftPullRequestActiveLockReason::variant_index(self : PullRequestConvertedToDraftPullRequestActiveLockReason) -> Int {
+pub fn PullRequestConvertedToDraftPullRequestActiveLockReason::variant_index(self : PullRequestConvertedToDraftPullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -73578,7 +73578,7 @@ pub impl @typify_rt.Serde for PullRequestConvertedToDraftPullRequestState with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestConvertedToDraftPullRequestState::variant_index(self : PullRequestConvertedToDraftPullRequestState) -> Int {
+pub fn PullRequestConvertedToDraftPullRequestState::variant_index(self : PullRequestConvertedToDraftPullRequestState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -73973,7 +73973,7 @@ pub impl @typify_rt.Serde for PullRequestEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestEditedAction::variant_index(self : PullRequestEditedAction) -> Int {
+pub fn PullRequestEditedAction::variant_index(self : PullRequestEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -74183,7 +74183,7 @@ pub impl @typify_rt.Serde for PullRequestLabeledAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestLabeledAction::variant_index(self : PullRequestLabeledAction) -> Int {
+pub fn PullRequestLabeledAction::variant_index(self : PullRequestLabeledAction) -> Int32 {
   match self {
     Labeled => 0
   }
@@ -74243,7 +74243,7 @@ pub impl @typify_rt.Serde for PullRequestLockedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestLockedAction::variant_index(self : PullRequestLockedAction) -> Int {
+pub fn PullRequestLockedAction::variant_index(self : PullRequestLockedAction) -> Int32 {
   match self {
     Locked => 0
   }
@@ -74303,7 +74303,7 @@ pub impl @typify_rt.Serde for PullRequestOpenedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestOpenedAction::variant_index(self : PullRequestOpenedAction) -> Int {
+pub fn PullRequestOpenedAction::variant_index(self : PullRequestOpenedAction) -> Int32 {
   match self {
     Opened => 0
   }
@@ -74685,7 +74685,7 @@ pub impl @typify_rt.Serde for PullRequestOpenedPullRequestState with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestOpenedPullRequestState::variant_index(self : PullRequestOpenedPullRequestState) -> Int {
+pub fn PullRequestOpenedPullRequestState::variant_index(self : PullRequestOpenedPullRequestState) -> Int32 {
   match self {
     Open => 0
   }
@@ -75077,7 +75077,7 @@ pub impl @typify_rt.Serde for PullRequestReadyForReviewAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReadyForReviewAction::variant_index(self : PullRequestReadyForReviewAction) -> Int {
+pub fn PullRequestReadyForReviewAction::variant_index(self : PullRequestReadyForReviewAction) -> Int32 {
   match self {
     ReadyForReview => 0
   }
@@ -75234,7 +75234,7 @@ pub impl @typify_rt.Serde for PullRequestReadyForReviewPullRequestActiveLockReas
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReadyForReviewPullRequestActiveLockReason::variant_index(self : PullRequestReadyForReviewPullRequestActiveLockReason) -> Int {
+pub fn PullRequestReadyForReviewPullRequestActiveLockReason::variant_index(self : PullRequestReadyForReviewPullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -75491,7 +75491,7 @@ pub impl @typify_rt.Serde for PullRequestReadyForReviewPullRequestState with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReadyForReviewPullRequestState::variant_index(self : PullRequestReadyForReviewPullRequestState) -> Int {
+pub fn PullRequestReadyForReviewPullRequestState::variant_index(self : PullRequestReadyForReviewPullRequestState) -> Int32 {
   match self {
     Open => 0
   }
@@ -75882,7 +75882,7 @@ pub impl @typify_rt.Serde for PullRequestReopenedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReopenedAction::variant_index(self : PullRequestReopenedAction) -> Int {
+pub fn PullRequestReopenedAction::variant_index(self : PullRequestReopenedAction) -> Int32 {
   match self {
     Reopened => 0
   }
@@ -76039,7 +76039,7 @@ pub impl @typify_rt.Serde for PullRequestReopenedPullRequestActiveLockReason wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReopenedPullRequestActiveLockReason::variant_index(self : PullRequestReopenedPullRequestActiveLockReason) -> Int {
+pub fn PullRequestReopenedPullRequestActiveLockReason::variant_index(self : PullRequestReopenedPullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -76296,7 +76296,7 @@ pub impl @typify_rt.Serde for PullRequestReopenedPullRequestState with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReopenedPullRequestState::variant_index(self : PullRequestReopenedPullRequestState) -> Int {
+pub fn PullRequestReopenedPullRequestState::variant_index(self : PullRequestReopenedPullRequestState) -> Int32 {
   match self {
     Open => 0
   }
@@ -76688,7 +76688,7 @@ pub impl @typify_rt.Serde for PullRequestReviewRequestRemovedVariant0Action with
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewRequestRemovedVariant0Action::variant_index(self : PullRequestReviewRequestRemovedVariant0Action) -> Int {
+pub fn PullRequestReviewRequestRemovedVariant0Action::variant_index(self : PullRequestReviewRequestRemovedVariant0Action) -> Int32 {
   match self {
     ReviewRequestRemoved => 0
   }
@@ -76748,7 +76748,7 @@ pub impl @typify_rt.Serde for PullRequestReviewRequestRemovedVariant1Action with
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewRequestRemovedVariant1Action::variant_index(self : PullRequestReviewRequestRemovedVariant1Action) -> Int {
+pub fn PullRequestReviewRequestRemovedVariant1Action::variant_index(self : PullRequestReviewRequestRemovedVariant1Action) -> Int32 {
   match self {
     ReviewRequestRemoved => 0
   }
@@ -76808,7 +76808,7 @@ pub impl @typify_rt.Serde for PullRequestReviewRequestedVariant0Action with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewRequestedVariant0Action::variant_index(self : PullRequestReviewRequestedVariant0Action) -> Int {
+pub fn PullRequestReviewRequestedVariant0Action::variant_index(self : PullRequestReviewRequestedVariant0Action) -> Int32 {
   match self {
     ReviewRequested => 0
   }
@@ -76868,7 +76868,7 @@ pub impl @typify_rt.Serde for PullRequestReviewRequestedVariant1Action with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewRequestedVariant1Action::variant_index(self : PullRequestReviewRequestedVariant1Action) -> Int {
+pub fn PullRequestReviewRequestedVariant1Action::variant_index(self : PullRequestReviewRequestedVariant1Action) -> Int32 {
   match self {
     ReviewRequested => 0
   }
@@ -76928,7 +76928,7 @@ pub impl @typify_rt.Serde for PullRequestSynchronizeAction with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestSynchronizeAction::variant_index(self : PullRequestSynchronizeAction) -> Int {
+pub fn PullRequestSynchronizeAction::variant_index(self : PullRequestSynchronizeAction) -> Int32 {
   match self {
     Synchronize => 0
   }
@@ -76988,7 +76988,7 @@ pub impl @typify_rt.Serde for PullRequestUnassignedAction with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestUnassignedAction::variant_index(self : PullRequestUnassignedAction) -> Int {
+pub fn PullRequestUnassignedAction::variant_index(self : PullRequestUnassignedAction) -> Int32 {
   match self {
     Unassigned => 0
   }
@@ -77048,7 +77048,7 @@ pub impl @typify_rt.Serde for PullRequestUnlabeledAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestUnlabeledAction::variant_index(self : PullRequestUnlabeledAction) -> Int {
+pub fn PullRequestUnlabeledAction::variant_index(self : PullRequestUnlabeledAction) -> Int32 {
   match self {
     Unlabeled => 0
   }
@@ -77108,7 +77108,7 @@ pub impl @typify_rt.Serde for PullRequestUnlockedAction with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestUnlockedAction::variant_index(self : PullRequestUnlockedAction) -> Int {
+pub fn PullRequestUnlockedAction::variant_index(self : PullRequestUnlockedAction) -> Int32 {
   match self {
     Unlocked => 0
   }
@@ -77168,7 +77168,7 @@ pub impl @typify_rt.Serde for PullRequestReviewDismissedAction with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewDismissedAction::variant_index(self : PullRequestReviewDismissedAction) -> Int {
+pub fn PullRequestReviewDismissedAction::variant_index(self : PullRequestReviewDismissedAction) -> Int32 {
   match self {
     Dismissed => 0
   }
@@ -77280,7 +77280,7 @@ pub impl @typify_rt.Serde for PullRequestReviewDismissedReviewState with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewDismissedReviewState::variant_index(self : PullRequestReviewDismissedReviewState) -> Int {
+pub fn PullRequestReviewDismissedReviewState::variant_index(self : PullRequestReviewDismissedReviewState) -> Int32 {
   match self {
     Dismissed => 0
   }
@@ -77449,7 +77449,7 @@ pub impl @typify_rt.Serde for PullRequestReviewEditedAction with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewEditedAction::variant_index(self : PullRequestReviewEditedAction) -> Int {
+pub fn PullRequestReviewEditedAction::variant_index(self : PullRequestReviewEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -77765,7 +77765,7 @@ pub impl @typify_rt.Serde for PullRequestReviewSubmittedAction with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewSubmittedAction::variant_index(self : PullRequestReviewSubmittedAction) -> Int {
+pub fn PullRequestReviewSubmittedAction::variant_index(self : PullRequestReviewSubmittedAction) -> Int32 {
   match self {
     Submitted => 0
   }
@@ -77986,7 +77986,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentCreatedAction with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentCreatedAction::variant_index(self : PullRequestReviewCommentCreatedAction) -> Int {
+pub fn PullRequestReviewCommentCreatedAction::variant_index(self : PullRequestReviewCommentCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -78143,7 +78143,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentCreatedPullRequestActiveLo
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentCreatedPullRequestActiveLockReason::variant_index(self : PullRequestReviewCommentCreatedPullRequestActiveLockReason) -> Int {
+pub fn PullRequestReviewCommentCreatedPullRequestActiveLockReason::variant_index(self : PullRequestReviewCommentCreatedPullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -78403,7 +78403,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentCreatedPullRequestState wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentCreatedPullRequestState::variant_index(self : PullRequestReviewCommentCreatedPullRequestState) -> Int {
+pub fn PullRequestReviewCommentCreatedPullRequestState::variant_index(self : PullRequestReviewCommentCreatedPullRequestState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -78724,7 +78724,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentDeletedAction with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentDeletedAction::variant_index(self : PullRequestReviewCommentDeletedAction) -> Int {
+pub fn PullRequestReviewCommentDeletedAction::variant_index(self : PullRequestReviewCommentDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -78881,7 +78881,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentDeletedPullRequestActiveLo
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentDeletedPullRequestActiveLockReason::variant_index(self : PullRequestReviewCommentDeletedPullRequestActiveLockReason) -> Int {
+pub fn PullRequestReviewCommentDeletedPullRequestActiveLockReason::variant_index(self : PullRequestReviewCommentDeletedPullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -79141,7 +79141,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentDeletedPullRequestState wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentDeletedPullRequestState::variant_index(self : PullRequestReviewCommentDeletedPullRequestState) -> Int {
+pub fn PullRequestReviewCommentDeletedPullRequestState::variant_index(self : PullRequestReviewCommentDeletedPullRequestState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -79462,7 +79462,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentEditedAction with fn seria
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentEditedAction::variant_index(self : PullRequestReviewCommentEditedAction) -> Int {
+pub fn PullRequestReviewCommentEditedAction::variant_index(self : PullRequestReviewCommentEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -79714,7 +79714,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentEditedPullRequestActiveLoc
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentEditedPullRequestActiveLockReason::variant_index(self : PullRequestReviewCommentEditedPullRequestActiveLockReason) -> Int {
+pub fn PullRequestReviewCommentEditedPullRequestActiveLockReason::variant_index(self : PullRequestReviewCommentEditedPullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -79974,7 +79974,7 @@ pub impl @typify_rt.Serde for PullRequestReviewCommentEditedPullRequestState wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn PullRequestReviewCommentEditedPullRequestState::variant_index(self : PullRequestReviewCommentEditedPullRequestState) -> Int {
+pub fn PullRequestReviewCommentEditedPullRequestState::variant_index(self : PullRequestReviewCommentEditedPullRequestState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -80295,7 +80295,7 @@ pub impl @typify_rt.Serde for ReleaseCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleaseCreatedAction::variant_index(self : ReleaseCreatedAction) -> Int {
+pub fn ReleaseCreatedAction::variant_index(self : ReleaseCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -80355,7 +80355,7 @@ pub impl @typify_rt.Serde for ReleaseDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleaseDeletedAction::variant_index(self : ReleaseDeletedAction) -> Int {
+pub fn ReleaseDeletedAction::variant_index(self : ReleaseDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -80415,7 +80415,7 @@ pub impl @typify_rt.Serde for ReleaseEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleaseEditedAction::variant_index(self : ReleaseEditedAction) -> Int {
+pub fn ReleaseEditedAction::variant_index(self : ReleaseEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -80625,7 +80625,7 @@ pub impl @typify_rt.Serde for ReleasePrereleasedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleasePrereleasedAction::variant_index(self : ReleasePrereleasedAction) -> Int {
+pub fn ReleasePrereleasedAction::variant_index(self : ReleasePrereleasedAction) -> Int32 {
   match self {
     Prereleased => 0
   }
@@ -80836,7 +80836,7 @@ pub impl @typify_rt.Serde for ReleasePublishedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleasePublishedAction::variant_index(self : ReleasePublishedAction) -> Int {
+pub fn ReleasePublishedAction::variant_index(self : ReleasePublishedAction) -> Int32 {
   match self {
     Published => 0
   }
@@ -81048,7 +81048,7 @@ pub impl @typify_rt.Serde for ReleaseReleasedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleaseReleasedAction::variant_index(self : ReleaseReleasedAction) -> Int {
+pub fn ReleaseReleasedAction::variant_index(self : ReleaseReleasedAction) -> Int32 {
   match self {
     Released => 0
   }
@@ -81108,7 +81108,7 @@ pub impl @typify_rt.Serde for ReleaseUnpublishedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleaseUnpublishedAction::variant_index(self : ReleaseUnpublishedAction) -> Int {
+pub fn ReleaseUnpublishedAction::variant_index(self : ReleaseUnpublishedAction) -> Int32 {
   match self {
     Unpublished => 0
   }
@@ -81320,7 +81320,7 @@ pub impl @typify_rt.Serde for ReleaseAssetState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ReleaseAssetState::variant_index(self : ReleaseAssetState) -> Int {
+pub fn ReleaseAssetState::variant_index(self : ReleaseAssetState) -> Int32 {
   match self {
     Uploaded => 0
   }
@@ -81560,7 +81560,7 @@ pub impl @typify_rt.Serde for RepositoryArchivedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryArchivedAction::variant_index(self : RepositoryArchivedAction) -> Int {
+pub fn RepositoryArchivedAction::variant_index(self : RepositoryArchivedAction) -> Int32 {
   match self {
     Archived => 0
   }
@@ -82388,7 +82388,7 @@ pub impl @typify_rt.Serde for RepositoryCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryCreatedAction::variant_index(self : RepositoryCreatedAction) -> Int {
+pub fn RepositoryCreatedAction::variant_index(self : RepositoryCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -82448,7 +82448,7 @@ pub impl @typify_rt.Serde for RepositoryDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryDeletedAction::variant_index(self : RepositoryDeletedAction) -> Int {
+pub fn RepositoryDeletedAction::variant_index(self : RepositoryDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -82508,7 +82508,7 @@ pub impl @typify_rt.Serde for RepositoryEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryEditedAction::variant_index(self : RepositoryEditedAction) -> Int {
+pub fn RepositoryEditedAction::variant_index(self : RepositoryEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -82770,7 +82770,7 @@ pub impl @typify_rt.Serde for RepositoryPrivatizedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryPrivatizedAction::variant_index(self : RepositoryPrivatizedAction) -> Int {
+pub fn RepositoryPrivatizedAction::variant_index(self : RepositoryPrivatizedAction) -> Int32 {
   match self {
     Privatized => 0
   }
@@ -83598,7 +83598,7 @@ pub impl @typify_rt.Serde for RepositoryPublicizedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryPublicizedAction::variant_index(self : RepositoryPublicizedAction) -> Int {
+pub fn RepositoryPublicizedAction::variant_index(self : RepositoryPublicizedAction) -> Int32 {
   match self {
     Publicized => 0
   }
@@ -84426,7 +84426,7 @@ pub impl @typify_rt.Serde for RepositoryRenamedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryRenamedAction::variant_index(self : RepositoryRenamedAction) -> Int {
+pub fn RepositoryRenamedAction::variant_index(self : RepositoryRenamedAction) -> Int32 {
   match self {
     Renamed => 0
   }
@@ -84624,7 +84624,7 @@ pub impl @typify_rt.Serde for RepositoryTransferredAction with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryTransferredAction::variant_index(self : RepositoryTransferredAction) -> Int {
+pub fn RepositoryTransferredAction::variant_index(self : RepositoryTransferredAction) -> Int32 {
   match self {
     Transferred => 0
   }
@@ -84824,7 +84824,7 @@ pub impl @typify_rt.Serde for RepositoryUnarchivedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryUnarchivedAction::variant_index(self : RepositoryUnarchivedAction) -> Int {
+pub fn RepositoryUnarchivedAction::variant_index(self : RepositoryUnarchivedAction) -> Int32 {
   match self {
     Unarchived => 0
   }
@@ -85652,7 +85652,7 @@ pub impl @typify_rt.Serde for RepositoryDispatchOnDemandTestAction with fn seria
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryDispatchOnDemandTestAction::variant_index(self : RepositoryDispatchOnDemandTestAction) -> Int {
+pub fn RepositoryDispatchOnDemandTestAction::variant_index(self : RepositoryDispatchOnDemandTestAction) -> Int32 {
   match self {
     OnDemandTest => 0
   }
@@ -85718,7 +85718,7 @@ pub impl @typify_rt.Serde for RepositoryImportEventStatus with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryImportEventStatus::variant_index(self : RepositoryImportEventStatus) -> Int {
+pub fn RepositoryImportEventStatus::variant_index(self : RepositoryImportEventStatus) -> Int32 {
   match self {
     Success => 0
     Cancelled => 1
@@ -85784,7 +85784,7 @@ pub impl @typify_rt.Serde for RepositoryVulnerabilityAlertCreateAction with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryVulnerabilityAlertCreateAction::variant_index(self : RepositoryVulnerabilityAlertCreateAction) -> Int {
+pub fn RepositoryVulnerabilityAlertCreateAction::variant_index(self : RepositoryVulnerabilityAlertCreateAction) -> Int32 {
   match self {
     Create => 0
   }
@@ -85968,7 +85968,7 @@ pub impl @typify_rt.Serde for RepositoryVulnerabilityAlertDismissAction with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryVulnerabilityAlertDismissAction::variant_index(self : RepositoryVulnerabilityAlertDismissAction) -> Int {
+pub fn RepositoryVulnerabilityAlertDismissAction::variant_index(self : RepositoryVulnerabilityAlertDismissAction) -> Int32 {
   match self {
     Dismiss => 0
   }
@@ -86146,7 +86146,7 @@ pub impl @typify_rt.Serde for RepositoryVulnerabilityAlertResolveAction with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn RepositoryVulnerabilityAlertResolveAction::variant_index(self : RepositoryVulnerabilityAlertResolveAction) -> Int {
+pub fn RepositoryVulnerabilityAlertResolveAction::variant_index(self : RepositoryVulnerabilityAlertResolveAction) -> Int32 {
   match self {
     Resolve => 0
   }
@@ -86330,7 +86330,7 @@ pub impl @typify_rt.Serde for SecretScanningAlertCreatedAction with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecretScanningAlertCreatedAction::variant_index(self : SecretScanningAlertCreatedAction) -> Int {
+pub fn SecretScanningAlertCreatedAction::variant_index(self : SecretScanningAlertCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -86460,7 +86460,7 @@ pub impl @typify_rt.Serde for SecretScanningAlertReopenedAction with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecretScanningAlertReopenedAction::variant_index(self : SecretScanningAlertReopenedAction) -> Int {
+pub fn SecretScanningAlertReopenedAction::variant_index(self : SecretScanningAlertReopenedAction) -> Int32 {
   match self {
     Reopened => 0
   }
@@ -86590,7 +86590,7 @@ pub impl @typify_rt.Serde for SecretScanningAlertResolvedAction with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecretScanningAlertResolvedAction::variant_index(self : SecretScanningAlertResolvedAction) -> Int {
+pub fn SecretScanningAlertResolvedAction::variant_index(self : SecretScanningAlertResolvedAction) -> Int32 {
   match self {
     Resolved => 0
   }
@@ -86659,7 +86659,7 @@ pub impl @typify_rt.Serde for SecretScanningAlertResolvedAlertResolution with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecretScanningAlertResolvedAlertResolution::variant_index(self : SecretScanningAlertResolvedAlertResolution) -> Int {
+pub fn SecretScanningAlertResolvedAlertResolution::variant_index(self : SecretScanningAlertResolvedAlertResolution) -> Int32 {
   match self {
     FalsePositive => 0
     Wontfix => 1
@@ -86798,7 +86798,7 @@ pub impl @typify_rt.Serde for SecurityAdvisoryPerformedAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecurityAdvisoryPerformedAction::variant_index(self : SecurityAdvisoryPerformedAction) -> Int {
+pub fn SecurityAdvisoryPerformedAction::variant_index(self : SecurityAdvisoryPerformedAction) -> Int32 {
   match self {
     Performed => 0
   }
@@ -87334,7 +87334,7 @@ pub impl @typify_rt.Serde for SecurityAdvisoryPublishedAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecurityAdvisoryPublishedAction::variant_index(self : SecurityAdvisoryPublishedAction) -> Int {
+pub fn SecurityAdvisoryPublishedAction::variant_index(self : SecurityAdvisoryPublishedAction) -> Int32 {
   match self {
     Published => 0
   }
@@ -87870,7 +87870,7 @@ pub impl @typify_rt.Serde for SecurityAdvisoryUpdatedAction with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecurityAdvisoryUpdatedAction::variant_index(self : SecurityAdvisoryUpdatedAction) -> Int {
+pub fn SecurityAdvisoryUpdatedAction::variant_index(self : SecurityAdvisoryUpdatedAction) -> Int32 {
   match self {
     Updated => 0
   }
@@ -88406,7 +88406,7 @@ pub impl @typify_rt.Serde for SecurityAdvisoryWithdrawnAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn SecurityAdvisoryWithdrawnAction::variant_index(self : SecurityAdvisoryWithdrawnAction) -> Int {
+pub fn SecurityAdvisoryWithdrawnAction::variant_index(self : SecurityAdvisoryWithdrawnAction) -> Int32 {
   match self {
     Withdrawn => 0
   }
@@ -89039,7 +89039,7 @@ pub impl @typify_rt.Serde for SimplePullRequestActiveLockReason with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn SimplePullRequestActiveLockReason::variant_index(self : SimplePullRequestActiveLockReason) -> Int {
+pub fn SimplePullRequestActiveLockReason::variant_index(self : SimplePullRequestActiveLockReason) -> Int32 {
   match self {
     Resolved => 0
     OffTopic => 1
@@ -89299,7 +89299,7 @@ pub impl @typify_rt.Serde for SimplePullRequestState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn SimplePullRequestState::variant_index(self : SimplePullRequestState) -> Int {
+pub fn SimplePullRequestState::variant_index(self : SimplePullRequestState) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -89362,7 +89362,7 @@ pub impl @typify_rt.Serde for SponsorshipCancelledAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn SponsorshipCancelledAction::variant_index(self : SponsorshipCancelledAction) -> Int {
+pub fn SponsorshipCancelledAction::variant_index(self : SponsorshipCancelledAction) -> Int32 {
   match self {
     Cancelled => 0
   }
@@ -89498,7 +89498,7 @@ pub impl @typify_rt.Serde for SponsorshipCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn SponsorshipCreatedAction::variant_index(self : SponsorshipCreatedAction) -> Int {
+pub fn SponsorshipCreatedAction::variant_index(self : SponsorshipCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -89634,7 +89634,7 @@ pub impl @typify_rt.Serde for SponsorshipEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn SponsorshipEditedAction::variant_index(self : SponsorshipEditedAction) -> Int {
+pub fn SponsorshipEditedAction::variant_index(self : SponsorshipEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -89865,7 +89865,7 @@ pub impl @typify_rt.Serde for SponsorshipPendingCancellationAction with fn seria
 
 ///|
 /// The variant's position in declaration order.
-pub fn SponsorshipPendingCancellationAction::variant_index(self : SponsorshipPendingCancellationAction) -> Int {
+pub fn SponsorshipPendingCancellationAction::variant_index(self : SponsorshipPendingCancellationAction) -> Int32 {
   match self {
     PendingCancellation => 0
   }
@@ -90001,7 +90001,7 @@ pub impl @typify_rt.Serde for SponsorshipPendingTierChangeAction with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn SponsorshipPendingTierChangeAction::variant_index(self : SponsorshipPendingTierChangeAction) -> Int {
+pub fn SponsorshipPendingTierChangeAction::variant_index(self : SponsorshipPendingTierChangeAction) -> Int32 {
   match self {
     PendingTierChange => 0
   }
@@ -90229,7 +90229,7 @@ pub impl @typify_rt.Serde for SponsorshipTierChangedAction with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn SponsorshipTierChangedAction::variant_index(self : SponsorshipTierChangedAction) -> Int {
+pub fn SponsorshipTierChangedAction::variant_index(self : SponsorshipTierChangedAction) -> Int32 {
   match self {
     TierChanged => 0
   }
@@ -90457,7 +90457,7 @@ pub impl @typify_rt.Serde for StarCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn StarCreatedAction::variant_index(self : StarCreatedAction) -> Int {
+pub fn StarCreatedAction::variant_index(self : StarCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -90517,7 +90517,7 @@ pub impl @typify_rt.Serde for StarDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn StarDeletedAction::variant_index(self : StarDeletedAction) -> Int {
+pub fn StarDeletedAction::variant_index(self : StarDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -90911,7 +90911,7 @@ pub impl @typify_rt.Serde for StatusEventCommitCommitVerificationReason with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn StatusEventCommitCommitVerificationReason::variant_index(self : StatusEventCommitCommitVerificationReason) -> Int {
+pub fn StatusEventCommitCommitVerificationReason::variant_index(self : StatusEventCommitCommitVerificationReason) -> Int32 {
   match self {
     ExpiredKey => 0
     NotSigningKey => 1
@@ -91314,7 +91314,7 @@ pub impl @typify_rt.Serde for StatusEventState with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn StatusEventState::variant_index(self : StatusEventState) -> Int {
+pub fn StatusEventState::variant_index(self : StatusEventState) -> Int32 {
   match self {
     Pending => 0
     Success => 1
@@ -91389,7 +91389,7 @@ pub impl @typify_rt.Serde for TeamParentPrivacy with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TeamParentPrivacy::variant_index(self : TeamParentPrivacy) -> Int {
+pub fn TeamParentPrivacy::variant_index(self : TeamParentPrivacy) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -91572,7 +91572,7 @@ pub impl @typify_rt.Serde for TeamPrivacy with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TeamPrivacy::variant_index(self : TeamPrivacy) -> Int {
+pub fn TeamPrivacy::variant_index(self : TeamPrivacy) -> Int32 {
   match self {
     Open => 0
     Closed => 1
@@ -91638,7 +91638,7 @@ pub impl @typify_rt.Serde for TeamAddedToRepositoryAction with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn TeamAddedToRepositoryAction::variant_index(self : TeamAddedToRepositoryAction) -> Int {
+pub fn TeamAddedToRepositoryAction::variant_index(self : TeamAddedToRepositoryAction) -> Int32 {
   match self {
     AddedToRepository => 0
   }
@@ -91698,7 +91698,7 @@ pub impl @typify_rt.Serde for TeamCreatedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TeamCreatedAction::variant_index(self : TeamCreatedAction) -> Int {
+pub fn TeamCreatedAction::variant_index(self : TeamCreatedAction) -> Int32 {
   match self {
     Created => 0
   }
@@ -91758,7 +91758,7 @@ pub impl @typify_rt.Serde for TeamDeletedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TeamDeletedAction::variant_index(self : TeamDeletedAction) -> Int {
+pub fn TeamDeletedAction::variant_index(self : TeamDeletedAction) -> Int32 {
   match self {
     Deleted => 0
   }
@@ -91818,7 +91818,7 @@ pub impl @typify_rt.Serde for TeamEditedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TeamEditedAction::variant_index(self : TeamEditedAction) -> Int {
+pub fn TeamEditedAction::variant_index(self : TeamEditedAction) -> Int32 {
   match self {
     Edited => 0
   }
@@ -92250,7 +92250,7 @@ pub impl @typify_rt.Serde for TeamRemovedFromRepositoryAction with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn TeamRemovedFromRepositoryAction::variant_index(self : TeamRemovedFromRepositoryAction) -> Int {
+pub fn TeamRemovedFromRepositoryAction::variant_index(self : TeamRemovedFromRepositoryAction) -> Int32 {
   match self {
     RemovedFromRepository => 0
   }
@@ -92316,7 +92316,7 @@ pub impl @typify_rt.Serde for UserType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn UserType::variant_index(self : UserType) -> Int {
+pub fn UserType::variant_index(self : UserType) -> Int32 {
   match self {
     Bot => 0
     User => 1
@@ -92382,7 +92382,7 @@ pub impl @typify_rt.Serde for WatchStartedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WatchStartedAction::variant_index(self : WatchStartedAction) -> Int {
+pub fn WatchStartedAction::variant_index(self : WatchStartedAction) -> Int32 {
   match self {
     Started => 0
   }
@@ -92580,7 +92580,7 @@ pub impl @typify_rt.Serde for WebhookEventsVariant0Item with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn WebhookEventsVariant0Item::variant_index(self : WebhookEventsVariant0Item) -> Int {
+pub fn WebhookEventsVariant0Item::variant_index(self : WebhookEventsVariant0Item) -> Int32 {
   match self {
     CheckRun => 0
     CheckSuite => 1
@@ -92781,7 +92781,7 @@ pub impl @typify_rt.Serde for WorkflowJobConclusion with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobConclusion::variant_index(self : WorkflowJobConclusion) -> Int {
+pub fn WorkflowJobConclusion::variant_index(self : WorkflowJobConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -92850,7 +92850,7 @@ pub impl @typify_rt.Serde for WorkflowJobStatus with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobStatus::variant_index(self : WorkflowJobStatus) -> Int {
+pub fn WorkflowJobStatus::variant_index(self : WorkflowJobStatus) -> Int32 {
   match self {
     Queued => 0
     InProgress => 1
@@ -92934,7 +92934,7 @@ pub impl @typify_rt.Serde for WorkflowRunConclusion with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowRunConclusion::variant_index(self : WorkflowRunConclusion) -> Int {
+pub fn WorkflowRunConclusion::variant_index(self : WorkflowRunConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -93207,7 +93207,7 @@ pub impl @typify_rt.Serde for WorkflowRunStatus with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowRunStatus::variant_index(self : WorkflowRunStatus) -> Int {
+pub fn WorkflowRunStatus::variant_index(self : WorkflowRunStatus) -> Int32 {
   match self {
     Requested => 0
     InProgress => 1
@@ -93282,7 +93282,7 @@ pub impl @typify_rt.Serde for WorkflowStepCompletedConclusion with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowStepCompletedConclusion::variant_index(self : WorkflowStepCompletedConclusion) -> Int {
+pub fn WorkflowStepCompletedConclusion::variant_index(self : WorkflowStepCompletedConclusion) -> Int32 {
   match self {
     Failure => 0
     Skipped => 1
@@ -93348,7 +93348,7 @@ pub impl @typify_rt.Serde for WorkflowStepCompletedStatus with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowStepCompletedStatus::variant_index(self : WorkflowStepCompletedStatus) -> Int {
+pub fn WorkflowStepCompletedStatus::variant_index(self : WorkflowStepCompletedStatus) -> Int32 {
   match self {
     Completed => 0
   }
@@ -93408,7 +93408,7 @@ pub impl @typify_rt.Serde for WorkflowStepInProgressStatus with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowStepInProgressStatus::variant_index(self : WorkflowStepInProgressStatus) -> Int {
+pub fn WorkflowStepInProgressStatus::variant_index(self : WorkflowStepInProgressStatus) -> Int32 {
   match self {
     InProgress => 0
   }
@@ -93468,7 +93468,7 @@ pub impl @typify_rt.Serde for WorkflowJobCompletedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobCompletedAction::variant_index(self : WorkflowJobCompletedAction) -> Int {
+pub fn WorkflowJobCompletedAction::variant_index(self : WorkflowJobCompletedAction) -> Int32 {
   match self {
     Completed => 0
   }
@@ -93531,7 +93531,7 @@ pub impl @typify_rt.Serde for WorkflowJobCompletedWorkflowJobConclusion with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobCompletedWorkflowJobConclusion::variant_index(self : WorkflowJobCompletedWorkflowJobConclusion) -> Int {
+pub fn WorkflowJobCompletedWorkflowJobConclusion::variant_index(self : WorkflowJobCompletedWorkflowJobConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -93600,7 +93600,7 @@ pub impl @typify_rt.Serde for WorkflowJobCompletedWorkflowJobStatus with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobCompletedWorkflowJobStatus::variant_index(self : WorkflowJobCompletedWorkflowJobStatus) -> Int {
+pub fn WorkflowJobCompletedWorkflowJobStatus::variant_index(self : WorkflowJobCompletedWorkflowJobStatus) -> Int32 {
   match self {
     Queued => 0
     InProgress => 1
@@ -93796,7 +93796,7 @@ pub impl @typify_rt.Serde for WorkflowJobQueuedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobQueuedAction::variant_index(self : WorkflowJobQueuedAction) -> Int {
+pub fn WorkflowJobQueuedAction::variant_index(self : WorkflowJobQueuedAction) -> Int32 {
   match self {
     Queued => 0
   }
@@ -93856,7 +93856,7 @@ pub impl @typify_rt.Serde for WorkflowJobQueuedWorkflowJobStatus with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobQueuedWorkflowJobStatus::variant_index(self : WorkflowJobQueuedWorkflowJobStatus) -> Int {
+pub fn WorkflowJobQueuedWorkflowJobStatus::variant_index(self : WorkflowJobQueuedWorkflowJobStatus) -> Int32 {
   match self {
     Queued => 0
   }
@@ -94046,7 +94046,7 @@ pub impl @typify_rt.Serde for WorkflowJobStartedAction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobStartedAction::variant_index(self : WorkflowJobStartedAction) -> Int {
+pub fn WorkflowJobStartedAction::variant_index(self : WorkflowJobStartedAction) -> Int32 {
   match self {
     Started => 0
   }
@@ -94158,7 +94158,7 @@ pub impl @typify_rt.Serde for WorkflowJobStartedWorkflowJobStatus with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowJobStartedWorkflowJobStatus::variant_index(self : WorkflowJobStartedWorkflowJobStatus) -> Int {
+pub fn WorkflowJobStartedWorkflowJobStatus::variant_index(self : WorkflowJobStartedWorkflowJobStatus) -> Int32 {
   match self {
     Queued => 0
     InProgress => 1
@@ -94354,7 +94354,7 @@ pub impl @typify_rt.Serde for WorkflowRunCompletedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowRunCompletedAction::variant_index(self : WorkflowRunCompletedAction) -> Int {
+pub fn WorkflowRunCompletedAction::variant_index(self : WorkflowRunCompletedAction) -> Int32 {
   match self {
     Completed => 0
   }
@@ -94432,7 +94432,7 @@ pub impl @typify_rt.Serde for WorkflowRunCompletedWorkflowRunConclusion with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowRunCompletedWorkflowRunConclusion::variant_index(self : WorkflowRunCompletedWorkflowRunConclusion) -> Int {
+pub fn WorkflowRunCompletedWorkflowRunConclusion::variant_index(self : WorkflowRunCompletedWorkflowRunConclusion) -> Int32 {
   match self {
     Success => 0
     Failure => 1
@@ -94705,7 +94705,7 @@ pub impl @typify_rt.Serde for WorkflowRunCompletedWorkflowRunStatus with fn seri
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowRunCompletedWorkflowRunStatus::variant_index(self : WorkflowRunCompletedWorkflowRunStatus) -> Int {
+pub fn WorkflowRunCompletedWorkflowRunStatus::variant_index(self : WorkflowRunCompletedWorkflowRunStatus) -> Int32 {
   match self {
     Requested => 0
     InProgress => 1
@@ -94976,7 +94976,7 @@ pub impl @typify_rt.Serde for WorkflowRunRequestedAction with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn WorkflowRunRequestedAction::variant_index(self : WorkflowRunRequestedAction) -> Int {
+pub fn WorkflowRunRequestedAction::variant_index(self : WorkflowRunRequestedAction) -> Int32 {
   match self {
     Requested => 0
   }

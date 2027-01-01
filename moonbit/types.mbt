@@ -44,7 +44,7 @@ fn int_kind(name : String) -> IntKind {
 ///|
 fn IntKind::mbt(self : IntKind) -> String {
   match self {
-    I8 | I32 => "Int"
+    I8 | I32 => "Int32"
     U8 => "Byte"
     I16 => "Int16"
     U16 => "UInt16"
