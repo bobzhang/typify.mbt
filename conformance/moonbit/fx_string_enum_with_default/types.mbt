@@ -38,7 +38,7 @@ pub impl @typify_rt.Serde for TestEnum with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TestEnum::variant_index(self : TestEnum) -> Int {
+pub fn TestEnum::variant_index(self : TestEnum) -> Int32 {
   match self {
     Failure => 0
     Skipped => 1

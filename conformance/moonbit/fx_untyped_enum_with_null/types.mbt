@@ -84,7 +84,7 @@ pub impl @typify_rt.Serde for TestTypeValue with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TestTypeValue::variant_index(self : TestTypeValue) -> Int {
+pub fn TestTypeValue::variant_index(self : TestTypeValue) -> Int32 {
   match self {
     Start => 0
     Middle => 1

@@ -136,10 +136,10 @@ itself, so the runtime supplies:
 |---|---|---|
 | `bool` | `Bool` | JSON bool |
 | `String` | `String` | JSON string |
-| `i8` | `Int` | integer in [-128, 127] |
+| `i8` | `Int32` | integer in [-128, 127] |
 | `u8` | `Byte` | integer in [0, 255] |
 | `i16` / `u16` | `Int16` / `UInt16` | range |
-| `i32` / `u32` | `Int` / `UInt` | range |
+| `i32` / `u32` | `Int32` / `UInt` | range |
 | `i64` / `u64` | `Int64` / `UInt64` | range, exact via `repr` |
 | `NonZeroU8..U64` | the corresponding unsigned type | also `!= 0` |
 | `f32` / `f64` | `Float` / `Double` | any number |

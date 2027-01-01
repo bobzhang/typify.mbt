@@ -123,7 +123,7 @@ println(veggies.to_json_string()) // same JSON as serde_json::to_string
 | JSON Schema / Rust | MoonBit |
 |---|---|
 | `bool`, `String` | `Bool`, `String` |
-| `i8`/`i32`, `i16`, `i64` | `Int`, `Int16`, `Int64` |
+| `i8`/`i32`, `i16`, `i64` | `Int32`, `Int16`, `Int64` |
 | `u8`, `u16`, `u32`, `u64`, `NonZeroU*` | `Byte`, `UInt16`, `UInt`, `UInt64` (non-zero is checked) |
 | `f32`, `f64` | `Float`, `Double` (serialized with the shortest `f32`/`f64` digits, as serde_json does) |
 | `Option<T>`, `Box<T>` | `T?`, `T` |

@@ -18105,7 +18105,7 @@ pub impl @typify_rt.Serde for AggregateTransformOpsArrayItemVariant0 with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn AggregateTransformOpsArrayItemVariant0::variant_index(self : AggregateTransformOpsArrayItemVariant0) -> Int {
+pub fn AggregateTransformOpsArrayItemVariant0::variant_index(self : AggregateTransformOpsArrayItemVariant0) -> Int32 {
   match self {
     Values => 0
     Count => 1
@@ -18330,7 +18330,7 @@ pub impl @typify_rt.Serde for AggregateTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AggregateTransformType::variant_index(self : AggregateTransformType) -> Int {
+pub fn AggregateTransformType::variant_index(self : AggregateTransformType) -> Int32 {
   match self {
     Aggregate => 0
   }
@@ -18396,7 +18396,7 @@ pub impl @typify_rt.Serde for AlignValueVariant0ItemVariant0Variant1Value with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn AlignValueVariant0ItemVariant0Variant1Value::variant_index(self : AlignValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn AlignValueVariant0ItemVariant0Variant1Value::variant_index(self : AlignValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -18849,7 +18849,7 @@ pub impl @typify_rt.Serde for AlignValueVariant1Variant0Variant1Value with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn AlignValueVariant1Variant0Variant1Value::variant_index(self : AlignValueVariant1Variant0Variant1Value) -> Int {
+pub fn AlignValueVariant1Variant0Variant1Value::variant_index(self : AlignValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -19272,7 +19272,7 @@ pub impl @typify_rt.Serde for AnchorValueVariant0ItemVariant0Variant1Value with 
 
 ///|
 /// The variant's position in declaration order.
-pub fn AnchorValueVariant0ItemVariant0Variant1Value::variant_index(self : AnchorValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn AnchorValueVariant0ItemVariant0Variant1Value::variant_index(self : AnchorValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -19725,7 +19725,7 @@ pub impl @typify_rt.Serde for AnchorValueVariant1Variant0Variant1Value with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn AnchorValueVariant1Variant0Variant1Value::variant_index(self : AnchorValueVariant1Variant0Variant1Value) -> Int {
+pub fn AnchorValueVariant1Variant0Variant1Value::variant_index(self : AnchorValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -21618,7 +21618,7 @@ pub impl @typify_rt.Serde for AutosizeVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AutosizeVariant0::variant_index(self : AutosizeVariant0) -> Int {
+pub fn AutosizeVariant0::variant_index(self : AutosizeVariant0) -> Int32 {
   match self {
     Pad => 0
     Fit => 1
@@ -21693,7 +21693,7 @@ pub impl @typify_rt.Serde for AutosizeVariant1Contains with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AutosizeVariant1Contains::variant_index(self : AutosizeVariant1Contains) -> Int {
+pub fn AutosizeVariant1Contains::variant_index(self : AutosizeVariant1Contains) -> Int32 {
   match self {
     Content => 0
     Padding => 1
@@ -21768,7 +21768,7 @@ pub impl @typify_rt.Serde for AutosizeVariant1Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AutosizeVariant1Type::variant_index(self : AutosizeVariant1Type) -> Int {
+pub fn AutosizeVariant1Type::variant_index(self : AutosizeVariant1Type) -> Int32 {
   match self {
     Pad => 0
     Fit => 1
@@ -22417,7 +22417,7 @@ pub impl @typify_rt.Serde for AxisFormatTypeVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AxisFormatTypeVariant0::variant_index(self : AxisFormatTypeVariant0) -> Int {
+pub fn AxisFormatTypeVariant0::variant_index(self : AxisFormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -22835,7 +22835,7 @@ pub impl @typify_rt.Serde for AxisLabelAlignVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AxisLabelAlignVariant0::variant_index(self : AxisLabelAlignVariant0) -> Int {
+pub fn AxisLabelAlignVariant0::variant_index(self : AxisLabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -23012,7 +23012,7 @@ pub impl @typify_rt.Serde for AxisLabelBaselineVariant0 with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn AxisLabelBaselineVariant0::variant_index(self : AxisLabelBaselineVariant0) -> Int {
+pub fn AxisLabelBaselineVariant0::variant_index(self : AxisLabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -23894,7 +23894,7 @@ pub impl @typify_rt.Serde for AxisOrientVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AxisOrientVariant0::variant_index(self : AxisOrientVariant0) -> Int {
+pub fn AxisOrientVariant0::variant_index(self : AxisOrientVariant0) -> Int32 {
   match self {
     Top => 0
     Bottom => 1
@@ -24507,7 +24507,7 @@ pub impl @typify_rt.Serde for AxisTitleAlignVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AxisTitleAlignVariant0::variant_index(self : AxisTitleAlignVariant0) -> Int {
+pub fn AxisTitleAlignVariant0::variant_index(self : AxisTitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -24627,7 +24627,7 @@ pub impl @typify_rt.Serde for AxisTitleAnchorVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn AxisTitleAnchorVariant0::variant_index(self : AxisTitleAnchorVariant0) -> Int {
+pub fn AxisTitleAnchorVariant0::variant_index(self : AxisTitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -24804,7 +24804,7 @@ pub impl @typify_rt.Serde for AxisTitleBaselineVariant0 with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn AxisTitleBaselineVariant0::variant_index(self : AxisTitleBaselineVariant0) -> Int {
+pub fn AxisTitleBaselineVariant0::variant_index(self : AxisTitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -25941,7 +25941,7 @@ pub impl @typify_rt.Serde for BaselineValueVariant0ItemVariant0Variant1Value wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn BaselineValueVariant0ItemVariant0Variant1Value::variant_index(self : BaselineValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn BaselineValueVariant0ItemVariant0Variant1Value::variant_index(self : BaselineValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -26400,7 +26400,7 @@ pub impl @typify_rt.Serde for BaselineValueVariant1Variant0Variant1Value with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn BaselineValueVariant1Variant0Variant1Value::variant_index(self : BaselineValueVariant1Variant0Variant1Value) -> Int {
+pub fn BaselineValueVariant1Variant0Variant1Value::variant_index(self : BaselineValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -27742,7 +27742,7 @@ pub impl @typify_rt.Serde for BinTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn BinTransformType::variant_index(self : BinTransformType) -> Int {
+pub fn BinTransformType::variant_index(self : BinTransformType) -> Int32 {
   match self {
     Bin => 0
   }
@@ -27802,7 +27802,7 @@ pub impl @typify_rt.Serde for BindVariant0Input with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn BindVariant0Input::variant_index(self : BindVariant0Input) -> Int {
+pub fn BindVariant0Input::variant_index(self : BindVariant0Input) -> Int32 {
   match self {
     Checkbox => 0
   }
@@ -27865,7 +27865,7 @@ pub impl @typify_rt.Serde for BindVariant1Input with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn BindVariant1Input::variant_index(self : BindVariant1Input) -> Int {
+pub fn BindVariant1Input::variant_index(self : BindVariant1Input) -> Int32 {
   match self {
     Radio => 0
     Select => 1
@@ -27928,7 +27928,7 @@ pub impl @typify_rt.Serde for BindVariant2Input with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn BindVariant2Input::variant_index(self : BindVariant2Input) -> Int {
+pub fn BindVariant2Input::variant_index(self : BindVariant2Input) -> Int32 {
   match self {
     Range => 0
   }
@@ -28076,7 +28076,7 @@ pub impl @typify_rt.Serde for BlendValueVariant0ItemVariant0Variant1Value with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn BlendValueVariant0ItemVariant0Variant1Value::variant_index(self : BlendValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn BlendValueVariant0ItemVariant0Variant1Value::variant_index(self : BlendValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Multiply => 0
     Screen => 1
@@ -28601,7 +28601,7 @@ pub impl @typify_rt.Serde for BlendValueVariant1Variant0Variant1Value with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn BlendValueVariant1Variant0Variant1Value::variant_index(self : BlendValueVariant1Variant0Variant1Value) -> Int {
+pub fn BlendValueVariant1Variant0Variant1Value::variant_index(self : BlendValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Multiply => 0
     Screen => 1
@@ -29786,7 +29786,7 @@ pub impl @typify_rt.Serde for CollectTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn CollectTransformType::variant_index(self : CollectTransformType) -> Int {
+pub fn CollectTransformType::variant_index(self : CollectTransformType) -> Int32 {
   match self {
     Collect => 0
   }
@@ -30382,7 +30382,7 @@ pub impl @typify_rt.Serde for ContourTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ContourTransformType::variant_index(self : ContourTransformType) -> Int {
+pub fn ContourTransformType::variant_index(self : ContourTransformType) -> Int32 {
   match self {
     Contour => 0
   }
@@ -30822,7 +30822,7 @@ pub impl @typify_rt.Serde for CountpatternTransformCaseVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn CountpatternTransformCaseVariant0::variant_index(self : CountpatternTransformCaseVariant0) -> Int {
+pub fn CountpatternTransformCaseVariant0::variant_index(self : CountpatternTransformCaseVariant0) -> Int32 {
   match self {
     Upper => 0
     Lower => 1
@@ -31106,7 +31106,7 @@ pub impl @typify_rt.Serde for CountpatternTransformType with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn CountpatternTransformType::variant_index(self : CountpatternTransformType) -> Int {
+pub fn CountpatternTransformType::variant_index(self : CountpatternTransformType) -> Int32 {
   match self {
     Countpattern => 0
   }
@@ -31270,7 +31270,7 @@ pub impl @typify_rt.Serde for CrossTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn CrossTransformType::variant_index(self : CrossTransformType) -> Int {
+pub fn CrossTransformType::variant_index(self : CrossTransformType) -> Int32 {
   match self {
     Cross => 0
   }
@@ -31484,7 +31484,7 @@ pub impl @typify_rt.Serde for CrossfilterTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn CrossfilterTransformType::variant_index(self : CrossfilterTransformType) -> Int {
+pub fn CrossfilterTransformType::variant_index(self : CrossfilterTransformType) -> Int32 {
   match self {
     Crossfilter => 0
   }
@@ -31592,7 +31592,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype0ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype0ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype0ParseVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype0ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype0ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -31661,7 +31661,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype0ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype0ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype0ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype0ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype0ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -31933,7 +31933,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype1ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype1ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype1ParseVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype1ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype1ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -32002,7 +32002,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype1ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype1ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype1ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype1ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype1ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -32218,7 +32218,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype1Type with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype1Type::variant_index(self : DataVariant2FormatVariant0Subtype1Type) -> Int {
+pub fn DataVariant2FormatVariant0Subtype1Type::variant_index(self : DataVariant2FormatVariant0Subtype1Type) -> Int32 {
   match self {
     Json => 0
   }
@@ -32350,7 +32350,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype2ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype2ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype2ParseVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype2ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype2ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -32419,7 +32419,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype2ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype2ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype2ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype2ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype2ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -32638,7 +32638,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype2Type with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype2Type::variant_index(self : DataVariant2FormatVariant0Subtype2Type) -> Int {
+pub fn DataVariant2FormatVariant0Subtype2Type::variant_index(self : DataVariant2FormatVariant0Subtype2Type) -> Int32 {
   match self {
     Csv => 0
     Tsv => 1
@@ -32763,7 +32763,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype3ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype3ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype3ParseVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype3ParseVariant0::variant_index(self : DataVariant2FormatVariant0Subtype3ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -32832,7 +32832,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype3ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype3ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype3ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant2FormatVariant0Subtype3ParseVariant1ValueVariant0::variant_index(self : DataVariant2FormatVariant0Subtype3ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -33048,7 +33048,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype3Type with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype3Type::variant_index(self : DataVariant2FormatVariant0Subtype3Type) -> Int {
+pub fn DataVariant2FormatVariant0Subtype3Type::variant_index(self : DataVariant2FormatVariant0Subtype3Type) -> Int32 {
   match self {
     Dsv => 0
   }
@@ -33176,7 +33176,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype4Variant0Type wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype4Variant0Type::variant_index(self : DataVariant2FormatVariant0Subtype4Variant0Type) -> Int {
+pub fn DataVariant2FormatVariant0Subtype4Variant0Type::variant_index(self : DataVariant2FormatVariant0Subtype4Variant0Type) -> Int32 {
   match self {
     Topojson => 0
   }
@@ -33239,7 +33239,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype4Variant1Filter w
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype4Variant1Filter::variant_index(self : DataVariant2FormatVariant0Subtype4Variant1Filter) -> Int {
+pub fn DataVariant2FormatVariant0Subtype4Variant1Filter::variant_index(self : DataVariant2FormatVariant0Subtype4Variant1Filter) -> Int32 {
   match self {
     Interior => 0
     Exterior => 1
@@ -33302,7 +33302,7 @@ pub impl @typify_rt.Serde for DataVariant2FormatVariant0Subtype4Variant1Type wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant2FormatVariant0Subtype4Variant1Type::variant_index(self : DataVariant2FormatVariant0Subtype4Variant1Type) -> Int {
+pub fn DataVariant2FormatVariant0Subtype4Variant1Type::variant_index(self : DataVariant2FormatVariant0Subtype4Variant1Type) -> Int32 {
   match self {
     Topojson => 0
   }
@@ -33533,7 +33533,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype0ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype0ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype0ParseVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype0ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype0ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -33602,7 +33602,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype0ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype0ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype0ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype0ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype0ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -33874,7 +33874,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype1ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype1ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype1ParseVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype1ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype1ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -33943,7 +33943,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype1ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype1ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype1ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype1ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype1ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -34159,7 +34159,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype1Type with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype1Type::variant_index(self : DataVariant3FormatVariant0Subtype1Type) -> Int {
+pub fn DataVariant3FormatVariant0Subtype1Type::variant_index(self : DataVariant3FormatVariant0Subtype1Type) -> Int32 {
   match self {
     Json => 0
   }
@@ -34291,7 +34291,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype2ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype2ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype2ParseVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype2ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype2ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -34360,7 +34360,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype2ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype2ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype2ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype2ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype2ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -34579,7 +34579,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype2Type with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype2Type::variant_index(self : DataVariant3FormatVariant0Subtype2Type) -> Int {
+pub fn DataVariant3FormatVariant0Subtype2Type::variant_index(self : DataVariant3FormatVariant0Subtype2Type) -> Int32 {
   match self {
     Csv => 0
     Tsv => 1
@@ -34704,7 +34704,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype3ParseVariant0 wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype3ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype3ParseVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype3ParseVariant0::variant_index(self : DataVariant3FormatVariant0Subtype3ParseVariant0) -> Int32 {
   match self {
     Auto => 0
   }
@@ -34773,7 +34773,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype3ParseVariant1Val
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype3ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype3ParseVariant1ValueVariant0) -> Int {
+pub fn DataVariant3FormatVariant0Subtype3ParseVariant1ValueVariant0::variant_index(self : DataVariant3FormatVariant0Subtype3ParseVariant1ValueVariant0) -> Int32 {
   match self {
     Boolean => 0
     Number => 1
@@ -34989,7 +34989,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype3Type with fn ser
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype3Type::variant_index(self : DataVariant3FormatVariant0Subtype3Type) -> Int {
+pub fn DataVariant3FormatVariant0Subtype3Type::variant_index(self : DataVariant3FormatVariant0Subtype3Type) -> Int32 {
   match self {
     Dsv => 0
   }
@@ -35117,7 +35117,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype4Variant0Type wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype4Variant0Type::variant_index(self : DataVariant3FormatVariant0Subtype4Variant0Type) -> Int {
+pub fn DataVariant3FormatVariant0Subtype4Variant0Type::variant_index(self : DataVariant3FormatVariant0Subtype4Variant0Type) -> Int32 {
   match self {
     Topojson => 0
   }
@@ -35180,7 +35180,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype4Variant1Filter w
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype4Variant1Filter::variant_index(self : DataVariant3FormatVariant0Subtype4Variant1Filter) -> Int {
+pub fn DataVariant3FormatVariant0Subtype4Variant1Filter::variant_index(self : DataVariant3FormatVariant0Subtype4Variant1Filter) -> Int32 {
   match self {
     Interior => 0
     Exterior => 1
@@ -35243,7 +35243,7 @@ pub impl @typify_rt.Serde for DataVariant3FormatVariant0Subtype4Variant1Type wit
 
 ///|
 /// The variant's position in declaration order.
-pub fn DataVariant3FormatVariant0Subtype4Variant1Type::variant_index(self : DataVariant3FormatVariant0Subtype4Variant1Type) -> Int {
+pub fn DataVariant3FormatVariant0Subtype4Variant1Type::variant_index(self : DataVariant3FormatVariant0Subtype4Variant1Type) -> Int32 {
   match self {
     Topojson => 0
   }
@@ -36569,7 +36569,7 @@ pub impl @typify_rt.Serde for DensityTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DensityTransformType::variant_index(self : DensityTransformType) -> Int {
+pub fn DensityTransformType::variant_index(self : DensityTransformType) -> Int32 {
   match self {
     Density => 0
   }
@@ -36632,7 +36632,7 @@ pub impl @typify_rt.Serde for DirectionValueVariant0ItemVariant0Variant1Value wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn DirectionValueVariant0ItemVariant0Variant1Value::variant_index(self : DirectionValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn DirectionValueVariant0ItemVariant0Variant1Value::variant_index(self : DirectionValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Horizontal => 0
     Vertical => 1
@@ -37079,7 +37079,7 @@ pub impl @typify_rt.Serde for DirectionValueVariant1Variant0Variant1Value with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn DirectionValueVariant1Variant0Variant1Value::variant_index(self : DirectionValueVariant1Variant0Variant1Value) -> Int {
+pub fn DirectionValueVariant1Variant0Variant1Value::variant_index(self : DirectionValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Horizontal => 0
     Vertical => 1
@@ -37809,7 +37809,7 @@ pub impl @typify_rt.Serde for DotbinTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn DotbinTransformType::variant_index(self : DotbinTransformType) -> Int {
+pub fn DotbinTransformType::variant_index(self : DotbinTransformType) -> Int32 {
   match self {
     Dotbin => 0
   }
@@ -37968,7 +37968,7 @@ pub impl @typify_rt.Serde for ExtentTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ExtentTransformType::variant_index(self : ExtentTransformType) -> Int {
+pub fn ExtentTransformType::variant_index(self : ExtentTransformType) -> Int32 {
   match self {
     Extent => 0
   }
@@ -38248,7 +38248,7 @@ pub impl @typify_rt.Serde for FilterTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn FilterTransformType::variant_index(self : FilterTransformType) -> Int {
+pub fn FilterTransformType::variant_index(self : FilterTransformType) -> Int32 {
   match self {
     Filter => 0
   }
@@ -38558,7 +38558,7 @@ pub impl @typify_rt.Serde for FlattenTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn FlattenTransformType::variant_index(self : FlattenTransformType) -> Int {
+pub fn FlattenTransformType::variant_index(self : FlattenTransformType) -> Int32 {
   match self {
     Flatten => 0
   }
@@ -38828,7 +38828,7 @@ pub impl @typify_rt.Serde for FoldTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn FoldTransformType::variant_index(self : FoldTransformType) -> Int {
+pub fn FoldTransformType::variant_index(self : FoldTransformType) -> Int32 {
   match self {
     Fold => 0
   }
@@ -40855,7 +40855,7 @@ pub impl @typify_rt.Serde for ForceTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ForceTransformType::variant_index(self : ForceTransformType) -> Int {
+pub fn ForceTransformType::variant_index(self : ForceTransformType) -> Int32 {
   match self {
     Force => 0
   }
@@ -41067,7 +41067,7 @@ pub impl @typify_rt.Serde for FormulaTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn FormulaTransformType::variant_index(self : FormulaTransformType) -> Int {
+pub fn FormulaTransformType::variant_index(self : FormulaTransformType) -> Int32 {
   match self {
     Formula => 0
   }
@@ -41291,7 +41291,7 @@ pub impl @typify_rt.Serde for GeojsonTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn GeojsonTransformType::variant_index(self : GeojsonTransformType) -> Int {
+pub fn GeojsonTransformType::variant_index(self : GeojsonTransformType) -> Int32 {
   match self {
     Geojson => 0
   }
@@ -41533,7 +41533,7 @@ pub impl @typify_rt.Serde for GeopathTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn GeopathTransformType::variant_index(self : GeopathTransformType) -> Int {
+pub fn GeopathTransformType::variant_index(self : GeopathTransformType) -> Int32 {
   match self {
     Geopath => 0
   }
@@ -41803,7 +41803,7 @@ pub impl @typify_rt.Serde for GeopointTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn GeopointTransformType::variant_index(self : GeopointTransformType) -> Int {
+pub fn GeopointTransformType::variant_index(self : GeopointTransformType) -> Int32 {
   match self {
     Geopoint => 0
   }
@@ -42053,7 +42053,7 @@ pub impl @typify_rt.Serde for GeoshapeTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn GeoshapeTransformType::variant_index(self : GeoshapeTransformType) -> Int {
+pub fn GeoshapeTransformType::variant_index(self : GeoshapeTransformType) -> Int32 {
   match self {
     Geoshape => 0
   }
@@ -42669,7 +42669,7 @@ pub impl @typify_rt.Serde for GraticuleTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn GraticuleTransformType::variant_index(self : GraticuleTransformType) -> Int {
+pub fn GraticuleTransformType::variant_index(self : GraticuleTransformType) -> Int32 {
   match self {
     Graticule => 0
   }
@@ -42982,7 +42982,7 @@ pub impl @typify_rt.Serde for HeatmapTransformResolveVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn HeatmapTransformResolveVariant0::variant_index(self : HeatmapTransformResolveVariant0) -> Int {
+pub fn HeatmapTransformResolveVariant0::variant_index(self : HeatmapTransformResolveVariant0) -> Int32 {
   match self {
     Shared => 0
     Independent => 1
@@ -43101,7 +43101,7 @@ pub impl @typify_rt.Serde for HeatmapTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn HeatmapTransformType::variant_index(self : HeatmapTransformType) -> Int {
+pub fn HeatmapTransformType::variant_index(self : HeatmapTransformType) -> Int32 {
   match self {
     Heatmap => 0
   }
@@ -43209,7 +43209,7 @@ pub impl @typify_rt.Serde for IdentifierTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IdentifierTransformType::variant_index(self : IdentifierTransformType) -> Int {
+pub fn IdentifierTransformType::variant_index(self : IdentifierTransformType) -> Int32 {
   match self {
     Identifier => 0
   }
@@ -43551,7 +43551,7 @@ pub impl @typify_rt.Serde for ImputeTransformMethodVariant0 with fn serialize(se
 
 ///|
 /// The variant's position in declaration order.
-pub fn ImputeTransformMethodVariant0::variant_index(self : ImputeTransformMethodVariant0) -> Int {
+pub fn ImputeTransformMethodVariant0::variant_index(self : ImputeTransformMethodVariant0) -> Int32 {
   match self {
     Value => 0
     Mean => 1
@@ -43679,7 +43679,7 @@ pub impl @typify_rt.Serde for ImputeTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ImputeTransformType::variant_index(self : ImputeTransformType) -> Int {
+pub fn ImputeTransformType::variant_index(self : ImputeTransformType) -> Int32 {
   match self {
     Impute => 0
   }
@@ -43962,7 +43962,7 @@ pub impl @typify_rt.Serde for IsocontourTransformResolveVariant0 with fn seriali
 
 ///|
 /// The variant's position in declaration order.
-pub fn IsocontourTransformResolveVariant0::variant_index(self : IsocontourTransformResolveVariant0) -> Int {
+pub fn IsocontourTransformResolveVariant0::variant_index(self : IsocontourTransformResolveVariant0) -> Int32 {
   match self {
     Shared => 0
     Independent => 1
@@ -44417,7 +44417,7 @@ pub impl @typify_rt.Serde for IsocontourTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn IsocontourTransformType::variant_index(self : IsocontourTransformType) -> Int {
+pub fn IsocontourTransformType::variant_index(self : IsocontourTransformType) -> Int32 {
   match self {
     Isocontour => 0
   }
@@ -44988,7 +44988,7 @@ pub impl @typify_rt.Serde for JoinaggregateTransformOpsArrayItemVariant0 with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn JoinaggregateTransformOpsArrayItemVariant0::variant_index(self : JoinaggregateTransformOpsArrayItemVariant0) -> Int {
+pub fn JoinaggregateTransformOpsArrayItemVariant0::variant_index(self : JoinaggregateTransformOpsArrayItemVariant0) -> Int32 {
   match self {
     Values => 0
     Count => 1
@@ -45213,7 +45213,7 @@ pub impl @typify_rt.Serde for JoinaggregateTransformType with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn JoinaggregateTransformType::variant_index(self : JoinaggregateTransformType) -> Int {
+pub fn JoinaggregateTransformType::variant_index(self : JoinaggregateTransformType) -> Int32 {
   match self {
     Joinaggregate => 0
   }
@@ -45723,7 +45723,7 @@ pub impl @typify_rt.Serde for Kde2dTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn Kde2dTransformType::variant_index(self : Kde2dTransformType) -> Int {
+pub fn Kde2dTransformType::variant_index(self : Kde2dTransformType) -> Int32 {
   match self {
     Kde2d => 0
   }
@@ -46580,7 +46580,7 @@ pub impl @typify_rt.Serde for KdeTransformResolveVariant0 with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn KdeTransformResolveVariant0::variant_index(self : KdeTransformResolveVariant0) -> Int {
+pub fn KdeTransformResolveVariant0::variant_index(self : KdeTransformResolveVariant0) -> Int32 {
   match self {
     Shared => 0
     Independent => 1
@@ -46747,7 +46747,7 @@ pub impl @typify_rt.Serde for KdeTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn KdeTransformType::variant_index(self : KdeTransformType) -> Int {
+pub fn KdeTransformType::variant_index(self : KdeTransformType) -> Int32 {
   match self {
     Kde => 0
   }
@@ -46810,7 +46810,7 @@ pub impl @typify_rt.Serde for LabelOverlapVariant1 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LabelOverlapVariant1::variant_index(self : LabelOverlapVariant1) -> Int {
+pub fn LabelOverlapVariant1::variant_index(self : LabelOverlapVariant1) -> Int32 {
   match self {
     Parity => 0
     Greedy => 1
@@ -47603,7 +47603,7 @@ pub impl @typify_rt.Serde for LabelTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LabelTransformType::variant_index(self : LabelTransformType) -> Int {
+pub fn LabelTransformType::variant_index(self : LabelTransformType) -> Int32 {
   match self {
     Label => 0
   }
@@ -47669,7 +47669,7 @@ pub impl @typify_rt.Serde for LayoutObjectAlignVariant0Variant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LayoutObjectAlignVariant0Variant0::variant_index(self : LayoutObjectAlignVariant0Variant0) -> Int {
+pub fn LayoutObjectAlignVariant0Variant0::variant_index(self : LayoutObjectAlignVariant0Variant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -47789,7 +47789,7 @@ pub impl @typify_rt.Serde for LayoutObjectAlignVariant1ColumnVariant0 with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn LayoutObjectAlignVariant1ColumnVariant0::variant_index(self : LayoutObjectAlignVariant1ColumnVariant0) -> Int {
+pub fn LayoutObjectAlignVariant1ColumnVariant0::variant_index(self : LayoutObjectAlignVariant1ColumnVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -47909,7 +47909,7 @@ pub impl @typify_rt.Serde for LayoutObjectAlignVariant1RowVariant0 with fn seria
 
 ///|
 /// The variant's position in declaration order.
-pub fn LayoutObjectAlignVariant1RowVariant0::variant_index(self : LayoutObjectAlignVariant1RowVariant0) -> Int {
+pub fn LayoutObjectAlignVariant1RowVariant0::variant_index(self : LayoutObjectAlignVariant1RowVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -48097,7 +48097,7 @@ pub impl @typify_rt.Serde for LayoutObjectBoundsVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn LayoutObjectBoundsVariant0::variant_index(self : LayoutObjectBoundsVariant0) -> Int {
+pub fn LayoutObjectBoundsVariant0::variant_index(self : LayoutObjectBoundsVariant0) -> Int32 {
   match self {
     Full => 0
     Flush => 1
@@ -48640,7 +48640,7 @@ pub impl @typify_rt.Serde for LayoutObjectTitleAnchorVariant0Variant0 with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn LayoutObjectTitleAnchorVariant0Variant0::variant_index(self : LayoutObjectTitleAnchorVariant0Variant0) -> Int {
+pub fn LayoutObjectTitleAnchorVariant0Variant0::variant_index(self : LayoutObjectTitleAnchorVariant0Variant0) -> Int32 {
   match self {
     Start => 0
     End => 1
@@ -48754,7 +48754,7 @@ pub impl @typify_rt.Serde for LayoutObjectTitleAnchorVariant1ColumnVariant0 with
 
 ///|
 /// The variant's position in declaration order.
-pub fn LayoutObjectTitleAnchorVariant1ColumnVariant0::variant_index(self : LayoutObjectTitleAnchorVariant1ColumnVariant0) -> Int {
+pub fn LayoutObjectTitleAnchorVariant1ColumnVariant0::variant_index(self : LayoutObjectTitleAnchorVariant1ColumnVariant0) -> Int32 {
   match self {
     Start => 0
     End => 1
@@ -48868,7 +48868,7 @@ pub impl @typify_rt.Serde for LayoutObjectTitleAnchorVariant1RowVariant0 with fn
 
 ///|
 /// The variant's position in declaration order.
-pub fn LayoutObjectTitleAnchorVariant1RowVariant0::variant_index(self : LayoutObjectTitleAnchorVariant1RowVariant0) -> Int {
+pub fn LayoutObjectTitleAnchorVariant1RowVariant0::variant_index(self : LayoutObjectTitleAnchorVariant1RowVariant0) -> Int32 {
   match self {
     Start => 0
     End => 1
@@ -49182,7 +49182,7 @@ pub impl @typify_rt.Serde for LegendVariant0Direction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0Direction::variant_index(self : LegendVariant0Direction) -> Int {
+pub fn LegendVariant0Direction::variant_index(self : LegendVariant0Direction) -> Int32 {
   match self {
     Vertical => 0
     Horizontal => 1
@@ -49526,7 +49526,7 @@ pub impl @typify_rt.Serde for LegendVariant0FormatTypeVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0FormatTypeVariant0::variant_index(self : LegendVariant0FormatTypeVariant0) -> Int {
+pub fn LegendVariant0FormatTypeVariant0::variant_index(self : LegendVariant0FormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -49800,7 +49800,7 @@ pub impl @typify_rt.Serde for LegendVariant0GridAlignVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0GridAlignVariant0::variant_index(self : LegendVariant0GridAlignVariant0) -> Int {
+pub fn LegendVariant0GridAlignVariant0::variant_index(self : LegendVariant0GridAlignVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -49920,7 +49920,7 @@ pub impl @typify_rt.Serde for LegendVariant0LabelAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0LabelAlignVariant0::variant_index(self : LegendVariant0LabelAlignVariant0) -> Int {
+pub fn LegendVariant0LabelAlignVariant0::variant_index(self : LegendVariant0LabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -50049,7 +50049,7 @@ pub impl @typify_rt.Serde for LegendVariant0LabelBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0LabelBaselineVariant0::variant_index(self : LegendVariant0LabelBaselineVariant0) -> Int {
+pub fn LegendVariant0LabelBaselineVariant0::variant_index(self : LegendVariant0LabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -50734,7 +50734,7 @@ pub impl @typify_rt.Serde for LegendVariant0OrientVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0OrientVariant0::variant_index(self : LegendVariant0OrientVariant0) -> Int {
+pub fn LegendVariant0OrientVariant0::variant_index(self : LegendVariant0OrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -51430,7 +51430,7 @@ pub impl @typify_rt.Serde for LegendVariant0TitleAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0TitleAlignVariant0::variant_index(self : LegendVariant0TitleAlignVariant0) -> Int {
+pub fn LegendVariant0TitleAlignVariant0::variant_index(self : LegendVariant0TitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -51550,7 +51550,7 @@ pub impl @typify_rt.Serde for LegendVariant0TitleAnchorVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0TitleAnchorVariant0::variant_index(self : LegendVariant0TitleAnchorVariant0) -> Int {
+pub fn LegendVariant0TitleAnchorVariant0::variant_index(self : LegendVariant0TitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -51679,7 +51679,7 @@ pub impl @typify_rt.Serde for LegendVariant0TitleBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0TitleBaselineVariant0::variant_index(self : LegendVariant0TitleBaselineVariant0) -> Int {
+pub fn LegendVariant0TitleBaselineVariant0::variant_index(self : LegendVariant0TitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -52205,7 +52205,7 @@ pub impl @typify_rt.Serde for LegendVariant0TitleOrientVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0TitleOrientVariant0::variant_index(self : LegendVariant0TitleOrientVariant0) -> Int {
+pub fn LegendVariant0TitleOrientVariant0::variant_index(self : LegendVariant0TitleOrientVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -52373,7 +52373,7 @@ pub impl @typify_rt.Serde for LegendVariant0Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant0Type::variant_index(self : LegendVariant0Type) -> Int {
+pub fn LegendVariant0Type::variant_index(self : LegendVariant0Type) -> Int32 {
   match self {
     Gradient => 0
     Symbol => 1
@@ -52487,7 +52487,7 @@ pub impl @typify_rt.Serde for LegendVariant1Direction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1Direction::variant_index(self : LegendVariant1Direction) -> Int {
+pub fn LegendVariant1Direction::variant_index(self : LegendVariant1Direction) -> Int32 {
   match self {
     Vertical => 0
     Horizontal => 1
@@ -52831,7 +52831,7 @@ pub impl @typify_rt.Serde for LegendVariant1FormatTypeVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1FormatTypeVariant0::variant_index(self : LegendVariant1FormatTypeVariant0) -> Int {
+pub fn LegendVariant1FormatTypeVariant0::variant_index(self : LegendVariant1FormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -53105,7 +53105,7 @@ pub impl @typify_rt.Serde for LegendVariant1GridAlignVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1GridAlignVariant0::variant_index(self : LegendVariant1GridAlignVariant0) -> Int {
+pub fn LegendVariant1GridAlignVariant0::variant_index(self : LegendVariant1GridAlignVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -53225,7 +53225,7 @@ pub impl @typify_rt.Serde for LegendVariant1LabelAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1LabelAlignVariant0::variant_index(self : LegendVariant1LabelAlignVariant0) -> Int {
+pub fn LegendVariant1LabelAlignVariant0::variant_index(self : LegendVariant1LabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -53354,7 +53354,7 @@ pub impl @typify_rt.Serde for LegendVariant1LabelBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1LabelBaselineVariant0::variant_index(self : LegendVariant1LabelBaselineVariant0) -> Int {
+pub fn LegendVariant1LabelBaselineVariant0::variant_index(self : LegendVariant1LabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -54039,7 +54039,7 @@ pub impl @typify_rt.Serde for LegendVariant1OrientVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1OrientVariant0::variant_index(self : LegendVariant1OrientVariant0) -> Int {
+pub fn LegendVariant1OrientVariant0::variant_index(self : LegendVariant1OrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -54735,7 +54735,7 @@ pub impl @typify_rt.Serde for LegendVariant1TitleAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1TitleAlignVariant0::variant_index(self : LegendVariant1TitleAlignVariant0) -> Int {
+pub fn LegendVariant1TitleAlignVariant0::variant_index(self : LegendVariant1TitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -54855,7 +54855,7 @@ pub impl @typify_rt.Serde for LegendVariant1TitleAnchorVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1TitleAnchorVariant0::variant_index(self : LegendVariant1TitleAnchorVariant0) -> Int {
+pub fn LegendVariant1TitleAnchorVariant0::variant_index(self : LegendVariant1TitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -54984,7 +54984,7 @@ pub impl @typify_rt.Serde for LegendVariant1TitleBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1TitleBaselineVariant0::variant_index(self : LegendVariant1TitleBaselineVariant0) -> Int {
+pub fn LegendVariant1TitleBaselineVariant0::variant_index(self : LegendVariant1TitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -55510,7 +55510,7 @@ pub impl @typify_rt.Serde for LegendVariant1TitleOrientVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1TitleOrientVariant0::variant_index(self : LegendVariant1TitleOrientVariant0) -> Int {
+pub fn LegendVariant1TitleOrientVariant0::variant_index(self : LegendVariant1TitleOrientVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -55678,7 +55678,7 @@ pub impl @typify_rt.Serde for LegendVariant1Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant1Type::variant_index(self : LegendVariant1Type) -> Int {
+pub fn LegendVariant1Type::variant_index(self : LegendVariant1Type) -> Int32 {
   match self {
     Gradient => 0
     Symbol => 1
@@ -55792,7 +55792,7 @@ pub impl @typify_rt.Serde for LegendVariant2Direction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2Direction::variant_index(self : LegendVariant2Direction) -> Int {
+pub fn LegendVariant2Direction::variant_index(self : LegendVariant2Direction) -> Int32 {
   match self {
     Vertical => 0
     Horizontal => 1
@@ -56136,7 +56136,7 @@ pub impl @typify_rt.Serde for LegendVariant2FormatTypeVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2FormatTypeVariant0::variant_index(self : LegendVariant2FormatTypeVariant0) -> Int {
+pub fn LegendVariant2FormatTypeVariant0::variant_index(self : LegendVariant2FormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -56410,7 +56410,7 @@ pub impl @typify_rt.Serde for LegendVariant2GridAlignVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2GridAlignVariant0::variant_index(self : LegendVariant2GridAlignVariant0) -> Int {
+pub fn LegendVariant2GridAlignVariant0::variant_index(self : LegendVariant2GridAlignVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -56530,7 +56530,7 @@ pub impl @typify_rt.Serde for LegendVariant2LabelAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2LabelAlignVariant0::variant_index(self : LegendVariant2LabelAlignVariant0) -> Int {
+pub fn LegendVariant2LabelAlignVariant0::variant_index(self : LegendVariant2LabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -56659,7 +56659,7 @@ pub impl @typify_rt.Serde for LegendVariant2LabelBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2LabelBaselineVariant0::variant_index(self : LegendVariant2LabelBaselineVariant0) -> Int {
+pub fn LegendVariant2LabelBaselineVariant0::variant_index(self : LegendVariant2LabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -57344,7 +57344,7 @@ pub impl @typify_rt.Serde for LegendVariant2OrientVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2OrientVariant0::variant_index(self : LegendVariant2OrientVariant0) -> Int {
+pub fn LegendVariant2OrientVariant0::variant_index(self : LegendVariant2OrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -58040,7 +58040,7 @@ pub impl @typify_rt.Serde for LegendVariant2TitleAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2TitleAlignVariant0::variant_index(self : LegendVariant2TitleAlignVariant0) -> Int {
+pub fn LegendVariant2TitleAlignVariant0::variant_index(self : LegendVariant2TitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -58160,7 +58160,7 @@ pub impl @typify_rt.Serde for LegendVariant2TitleAnchorVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2TitleAnchorVariant0::variant_index(self : LegendVariant2TitleAnchorVariant0) -> Int {
+pub fn LegendVariant2TitleAnchorVariant0::variant_index(self : LegendVariant2TitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -58289,7 +58289,7 @@ pub impl @typify_rt.Serde for LegendVariant2TitleBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2TitleBaselineVariant0::variant_index(self : LegendVariant2TitleBaselineVariant0) -> Int {
+pub fn LegendVariant2TitleBaselineVariant0::variant_index(self : LegendVariant2TitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -58815,7 +58815,7 @@ pub impl @typify_rt.Serde for LegendVariant2TitleOrientVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2TitleOrientVariant0::variant_index(self : LegendVariant2TitleOrientVariant0) -> Int {
+pub fn LegendVariant2TitleOrientVariant0::variant_index(self : LegendVariant2TitleOrientVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -58983,7 +58983,7 @@ pub impl @typify_rt.Serde for LegendVariant2Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant2Type::variant_index(self : LegendVariant2Type) -> Int {
+pub fn LegendVariant2Type::variant_index(self : LegendVariant2Type) -> Int32 {
   match self {
     Gradient => 0
     Symbol => 1
@@ -59097,7 +59097,7 @@ pub impl @typify_rt.Serde for LegendVariant3Direction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3Direction::variant_index(self : LegendVariant3Direction) -> Int {
+pub fn LegendVariant3Direction::variant_index(self : LegendVariant3Direction) -> Int32 {
   match self {
     Vertical => 0
     Horizontal => 1
@@ -59441,7 +59441,7 @@ pub impl @typify_rt.Serde for LegendVariant3FormatTypeVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3FormatTypeVariant0::variant_index(self : LegendVariant3FormatTypeVariant0) -> Int {
+pub fn LegendVariant3FormatTypeVariant0::variant_index(self : LegendVariant3FormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -59715,7 +59715,7 @@ pub impl @typify_rt.Serde for LegendVariant3GridAlignVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3GridAlignVariant0::variant_index(self : LegendVariant3GridAlignVariant0) -> Int {
+pub fn LegendVariant3GridAlignVariant0::variant_index(self : LegendVariant3GridAlignVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -59835,7 +59835,7 @@ pub impl @typify_rt.Serde for LegendVariant3LabelAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3LabelAlignVariant0::variant_index(self : LegendVariant3LabelAlignVariant0) -> Int {
+pub fn LegendVariant3LabelAlignVariant0::variant_index(self : LegendVariant3LabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -59964,7 +59964,7 @@ pub impl @typify_rt.Serde for LegendVariant3LabelBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3LabelBaselineVariant0::variant_index(self : LegendVariant3LabelBaselineVariant0) -> Int {
+pub fn LegendVariant3LabelBaselineVariant0::variant_index(self : LegendVariant3LabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -60649,7 +60649,7 @@ pub impl @typify_rt.Serde for LegendVariant3OrientVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3OrientVariant0::variant_index(self : LegendVariant3OrientVariant0) -> Int {
+pub fn LegendVariant3OrientVariant0::variant_index(self : LegendVariant3OrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -61345,7 +61345,7 @@ pub impl @typify_rt.Serde for LegendVariant3TitleAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3TitleAlignVariant0::variant_index(self : LegendVariant3TitleAlignVariant0) -> Int {
+pub fn LegendVariant3TitleAlignVariant0::variant_index(self : LegendVariant3TitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -61465,7 +61465,7 @@ pub impl @typify_rt.Serde for LegendVariant3TitleAnchorVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3TitleAnchorVariant0::variant_index(self : LegendVariant3TitleAnchorVariant0) -> Int {
+pub fn LegendVariant3TitleAnchorVariant0::variant_index(self : LegendVariant3TitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -61594,7 +61594,7 @@ pub impl @typify_rt.Serde for LegendVariant3TitleBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3TitleBaselineVariant0::variant_index(self : LegendVariant3TitleBaselineVariant0) -> Int {
+pub fn LegendVariant3TitleBaselineVariant0::variant_index(self : LegendVariant3TitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -62120,7 +62120,7 @@ pub impl @typify_rt.Serde for LegendVariant3TitleOrientVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3TitleOrientVariant0::variant_index(self : LegendVariant3TitleOrientVariant0) -> Int {
+pub fn LegendVariant3TitleOrientVariant0::variant_index(self : LegendVariant3TitleOrientVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -62288,7 +62288,7 @@ pub impl @typify_rt.Serde for LegendVariant3Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant3Type::variant_index(self : LegendVariant3Type) -> Int {
+pub fn LegendVariant3Type::variant_index(self : LegendVariant3Type) -> Int32 {
   match self {
     Gradient => 0
     Symbol => 1
@@ -62402,7 +62402,7 @@ pub impl @typify_rt.Serde for LegendVariant4Direction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4Direction::variant_index(self : LegendVariant4Direction) -> Int {
+pub fn LegendVariant4Direction::variant_index(self : LegendVariant4Direction) -> Int32 {
   match self {
     Vertical => 0
     Horizontal => 1
@@ -62746,7 +62746,7 @@ pub impl @typify_rt.Serde for LegendVariant4FormatTypeVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4FormatTypeVariant0::variant_index(self : LegendVariant4FormatTypeVariant0) -> Int {
+pub fn LegendVariant4FormatTypeVariant0::variant_index(self : LegendVariant4FormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -63020,7 +63020,7 @@ pub impl @typify_rt.Serde for LegendVariant4GridAlignVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4GridAlignVariant0::variant_index(self : LegendVariant4GridAlignVariant0) -> Int {
+pub fn LegendVariant4GridAlignVariant0::variant_index(self : LegendVariant4GridAlignVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -63140,7 +63140,7 @@ pub impl @typify_rt.Serde for LegendVariant4LabelAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4LabelAlignVariant0::variant_index(self : LegendVariant4LabelAlignVariant0) -> Int {
+pub fn LegendVariant4LabelAlignVariant0::variant_index(self : LegendVariant4LabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -63269,7 +63269,7 @@ pub impl @typify_rt.Serde for LegendVariant4LabelBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4LabelBaselineVariant0::variant_index(self : LegendVariant4LabelBaselineVariant0) -> Int {
+pub fn LegendVariant4LabelBaselineVariant0::variant_index(self : LegendVariant4LabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -63954,7 +63954,7 @@ pub impl @typify_rt.Serde for LegendVariant4OrientVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4OrientVariant0::variant_index(self : LegendVariant4OrientVariant0) -> Int {
+pub fn LegendVariant4OrientVariant0::variant_index(self : LegendVariant4OrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -64650,7 +64650,7 @@ pub impl @typify_rt.Serde for LegendVariant4TitleAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4TitleAlignVariant0::variant_index(self : LegendVariant4TitleAlignVariant0) -> Int {
+pub fn LegendVariant4TitleAlignVariant0::variant_index(self : LegendVariant4TitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -64770,7 +64770,7 @@ pub impl @typify_rt.Serde for LegendVariant4TitleAnchorVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4TitleAnchorVariant0::variant_index(self : LegendVariant4TitleAnchorVariant0) -> Int {
+pub fn LegendVariant4TitleAnchorVariant0::variant_index(self : LegendVariant4TitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -64899,7 +64899,7 @@ pub impl @typify_rt.Serde for LegendVariant4TitleBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4TitleBaselineVariant0::variant_index(self : LegendVariant4TitleBaselineVariant0) -> Int {
+pub fn LegendVariant4TitleBaselineVariant0::variant_index(self : LegendVariant4TitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -65425,7 +65425,7 @@ pub impl @typify_rt.Serde for LegendVariant4TitleOrientVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4TitleOrientVariant0::variant_index(self : LegendVariant4TitleOrientVariant0) -> Int {
+pub fn LegendVariant4TitleOrientVariant0::variant_index(self : LegendVariant4TitleOrientVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -65593,7 +65593,7 @@ pub impl @typify_rt.Serde for LegendVariant4Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant4Type::variant_index(self : LegendVariant4Type) -> Int {
+pub fn LegendVariant4Type::variant_index(self : LegendVariant4Type) -> Int32 {
   match self {
     Gradient => 0
     Symbol => 1
@@ -65707,7 +65707,7 @@ pub impl @typify_rt.Serde for LegendVariant5Direction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5Direction::variant_index(self : LegendVariant5Direction) -> Int {
+pub fn LegendVariant5Direction::variant_index(self : LegendVariant5Direction) -> Int32 {
   match self {
     Vertical => 0
     Horizontal => 1
@@ -66051,7 +66051,7 @@ pub impl @typify_rt.Serde for LegendVariant5FormatTypeVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5FormatTypeVariant0::variant_index(self : LegendVariant5FormatTypeVariant0) -> Int {
+pub fn LegendVariant5FormatTypeVariant0::variant_index(self : LegendVariant5FormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -66325,7 +66325,7 @@ pub impl @typify_rt.Serde for LegendVariant5GridAlignVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5GridAlignVariant0::variant_index(self : LegendVariant5GridAlignVariant0) -> Int {
+pub fn LegendVariant5GridAlignVariant0::variant_index(self : LegendVariant5GridAlignVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -66445,7 +66445,7 @@ pub impl @typify_rt.Serde for LegendVariant5LabelAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5LabelAlignVariant0::variant_index(self : LegendVariant5LabelAlignVariant0) -> Int {
+pub fn LegendVariant5LabelAlignVariant0::variant_index(self : LegendVariant5LabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -66574,7 +66574,7 @@ pub impl @typify_rt.Serde for LegendVariant5LabelBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5LabelBaselineVariant0::variant_index(self : LegendVariant5LabelBaselineVariant0) -> Int {
+pub fn LegendVariant5LabelBaselineVariant0::variant_index(self : LegendVariant5LabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -67259,7 +67259,7 @@ pub impl @typify_rt.Serde for LegendVariant5OrientVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5OrientVariant0::variant_index(self : LegendVariant5OrientVariant0) -> Int {
+pub fn LegendVariant5OrientVariant0::variant_index(self : LegendVariant5OrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -67955,7 +67955,7 @@ pub impl @typify_rt.Serde for LegendVariant5TitleAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5TitleAlignVariant0::variant_index(self : LegendVariant5TitleAlignVariant0) -> Int {
+pub fn LegendVariant5TitleAlignVariant0::variant_index(self : LegendVariant5TitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -68075,7 +68075,7 @@ pub impl @typify_rt.Serde for LegendVariant5TitleAnchorVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5TitleAnchorVariant0::variant_index(self : LegendVariant5TitleAnchorVariant0) -> Int {
+pub fn LegendVariant5TitleAnchorVariant0::variant_index(self : LegendVariant5TitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -68204,7 +68204,7 @@ pub impl @typify_rt.Serde for LegendVariant5TitleBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5TitleBaselineVariant0::variant_index(self : LegendVariant5TitleBaselineVariant0) -> Int {
+pub fn LegendVariant5TitleBaselineVariant0::variant_index(self : LegendVariant5TitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -68730,7 +68730,7 @@ pub impl @typify_rt.Serde for LegendVariant5TitleOrientVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5TitleOrientVariant0::variant_index(self : LegendVariant5TitleOrientVariant0) -> Int {
+pub fn LegendVariant5TitleOrientVariant0::variant_index(self : LegendVariant5TitleOrientVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -68898,7 +68898,7 @@ pub impl @typify_rt.Serde for LegendVariant5Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant5Type::variant_index(self : LegendVariant5Type) -> Int {
+pub fn LegendVariant5Type::variant_index(self : LegendVariant5Type) -> Int32 {
   match self {
     Gradient => 0
     Symbol => 1
@@ -69012,7 +69012,7 @@ pub impl @typify_rt.Serde for LegendVariant6Direction with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6Direction::variant_index(self : LegendVariant6Direction) -> Int {
+pub fn LegendVariant6Direction::variant_index(self : LegendVariant6Direction) -> Int32 {
   match self {
     Vertical => 0
     Horizontal => 1
@@ -69356,7 +69356,7 @@ pub impl @typify_rt.Serde for LegendVariant6FormatTypeVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6FormatTypeVariant0::variant_index(self : LegendVariant6FormatTypeVariant0) -> Int {
+pub fn LegendVariant6FormatTypeVariant0::variant_index(self : LegendVariant6FormatTypeVariant0) -> Int32 {
   match self {
     Number => 0
     Time => 1
@@ -69630,7 +69630,7 @@ pub impl @typify_rt.Serde for LegendVariant6GridAlignVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6GridAlignVariant0::variant_index(self : LegendVariant6GridAlignVariant0) -> Int {
+pub fn LegendVariant6GridAlignVariant0::variant_index(self : LegendVariant6GridAlignVariant0) -> Int32 {
   match self {
     All => 0
     Each => 1
@@ -69750,7 +69750,7 @@ pub impl @typify_rt.Serde for LegendVariant6LabelAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6LabelAlignVariant0::variant_index(self : LegendVariant6LabelAlignVariant0) -> Int {
+pub fn LegendVariant6LabelAlignVariant0::variant_index(self : LegendVariant6LabelAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -69879,7 +69879,7 @@ pub impl @typify_rt.Serde for LegendVariant6LabelBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6LabelBaselineVariant0::variant_index(self : LegendVariant6LabelBaselineVariant0) -> Int {
+pub fn LegendVariant6LabelBaselineVariant0::variant_index(self : LegendVariant6LabelBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -70564,7 +70564,7 @@ pub impl @typify_rt.Serde for LegendVariant6OrientVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6OrientVariant0::variant_index(self : LegendVariant6OrientVariant0) -> Int {
+pub fn LegendVariant6OrientVariant0::variant_index(self : LegendVariant6OrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -71260,7 +71260,7 @@ pub impl @typify_rt.Serde for LegendVariant6TitleAlignVariant0 with fn serialize
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6TitleAlignVariant0::variant_index(self : LegendVariant6TitleAlignVariant0) -> Int {
+pub fn LegendVariant6TitleAlignVariant0::variant_index(self : LegendVariant6TitleAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -71380,7 +71380,7 @@ pub impl @typify_rt.Serde for LegendVariant6TitleAnchorVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6TitleAnchorVariant0::variant_index(self : LegendVariant6TitleAnchorVariant0) -> Int {
+pub fn LegendVariant6TitleAnchorVariant0::variant_index(self : LegendVariant6TitleAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -71509,7 +71509,7 @@ pub impl @typify_rt.Serde for LegendVariant6TitleBaselineVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6TitleBaselineVariant0::variant_index(self : LegendVariant6TitleBaselineVariant0) -> Int {
+pub fn LegendVariant6TitleBaselineVariant0::variant_index(self : LegendVariant6TitleBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -72035,7 +72035,7 @@ pub impl @typify_rt.Serde for LegendVariant6TitleOrientVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6TitleOrientVariant0::variant_index(self : LegendVariant6TitleOrientVariant0) -> Int {
+pub fn LegendVariant6TitleOrientVariant0::variant_index(self : LegendVariant6TitleOrientVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -72203,7 +72203,7 @@ pub impl @typify_rt.Serde for LegendVariant6Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LegendVariant6Type::variant_index(self : LegendVariant6Type) -> Int {
+pub fn LegendVariant6Type::variant_index(self : LegendVariant6Type) -> Int32 {
   match self {
     Gradient => 0
     Symbol => 1
@@ -72266,7 +72266,7 @@ pub impl @typify_rt.Serde for LinearGradientGradient with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LinearGradientGradient::variant_index(self : LinearGradientGradient) -> Int {
+pub fn LinearGradientGradient::variant_index(self : LinearGradientGradient) -> Int32 {
   match self {
     Linear => 0
   }
@@ -72388,7 +72388,7 @@ pub impl @typify_rt.Serde for LinkpathTransformOrientVariant0 with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn LinkpathTransformOrientVariant0::variant_index(self : LinkpathTransformOrientVariant0) -> Int {
+pub fn LinkpathTransformOrientVariant0::variant_index(self : LinkpathTransformOrientVariant0) -> Int32 {
   match self {
     Horizontal => 0
     Vertical => 1
@@ -72522,7 +72522,7 @@ pub impl @typify_rt.Serde for LinkpathTransformShapeVariant0 with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn LinkpathTransformShapeVariant0::variant_index(self : LinkpathTransformShapeVariant0) -> Int {
+pub fn LinkpathTransformShapeVariant0::variant_index(self : LinkpathTransformShapeVariant0) -> Int32 {
   match self {
     Line => 0
     Arc => 1
@@ -72914,7 +72914,7 @@ pub impl @typify_rt.Serde for LinkpathTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LinkpathTransformType::variant_index(self : LinkpathTransformType) -> Int {
+pub fn LinkpathTransformType::variant_index(self : LinkpathTransformType) -> Int32 {
   match self {
     Linkpath => 0
   }
@@ -73232,7 +73232,7 @@ pub impl @typify_rt.Serde for LoessTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LoessTransformType::variant_index(self : LoessTransformType) -> Int {
+pub fn LoessTransformType::variant_index(self : LoessTransformType) -> Int32 {
   match self {
     Loess => 0
   }
@@ -73668,7 +73668,7 @@ pub impl @typify_rt.Serde for LookupTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn LookupTransformType::variant_index(self : LookupTransformType) -> Int {
+pub fn LookupTransformType::variant_index(self : LookupTransformType) -> Int32 {
   match self {
     Lookup => 0
   }
@@ -73930,7 +73930,7 @@ pub impl @typify_rt.Serde for MarkGroupType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn MarkGroupType::variant_index(self : MarkGroupType) -> Int {
+pub fn MarkGroupType::variant_index(self : MarkGroupType) -> Int32 {
   match self {
     Group => 0
   }
@@ -74144,7 +74144,7 @@ pub impl @typify_rt.Serde for NestTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn NestTransformType::variant_index(self : NestTransformType) -> Int {
+pub fn NestTransformType::variant_index(self : NestTransformType) -> Int32 {
   match self {
     Nest => 0
   }
@@ -77770,7 +77770,7 @@ pub impl @typify_rt.Serde for OrientValueVariant0ItemVariant0Variant1Value with 
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrientValueVariant0ItemVariant0Variant1Value::variant_index(self : OrientValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn OrientValueVariant0ItemVariant0Variant1Value::variant_index(self : OrientValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -78229,7 +78229,7 @@ pub impl @typify_rt.Serde for OrientValueVariant1Variant0Variant1Value with fn s
 
 ///|
 /// The variant's position in declaration order.
-pub fn OrientValueVariant1Variant0Variant1Value::variant_index(self : OrientValueVariant1Variant0Variant1Value) -> Int {
+pub fn OrientValueVariant1Variant0Variant1Value::variant_index(self : OrientValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -79013,7 +79013,7 @@ pub impl @typify_rt.Serde for PackTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PackTransformType::variant_index(self : PackTransformType) -> Int {
+pub fn PackTransformType::variant_index(self : PackTransformType) -> Int32 {
   match self {
     Pack => 0
   }
@@ -79427,7 +79427,7 @@ pub impl @typify_rt.Serde for PartitionTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PartitionTransformType::variant_index(self : PartitionTransformType) -> Int {
+pub fn PartitionTransformType::variant_index(self : PartitionTransformType) -> Int32 {
   match self {
     Partition => 0
   }
@@ -79801,7 +79801,7 @@ pub impl @typify_rt.Serde for PieTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PieTransformType::variant_index(self : PieTransformType) -> Int {
+pub fn PieTransformType::variant_index(self : PieTransformType) -> Int32 {
   match self {
     Pie => 0
   }
@@ -80200,7 +80200,7 @@ pub impl @typify_rt.Serde for PivotTransformOpVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PivotTransformOpVariant0::variant_index(self : PivotTransformOpVariant0) -> Int {
+pub fn PivotTransformOpVariant0::variant_index(self : PivotTransformOpVariant0) -> Int32 {
   match self {
     Values => 0
     Count => 1
@@ -80385,7 +80385,7 @@ pub impl @typify_rt.Serde for PivotTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn PivotTransformType::variant_index(self : PivotTransformType) -> Int {
+pub fn PivotTransformType::variant_index(self : PivotTransformType) -> Int32 {
   match self {
     Pivot => 0
   }
@@ -80715,7 +80715,7 @@ pub impl @typify_rt.Serde for ProjectTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ProjectTransformType::variant_index(self : ProjectTransformType) -> Int {
+pub fn ProjectTransformType::variant_index(self : ProjectTransformType) -> Int32 {
   match self {
     Project => 0
   }
@@ -81675,7 +81675,7 @@ pub impl @typify_rt.Serde for QuantileTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn QuantileTransformType::variant_index(self : QuantileTransformType) -> Int {
+pub fn QuantileTransformType::variant_index(self : QuantileTransformType) -> Int32 {
   match self {
     Quantile => 0
   }
@@ -81735,7 +81735,7 @@ pub impl @typify_rt.Serde for RadialGradientGradient with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn RadialGradientGradient::variant_index(self : RadialGradientGradient) -> Int {
+pub fn RadialGradientGradient::variant_index(self : RadialGradientGradient) -> Int32 {
   match self {
     Radial => 0
   }
@@ -82253,7 +82253,7 @@ pub impl @typify_rt.Serde for RegressionTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn RegressionTransformType::variant_index(self : RegressionTransformType) -> Int {
+pub fn RegressionTransformType::variant_index(self : RegressionTransformType) -> Int32 {
   match self {
     Regression => 0
   }
@@ -82477,7 +82477,7 @@ pub impl @typify_rt.Serde for ResolvefilterTransformType with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ResolvefilterTransformType::variant_index(self : ResolvefilterTransformType) -> Int {
+pub fn ResolvefilterTransformType::variant_index(self : ResolvefilterTransformType) -> Int32 {
   match self {
     Resolvefilter => 0
   }
@@ -82593,7 +82593,7 @@ pub impl @typify_rt.Serde for SampleTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn SampleTransformType::variant_index(self : SampleTransformType) -> Int {
+pub fn SampleTransformType::variant_index(self : SampleTransformType) -> Int32 {
   match self {
     Sample => 0
   }
@@ -82857,7 +82857,7 @@ pub impl @typify_rt.Serde for ScaleVariant0Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant0Type::variant_index(self : ScaleVariant0Type) -> Int {
+pub fn ScaleVariant0Type::variant_index(self : ScaleVariant0Type) -> Int32 {
   match self {
     Identity => 0
   }
@@ -83142,7 +83142,7 @@ pub impl @typify_rt.Serde for ScaleVariant1RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant1RangeVariant0::variant_index(self : ScaleVariant1RangeVariant0) -> Int {
+pub fn ScaleVariant1RangeVariant0::variant_index(self : ScaleVariant1RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -83542,7 +83542,7 @@ pub impl @typify_rt.Serde for ScaleVariant1RangeVariant3Variant1SortVariant1Op w
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant1RangeVariant3Variant1SortVariant1Op::variant_index(self : ScaleVariant1RangeVariant3Variant1SortVariant1Op) -> Int {
+pub fn ScaleVariant1RangeVariant3Variant1SortVariant1Op::variant_index(self : ScaleVariant1RangeVariant3Variant1SortVariant1Op) -> Int32 {
   match self {
     Count => 0
   }
@@ -83608,7 +83608,7 @@ pub impl @typify_rt.Serde for ScaleVariant1RangeVariant3Variant1SortVariant2Op w
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant1RangeVariant3Variant1SortVariant2Op::variant_index(self : ScaleVariant1RangeVariant3Variant1SortVariant2Op) -> Int {
+pub fn ScaleVariant1RangeVariant3Variant1SortVariant2Op::variant_index(self : ScaleVariant1RangeVariant3Variant1SortVariant2Op) -> Int32 {
   match self {
     Count => 0
     Min => 1
@@ -83915,7 +83915,7 @@ pub impl @typify_rt.Serde for ScaleVariant1RangeVariant3Variant2SortVariant1Op w
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant1RangeVariant3Variant2SortVariant1Op::variant_index(self : ScaleVariant1RangeVariant3Variant2SortVariant1Op) -> Int {
+pub fn ScaleVariant1RangeVariant3Variant2SortVariant1Op::variant_index(self : ScaleVariant1RangeVariant3Variant2SortVariant1Op) -> Int32 {
   match self {
     Count => 0
   }
@@ -83981,7 +83981,7 @@ pub impl @typify_rt.Serde for ScaleVariant1RangeVariant3Variant2SortVariant2Op w
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant1RangeVariant3Variant2SortVariant2Op::variant_index(self : ScaleVariant1RangeVariant3Variant2SortVariant2Op) -> Int {
+pub fn ScaleVariant1RangeVariant3Variant2SortVariant2Op::variant_index(self : ScaleVariant1RangeVariant3Variant2SortVariant2Op) -> Int32 {
   match self {
     Count => 0
     Min => 1
@@ -84387,7 +84387,7 @@ pub impl @typify_rt.Serde for ScaleVariant1Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant1Type::variant_index(self : ScaleVariant1Type) -> Int {
+pub fn ScaleVariant1Type::variant_index(self : ScaleVariant1Type) -> Int32 {
   match self {
     Ordinal => 0
   }
@@ -84672,7 +84672,7 @@ pub impl @typify_rt.Serde for ScaleVariant2RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant2RangeVariant0::variant_index(self : ScaleVariant2RangeVariant0) -> Int {
+pub fn ScaleVariant2RangeVariant0::variant_index(self : ScaleVariant2RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -84924,7 +84924,7 @@ pub impl @typify_rt.Serde for ScaleVariant2Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant2Type::variant_index(self : ScaleVariant2Type) -> Int {
+pub fn ScaleVariant2Type::variant_index(self : ScaleVariant2Type) -> Int32 {
   match self {
     Band => 0
   }
@@ -85209,7 +85209,7 @@ pub impl @typify_rt.Serde for ScaleVariant3RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant3RangeVariant0::variant_index(self : ScaleVariant3RangeVariant0) -> Int {
+pub fn ScaleVariant3RangeVariant0::variant_index(self : ScaleVariant3RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -85461,7 +85461,7 @@ pub impl @typify_rt.Serde for ScaleVariant3Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant3Type::variant_index(self : ScaleVariant3Type) -> Int {
+pub fn ScaleVariant3Type::variant_index(self : ScaleVariant3Type) -> Int32 {
   match self {
     Point => 0
   }
@@ -85804,7 +85804,7 @@ pub impl @typify_rt.Serde for ScaleVariant4RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant4RangeVariant0::variant_index(self : ScaleVariant4RangeVariant0) -> Int {
+pub fn ScaleVariant4RangeVariant0::variant_index(self : ScaleVariant4RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -86225,7 +86225,7 @@ pub impl @typify_rt.Serde for ScaleVariant4Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant4Type::variant_index(self : ScaleVariant4Type) -> Int {
+pub fn ScaleVariant4Type::variant_index(self : ScaleVariant4Type) -> Int32 {
   match self {
     Quantize => 0
     Threshold => 1
@@ -86513,7 +86513,7 @@ pub impl @typify_rt.Serde for ScaleVariant5RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant5RangeVariant0::variant_index(self : ScaleVariant5RangeVariant0) -> Int {
+pub fn ScaleVariant5RangeVariant0::variant_index(self : ScaleVariant5RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -86931,7 +86931,7 @@ pub impl @typify_rt.Serde for ScaleVariant5Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant5Type::variant_index(self : ScaleVariant5Type) -> Int {
+pub fn ScaleVariant5Type::variant_index(self : ScaleVariant5Type) -> Int32 {
   match self {
     Quantile => 0
   }
@@ -87216,7 +87216,7 @@ pub impl @typify_rt.Serde for ScaleVariant6RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant6RangeVariant0::variant_index(self : ScaleVariant6RangeVariant0) -> Int {
+pub fn ScaleVariant6RangeVariant0::variant_index(self : ScaleVariant6RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -87634,7 +87634,7 @@ pub impl @typify_rt.Serde for ScaleVariant6Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant6Type::variant_index(self : ScaleVariant6Type) -> Int {
+pub fn ScaleVariant6Type::variant_index(self : ScaleVariant6Type) -> Int32 {
   match self {
     BinOrdinal => 0
   }
@@ -87919,7 +87919,7 @@ pub impl @typify_rt.Serde for ScaleVariant7NiceVariant1 with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant7NiceVariant1::variant_index(self : ScaleVariant7NiceVariant1) -> Int {
+pub fn ScaleVariant7NiceVariant1::variant_index(self : ScaleVariant7NiceVariant1) -> Int32 {
   match self {
     Millisecond => 0
     Second => 1
@@ -88021,7 +88021,7 @@ pub impl @typify_rt.Serde for ScaleVariant7NiceVariant2IntervalVariant0 with fn 
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant7NiceVariant2IntervalVariant0::variant_index(self : ScaleVariant7NiceVariant2IntervalVariant0) -> Int {
+pub fn ScaleVariant7NiceVariant2IntervalVariant0::variant_index(self : ScaleVariant7NiceVariant2IntervalVariant0) -> Int32 {
   match self {
     Millisecond => 0
     Second => 1
@@ -88250,7 +88250,7 @@ pub impl @typify_rt.Serde for ScaleVariant7RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant7RangeVariant0::variant_index(self : ScaleVariant7RangeVariant0) -> Int {
+pub fn ScaleVariant7RangeVariant0::variant_index(self : ScaleVariant7RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -88671,7 +88671,7 @@ pub impl @typify_rt.Serde for ScaleVariant7Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant7Type::variant_index(self : ScaleVariant7Type) -> Int {
+pub fn ScaleVariant7Type::variant_index(self : ScaleVariant7Type) -> Int32 {
   match self {
     Time => 0
     Utc => 1
@@ -89017,7 +89017,7 @@ pub impl @typify_rt.Serde for ScaleVariant8RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant8RangeVariant0::variant_index(self : ScaleVariant8RangeVariant0) -> Int {
+pub fn ScaleVariant8RangeVariant0::variant_index(self : ScaleVariant8RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -89441,7 +89441,7 @@ pub impl @typify_rt.Serde for ScaleVariant8Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant8Type::variant_index(self : ScaleVariant8Type) -> Int {
+pub fn ScaleVariant8Type::variant_index(self : ScaleVariant8Type) -> Int32 {
   match self {
     Linear => 0
     Sqrt => 1
@@ -89790,7 +89790,7 @@ pub impl @typify_rt.Serde for ScaleVariant9RangeVariant0 with fn serialize(self)
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant9RangeVariant0::variant_index(self : ScaleVariant9RangeVariant0) -> Int {
+pub fn ScaleVariant9RangeVariant0::variant_index(self : ScaleVariant9RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -90208,7 +90208,7 @@ pub impl @typify_rt.Serde for ScaleVariant9Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant9Type::variant_index(self : ScaleVariant9Type) -> Int {
+pub fn ScaleVariant9Type::variant_index(self : ScaleVariant9Type) -> Int32 {
   match self {
     Log => 0
   }
@@ -90551,7 +90551,7 @@ pub impl @typify_rt.Serde for ScaleVariant10RangeVariant0 with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant10RangeVariant0::variant_index(self : ScaleVariant10RangeVariant0) -> Int {
+pub fn ScaleVariant10RangeVariant0::variant_index(self : ScaleVariant10RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -90969,7 +90969,7 @@ pub impl @typify_rt.Serde for ScaleVariant10Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant10Type::variant_index(self : ScaleVariant10Type) -> Int {
+pub fn ScaleVariant10Type::variant_index(self : ScaleVariant10Type) -> Int32 {
   match self {
     Pow => 0
   }
@@ -91312,7 +91312,7 @@ pub impl @typify_rt.Serde for ScaleVariant11RangeVariant0 with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant11RangeVariant0::variant_index(self : ScaleVariant11RangeVariant0) -> Int {
+pub fn ScaleVariant11RangeVariant0::variant_index(self : ScaleVariant11RangeVariant0) -> Int32 {
   match self {
     Width => 0
     Height => 1
@@ -91730,7 +91730,7 @@ pub impl @typify_rt.Serde for ScaleVariant11Type with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleVariant11Type::variant_index(self : ScaleVariant11Type) -> Int {
+pub fn ScaleVariant11Type::variant_index(self : ScaleVariant11Type) -> Int32 {
   match self {
     Symlog => 0
   }
@@ -91867,7 +91867,7 @@ pub impl @typify_rt.Serde for ScaleDataVariant1SortVariant1Op with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleDataVariant1SortVariant1Op::variant_index(self : ScaleDataVariant1SortVariant1Op) -> Int {
+pub fn ScaleDataVariant1SortVariant1Op::variant_index(self : ScaleDataVariant1SortVariant1Op) -> Int32 {
   match self {
     Count => 0
   }
@@ -91933,7 +91933,7 @@ pub impl @typify_rt.Serde for ScaleDataVariant1SortVariant2Op with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleDataVariant1SortVariant2Op::variant_index(self : ScaleDataVariant1SortVariant2Op) -> Int {
+pub fn ScaleDataVariant1SortVariant2Op::variant_index(self : ScaleDataVariant1SortVariant2Op) -> Int32 {
   match self {
     Count => 0
     Min => 1
@@ -92240,7 +92240,7 @@ pub impl @typify_rt.Serde for ScaleDataVariant2SortVariant1Op with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleDataVariant2SortVariant1Op::variant_index(self : ScaleDataVariant2SortVariant1Op) -> Int {
+pub fn ScaleDataVariant2SortVariant1Op::variant_index(self : ScaleDataVariant2SortVariant1Op) -> Int32 {
   match self {
     Count => 0
   }
@@ -92306,7 +92306,7 @@ pub impl @typify_rt.Serde for ScaleDataVariant2SortVariant2Op with fn serialize(
 
 ///|
 /// The variant's position in declaration order.
-pub fn ScaleDataVariant2SortVariant2Op::variant_index(self : ScaleDataVariant2SortVariant2Op) -> Int {
+pub fn ScaleDataVariant2SortVariant2Op::variant_index(self : ScaleDataVariant2SortVariant2Op) -> Int32 {
   match self {
     Count => 0
     Min => 1
@@ -92734,7 +92734,7 @@ pub impl @typify_rt.Serde for SequenceTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn SequenceTransformType::variant_index(self : SequenceTransformType) -> Int {
+pub fn SequenceTransformType::variant_index(self : SequenceTransformType) -> Int32 {
   match self {
     Sequence => 0
   }
@@ -92794,7 +92794,7 @@ pub impl @typify_rt.Serde for SignalVariant0Push with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn SignalVariant0Push::variant_index(self : SignalVariant0Push) -> Int {
+pub fn SignalVariant0Push::variant_index(self : SignalVariant0Push) -> Int32 {
   match self {
     Outer => 0
   }
@@ -92857,7 +92857,7 @@ pub impl @typify_rt.Serde for SortOrderVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn SortOrderVariant0::variant_index(self : SortOrderVariant0) -> Int {
+pub fn SortOrderVariant0::variant_index(self : SortOrderVariant0) -> Int32 {
   match self {
     Ascending => 0
     Descending => 1
@@ -93194,7 +93194,7 @@ pub impl @typify_rt.Serde for StackTransformOffsetVariant0 with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn StackTransformOffsetVariant0::variant_index(self : StackTransformOffsetVariant0) -> Int {
+pub fn StackTransformOffsetVariant0::variant_index(self : StackTransformOffsetVariant0) -> Int32 {
   match self {
     Zero => 0
     Center => 1
@@ -93316,7 +93316,7 @@ pub impl @typify_rt.Serde for StackTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn StackTransformType::variant_index(self : StackTransformType) -> Int {
+pub fn StackTransformType::variant_index(self : StackTransformType) -> Int32 {
   match self {
     Stack => 0
   }
@@ -93492,7 +93492,7 @@ pub impl @typify_rt.Serde for StratifyTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn StratifyTransformType::variant_index(self : StratifyTransformType) -> Int {
+pub fn StratifyTransformType::variant_index(self : StratifyTransformType) -> Int32 {
   match self {
     Stratify => 0
   }
@@ -94434,7 +94434,7 @@ pub impl @typify_rt.Serde for StrokeCapValueVariant0ItemVariant0Variant1Value wi
 
 ///|
 /// The variant's position in declaration order.
-pub fn StrokeCapValueVariant0ItemVariant0Variant1Value::variant_index(self : StrokeCapValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn StrokeCapValueVariant0ItemVariant0Variant1Value::variant_index(self : StrokeCapValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Butt => 0
     Round => 1
@@ -94887,7 +94887,7 @@ pub impl @typify_rt.Serde for StrokeCapValueVariant1Variant0Variant1Value with f
 
 ///|
 /// The variant's position in declaration order.
-pub fn StrokeCapValueVariant1Variant0Variant1Value::variant_index(self : StrokeCapValueVariant1Variant0Variant1Value) -> Int {
+pub fn StrokeCapValueVariant1Variant0Variant1Value::variant_index(self : StrokeCapValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Butt => 0
     Round => 1
@@ -95310,7 +95310,7 @@ pub impl @typify_rt.Serde for StrokeJoinValueVariant0ItemVariant0Variant1Value w
 
 ///|
 /// The variant's position in declaration order.
-pub fn StrokeJoinValueVariant0ItemVariant0Variant1Value::variant_index(self : StrokeJoinValueVariant0ItemVariant0Variant1Value) -> Int {
+pub fn StrokeJoinValueVariant0ItemVariant0Variant1Value::variant_index(self : StrokeJoinValueVariant0ItemVariant0Variant1Value) -> Int32 {
   match self {
     Miter => 0
     Round => 1
@@ -95763,7 +95763,7 @@ pub impl @typify_rt.Serde for StrokeJoinValueVariant1Variant0Variant1Value with 
 
 ///|
 /// The variant's position in declaration order.
-pub fn StrokeJoinValueVariant1Variant0Variant1Value::variant_index(self : StrokeJoinValueVariant1Variant0Variant1Value) -> Int {
+pub fn StrokeJoinValueVariant1Variant0Variant1Value::variant_index(self : StrokeJoinValueVariant1Variant0Variant1Value) -> Int32 {
   match self {
     Miter => 0
     Round => 1
@@ -97059,7 +97059,7 @@ pub impl @typify_rt.Serde for TickBandVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TickBandVariant0::variant_index(self : TickBandVariant0) -> Int {
+pub fn TickBandVariant0::variant_index(self : TickBandVariant0) -> Int32 {
   match self {
     Center => 0
     Extent => 1
@@ -97143,7 +97143,7 @@ pub impl @typify_rt.Serde for TickCountVariant1 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TickCountVariant1::variant_index(self : TickCountVariant1) -> Int {
+pub fn TickCountVariant1::variant_index(self : TickCountVariant1) -> Int32 {
   match self {
     Millisecond => 0
     Second => 1
@@ -97245,7 +97245,7 @@ pub impl @typify_rt.Serde for TickCountVariant2IntervalVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn TickCountVariant2IntervalVariant0::variant_index(self : TickCountVariant2IntervalVariant0) -> Int {
+pub fn TickCountVariant2IntervalVariant0::variant_index(self : TickCountVariant2IntervalVariant0) -> Int32 {
   match self {
     Millisecond => 0
     Second => 1
@@ -97803,7 +97803,7 @@ pub impl @typify_rt.Serde for TimeunitTransformTimezoneVariant0 with fn serializ
 
 ///|
 /// The variant's position in declaration order.
-pub fn TimeunitTransformTimezoneVariant0::variant_index(self : TimeunitTransformTimezoneVariant0) -> Int {
+pub fn TimeunitTransformTimezoneVariant0::variant_index(self : TimeunitTransformTimezoneVariant0) -> Int32 {
   match self {
     Local => 0
     Utc => 1
@@ -97922,7 +97922,7 @@ pub impl @typify_rt.Serde for TimeunitTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TimeunitTransformType::variant_index(self : TimeunitTransformType) -> Int {
+pub fn TimeunitTransformType::variant_index(self : TimeunitTransformType) -> Int32 {
   match self {
     Timeunit => 0
   }
@@ -98012,7 +98012,7 @@ pub impl @typify_rt.Serde for TimeunitTransformUnitsArrayItemVariant0 with fn se
 
 ///|
 /// The variant's position in declaration order.
-pub fn TimeunitTransformUnitsArrayItemVariant0::variant_index(self : TimeunitTransformUnitsArrayItemVariant0) -> Int {
+pub fn TimeunitTransformUnitsArrayItemVariant0::variant_index(self : TimeunitTransformUnitsArrayItemVariant0) -> Int32 {
   match self {
     Year => 0
     Quarter => 1
@@ -98204,7 +98204,7 @@ pub impl @typify_rt.Serde for TitleObjectAlignVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TitleObjectAlignVariant0::variant_index(self : TitleObjectAlignVariant0) -> Int {
+pub fn TitleObjectAlignVariant0::variant_index(self : TitleObjectAlignVariant0) -> Int32 {
   match self {
     Left => 0
     Right => 1
@@ -98324,7 +98324,7 @@ pub impl @typify_rt.Serde for TitleObjectAnchorVariant0 with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn TitleObjectAnchorVariant0::variant_index(self : TitleObjectAnchorVariant0) -> Int {
+pub fn TitleObjectAnchorVariant0::variant_index(self : TitleObjectAnchorVariant0) -> Int32 {
   match self {
     Start => 0
     Middle => 1
@@ -98501,7 +98501,7 @@ pub impl @typify_rt.Serde for TitleObjectBaselineVariant0 with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn TitleObjectBaselineVariant0::variant_index(self : TitleObjectBaselineVariant0) -> Int {
+pub fn TitleObjectBaselineVariant0::variant_index(self : TitleObjectBaselineVariant0) -> Int32 {
   match self {
     Top => 0
     Middle => 1
@@ -99124,7 +99124,7 @@ pub impl @typify_rt.Serde for TitleObjectFrameVariant0 with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TitleObjectFrameVariant0::variant_index(self : TitleObjectFrameVariant0) -> Int {
+pub fn TitleObjectFrameVariant0::variant_index(self : TitleObjectFrameVariant0) -> Int32 {
   match self {
     Group => 0
     Bounds => 1
@@ -99391,7 +99391,7 @@ pub impl @typify_rt.Serde for TitleObjectOrientVariant0 with fn serialize(self) 
 
 ///|
 /// The variant's position in declaration order.
-pub fn TitleObjectOrientVariant0::variant_index(self : TitleObjectOrientVariant0) -> Int {
+pub fn TitleObjectOrientVariant0::variant_index(self : TitleObjectOrientVariant0) -> Int32 {
   match self {
     None_ => 0
     Left => 1
@@ -99974,7 +99974,7 @@ pub impl @typify_rt.Serde for TreeTransformMethodVariant0 with fn serialize(self
 
 ///|
 /// The variant's position in declaration order.
-pub fn TreeTransformMethodVariant0::variant_index(self : TreeTransformMethodVariant0) -> Int {
+pub fn TreeTransformMethodVariant0::variant_index(self : TreeTransformMethodVariant0) -> Int32 {
   match self {
     Tidy => 0
     Cluster => 1
@@ -100341,7 +100341,7 @@ pub impl @typify_rt.Serde for TreeTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TreeTransformType::variant_index(self : TreeTransformType) -> Int {
+pub fn TreeTransformType::variant_index(self : TreeTransformType) -> Int32 {
   match self {
     Tree => 0
   }
@@ -100401,7 +100401,7 @@ pub impl @typify_rt.Serde for TreelinksTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TreelinksTransformType::variant_index(self : TreelinksTransformType) -> Int {
+pub fn TreelinksTransformType::variant_index(self : TreelinksTransformType) -> Int32 {
   match self {
     Treelinks => 0
   }
@@ -100638,7 +100638,7 @@ pub impl @typify_rt.Serde for TreemapTransformMethodVariant0 with fn serialize(s
 
 ///|
 /// The variant's position in declaration order.
-pub fn TreemapTransformMethodVariant0::variant_index(self : TreemapTransformMethodVariant0) -> Int {
+pub fn TreemapTransformMethodVariant0::variant_index(self : TreemapTransformMethodVariant0) -> Int32 {
   match self {
     Squarify => 0
     Resquarify => 1
@@ -101305,7 +101305,7 @@ pub impl @typify_rt.Serde for TreemapTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn TreemapTransformType::variant_index(self : TreemapTransformType) -> Int {
+pub fn TreemapTransformType::variant_index(self : TreemapTransformType) -> Int32 {
   match self {
     Treemap => 0
   }
@@ -101573,7 +101573,7 @@ pub impl @typify_rt.Serde for VoronoiTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn VoronoiTransformType::variant_index(self : VoronoiTransformType) -> Int {
+pub fn VoronoiTransformType::variant_index(self : VoronoiTransformType) -> Int32 {
   match self {
     Voronoi => 0
   }
@@ -102347,7 +102347,7 @@ pub impl @typify_rt.Serde for WindowTransformOpsArrayItemVariant0 with fn serial
 
 ///|
 /// The variant's position in declaration order.
-pub fn WindowTransformOpsArrayItemVariant0::variant_index(self : WindowTransformOpsArrayItemVariant0) -> Int {
+pub fn WindowTransformOpsArrayItemVariant0::variant_index(self : WindowTransformOpsArrayItemVariant0) -> Int32 {
   match self {
     RowXnumber => 0
     Rank => 1
@@ -102717,7 +102717,7 @@ pub impl @typify_rt.Serde for WindowTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WindowTransformType::variant_index(self : WindowTransformType) -> Int {
+pub fn WindowTransformType::variant_index(self : WindowTransformType) -> Int32 {
   match self {
     Window => 0
   }
@@ -103637,7 +103637,7 @@ pub impl @typify_rt.Serde for WordcloudTransformType with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn WordcloudTransformType::variant_index(self : WordcloudTransformType) -> Int {
+pub fn WordcloudTransformType::variant_index(self : WordcloudTransformType) -> Int32 {
   match self {
     Wordcloud => 0
   }

@@ -23,7 +23,7 @@ fn ranges(pred: impl Fn(char) -> bool) -> Vec<(u32, u32)> {
 
 fn emit_ranges(out: &mut String, name: &str, doc: &str, rs: &[(u32, u32)]) {
     writeln!(out, "///|\n/// {doc}\n/// Flattened inclusive `[lo, hi]` pairs, sorted.").unwrap();
-    writeln!(out, "let {name} : ReadOnlyArray[Int] = [").unwrap();
+    writeln!(out, "let {name} : ReadOnlyArray[Int32] = [").unwrap();
     for chunk in rs.chunks(6) {
         let line: Vec<String> = chunk
             .iter()
@@ -46,7 +46,7 @@ fn emit_mapping(out: &mut String, name: &str, doc: &str, f: impl Fn(char) -> Str
         }
     }
     writeln!(out, "///|\n/// {doc} (keys)").unwrap();
-    writeln!(out, "let {name}_keys : ReadOnlyArray[Int] = [").unwrap();
+    writeln!(out, "let {name}_keys : ReadOnlyArray[Int32] = [").unwrap();
     for chunk in keys.chunks(10) {
         let line: Vec<String> = chunk.iter().map(|k| format!("0x{k:X}")).collect();
         writeln!(out, "  {},", line.join(", ")).unwrap();

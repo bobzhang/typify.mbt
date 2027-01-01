@@ -24,10 +24,10 @@ let moonbit_keywords : Array[String] = [
 let reserved_type_names : Array[String] = [
   "Array", "ArrayView", "BigInt", "Bool", "Buffer", "Byte", "Bytes", "BytesView",
   "Char", "Compare", "Debug", "Default", "Double", "Eq", "Error", "Failure", "FixedArray",
-  "Float", "FromJson", "Hash", "Hasher", "Int", "Int16", "Int64", "Iter", "Iter2",
-  "Json", "Logger", "Map", "Option", "ReadOnlyArray", "Ref", "Repr", "Result", "Set",
-  "Show", "SourceLoc", "String", "StringBuilder", "StringView", "ToJson", "UInt",
-  "UInt16", "UInt64", "Unit",
+  "Float", "FromJson", "Hash", "Hasher", "Int", "Int16", "Int32", "Int64", "Iter",
+  "Iter2", "Json", "Logger", "Map", "Option", "ReadOnlyArray", "Ref", "Repr", "Result",
+  "Set", "Show", "SourceLoc", "String", "StringBuilder", "StringView", "ToJson",
+  "UInt", "UInt16", "UInt64", "Unit",
 ]
 
 ///|

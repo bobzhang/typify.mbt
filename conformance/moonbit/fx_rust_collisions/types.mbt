@@ -985,7 +985,7 @@ pub impl @typify_rt.Serde for StringEnum with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn StringEnum::variant_index(self : StringEnum) -> Int {
+pub fn StringEnum::variant_index(self : StringEnum) -> Int32 {
   match self {
     One => 0
     Two => 1
@@ -1250,7 +1250,7 @@ pub impl @typify_rt.Serde for FormatCollision with fn serialize(self) {
 
 ///|
 /// The variant's position in declaration order.
-pub fn FormatCollision::variant_index(self : FormatCollision) -> Int {
+pub fn FormatCollision::variant_index(self : FormatCollision) -> Int32 {
   match self {
     AbcDef => 0
     HttpExampleComFooThing => 1
@@ -1516,7 +1516,7 @@ pub impl @typify_rt.Serde for MapOfKeywordsKeywordMapValue with fn serialize(sel
 
 ///|
 /// The variant's position in declaration order.
-pub fn MapOfKeywordsKeywordMapValue::variant_index(self : MapOfKeywordsKeywordMapValue) -> Int {
+pub fn MapOfKeywordsKeywordMapValue::variant_index(self : MapOfKeywordsKeywordMapValue) -> Int32 {
   match self {
     Type => 0
     Impl => 1
